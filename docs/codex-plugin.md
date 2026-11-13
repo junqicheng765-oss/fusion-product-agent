@@ -1,6 +1,6 @@
-# Codex 插件 v0.3.6-rc.15
+# Codex 插件安装与更新
 
-本仓库提供融合产品锤的公司内网安装来源。插件包位于 `package/`，市场入口 `.agents/plugins/marketplace.json` 指向该目录。标识仍为 `fusion-product-agent@fusion-product-agent`，版本与 GitHub 已正式发布的 rc.15 一致。
+本仓库提供融合产品锤的公司内网安装来源。插件包位于 `package/`，市场入口 `.agents/plugins/marketplace.json` 指向该目录。标识仍为 `fusion-product-agent@fusion-product-agent`。
 
 ## 安装与更新
 

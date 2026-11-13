@@ -1,68 +1,109 @@
 # 融合产品锤 · Fusion Product Agent
 
-公司内网维护仓库：[matrix-expert/product](https://git.17usoft.com/matrix-expert/product)。2026-11-13 首次初始化，采用 GitHub 已正式发布的 `v0.3.6-rc.15`，来源提交 `86a756caff3336a7beaac571f0ce0651ab5d41b1`。完整源码、资源和安装包保持来源版本一致；本次仅调整仓库入口及交付说明。详见[首次初始化记录](docs/gitlab-initial-import.md)。
+融合产品锤是一套运行在 AI Agent 中的产品工作能力，帮助你把业务想法逐步变成清楚的需求、产品方案、界面设计、可操作体验和研发交接材料。你可以从一句想法开始，也可以带着现有需求、用户反馈或设计稿继续推进。
 
-**Demo统一定义**：[正式产品的本地前端交付](package/skills/fusion-product-agent/references/formal-design-delivery.md)，约定范围内的界面、交互、文案与目标生产规格一致；本地数据/受控返回只替代服务接入，不能以Demo名义降低体验标准。
+它会主动研究领域知识、补出规则和边界，并围绕关键取舍与你讨论。产品主线统一组织工作，专业设计与 Figma 执行在需要时接入。
 
-**v0.3.6-rc.15 · 2026-11-10（已正式发布，版本号保留 rc.15）**
+## 能做什么
 
-在 rc.14 上修正共用动作与局部权限例外的收敛方法，补充跨文档历史返回的上下文、焦点及实际键盘复核；保留既有文案、请求判定、状态映射和专业设计能力。范围及验证边界见[修复说明](docs/rc15-evaluation-fixes.md)。[GitHub 正式发布](https://github.com/junqicheng765-oss/fusion-product-agent/releases/tag/v0.3.6-rc.15)提供固定安装包及校验文件；正式发布状态不代表全量质量验收已通过。
+| 能力 | 具体工作 |
+| --- | --- |
+| 目标与范围梳理 | 理解要解决的问题、使用者和场景，明确首期范围、本轮终点与成功标准 |
+| 领域研究与产品规则 | 研究业务知识，梳理对象、状态、权限、上下游职责和系统边界，标明事实、假设与待决定事项 |
+| 方案与流程设计 | 比较方案，推演正常任务、异常分支及恢复路径，形成可评审的产品方案 |
+| 界面文案 | 独立编写和审查页面、按钮、提示及异常文案，维护统一文案基线，说明关键修改及理由 |
+| 交互与视觉设计 | 设计研究、信息架构、交互与视觉方向，制作组件、图标、配色及素材，并进行设计复核 |
+| Figma 与本地体验 | 按选定路线生成或精修 Figma 设计，读取设计依据并还原可操作的本地前端体验 |
+| 规格、验收与交接 | 整理 PRD、共用组件与规则、异常页面及文案对应、验收条件和下游接手说明 |
 
-本次 GitHub 交付沿用已冻结并用于定向复评的 rc.15 包，679 个文件逐项一致。包内“本地候选”“未提交/发布”等说明是冻结时状态；当前分发状态以仓库根说明、版本记录及 Release 为准。本次发布未更新维护者本机插件。
+包内包含产品主入口、设计主模块、UI/UX Pro Max、Impeccable 和 Figma 执行工作流五项 Skill，并提供设计方法、组件配方、主题字体数据及视觉参考资源。
 
-帮助有业务想法、但缺乏产品与领域知识的使用者，完成领域研究、产品规则、范围、专业设计、可操作体验及上下游交接。支持产品领域能力校验；首期可在Codex下运行，也可由具备文件读取能力的Agent按入口使用。
+## 怎么推进一个任务
 
-本版明确产品主线先于设计：只有一句想法时，先给候选方向和推荐，通过必要问答校准目标与核心范围；依据足够或已有明确委托后再进入方案、设计和制作。设计是产品锤中的专业环节，采用设计同事的方法与QA0，保留Figma执行工作流及Dev Mode / MCP还原。已有充分需求或局部任务直接复用，不逐步审批。
+完整产品任务沿以下六个阶段推进；已有材料和决定会直接复用，局部任务按约定范围处理。
 
-本候选包含[独立文案编写与审查](package/skills/fusion-product-agent/references/product-copy.md)及[界面文案基线模板](package/skills/fusion-product-agent/assets/interface-copy.md)，继续保留既有 Figma 资产复用、异常分层、原生 Question 和技术交接规则。本轮未执行完整模型评测或实际 Figma 操作，不以离线检查代替运行效果。
+| 阶段 | 重点 | 主要成果 |
+| --- | --- | --- |
+| 1. 目标与范围 | 明确为谁、解决什么、本次做到哪里 | 目标、场景、本期范围与终点 |
+| 2. 领域需求与系统边界 | 研究业务依据，梳理规则和职责 | 领域需求、对象与状态、系统边界 |
+| 3. 方案与任务流程 | 比较方案，推演关键任务与取舍 | 产品方案、任务流程、验收预期 |
+| 4. 设计与代表体验 | 先跑通代表性场景 | 文案基线、设计依据、代表性可操作体验 |
+| 5. 模块展开与体验收敛 | 展开约定模块、状态和异常 | 完整范围的页面、交互与异常处理 |
+| 6. 详细规格与交接 | 校对规则、设计、体验及接手条件 | PRD、验收说明、依赖与交接任务 |
 
-## 安装使用
+进入设计后，按「研究与流程交互 → 视觉方向与设计决策 → 设计制作与 Demo 还原 → 设计复核与回传」推进。相关页面的动作和状态明确后，先完成文案编写与审查，再进入正式页面制作。
+
+协作回复会展示当前阶段、实际状态和下一步。六个阶段用于说明位置，任务可以合并推进；关键业务取舍、目标范围或风格选择需要你参与，已明确的决定会沿用。
+
+已有本产品 Figma 主稿或已选择 Figma 时，先完成主稿，再按同一设计还原本地体验；明确选择本地代码路线时，使用相应组件和素材完成。详细规则见[完整工作流程](docs/workflow.md)。
+
+## 安装与开始使用
+
+### 1. 在 Codex 中安装
+
+需要能访问公司 GitLab，并已配置仓库读取权限及 SSH。
 
 ```sh
 codex plugin marketplace add git@git.17usoft.com:matrix-expert/product.git --ref main
 codex plugin add fusion-product-agent@fusion-product-agent
 ```
 
-安装后新建聊天，选择“融合产品锤”或输入：
+安装后新建聊天，选择“融合产品锤”，或在消息中输入 `$fusion-product-agent`。
 
-> 使用 $fusion-product-agent。请理解我的想法与业务目标，主动研究领域需求和边界，按本次范围完成方案、设计与交接。
+已有同名市场指向 GitHub 或本地目录时，先按[插件安装说明](docs/codex-plugin.md)切换来源。也可以使用[项目级 Skill / Subagent 安装方式](package/README.md#使用与完整安装)。
 
-已有本仓库来源安装，可先执行`codex plugin marketplace upgrade fusion-product-agent`，再执行上面的`codex plugin add`更新插件。同名市场若仍指向 GitHub 或本地目录，升级不会自动切换至本仓库；切换来源见[插件说明](docs/codex-plugin.md)。访问需要公司 GitLab 仓库权限及 SSH 配置。当前运行中的旧会话不保证热加载；菜单没有刷新时重新打开Codex。
+### 2. 直接描述你的任务
 
-产品过程持续展示位置：每次成果/修订/提问首行显示产品第几/6阶段；进入设计时附设计第几/4步、当前状态，结尾说明下一动作。首次展示路线和本次终点，已有输入复用、确认仅限关键决定。详见[流程位置展示](package/skills/fusion-product-agent/references/progress-navigation.md)。
+**只有一个想法：**
 
-独立插件名与市场仍为`fusion-product-agent`，可与JQ正式版、设计试用版并存。安装本包不需要同时安装原来的三套产品锤子。
+> 使用 $fusion-product-agent。我想做一个面向景区游客的短视频服务，目前只有大致想法。请先帮我梳理使用场景、核心价值和首期范围，这次先做到产品方案。
 
-[PR #1 合并范围与验证说明](docs/pr1-merge-notes.md)
+**已有反馈，要做迭代：**
 
-## 完整能力包与工作方式
+> 使用 $fusion-product-agent。下面是现有产品的用户反馈和页面截图。请先判断问题和影响，梳理需要调整的规则、流程与文案，再推进相关页面设计和验收说明。
 
-- 当前版本：[v0.3.6-rc.15 完整包](downloads/fusion-product-agent-v0.3.6-rc.15.zip) · [SHA-256](downloads/fusion-product-agent-v0.3.6-rc.15.zip.sha256)
-- 历史快照：[v0.3.6-rc.7 候选完整包](downloads/fusion-product-agent-v0.3.6-rc.7.zip) · [SHA-256](downloads/fusion-product-agent-v0.3.6-rc.7.zip.sha256)（不含本次整合增量）
-- [详细使用、五项Skill与项目级Skill/Subagent安装](package/README.md)
-- [rc.11归回与验证记录](docs/rc11-integration.md)
-- [完整工作流程](docs/workflow.md)
-- [产品主入口](package/skills/fusion-product-agent/SKILL.md) · [设计专家入口](package/skills/fusion-design-core/SKILL.md) · [Figma执行入口](package/skills/fusion-figma-workflow/SKILL.md)
-- [设计替换范围及固定来源](package/SOURCE-MAP.md) · [版本记录](CHANGELOG.md)
-- [检查结果与能力边界](package/VALIDATION.md)
+**已有需求或设计稿，要继续推进：**
 
-设计环节：有效产品输入 → 设计专家判断切入点 → 研究/流程/交互 → 文案编写与审查（独立交付文案基线）→ 风格确认 → 组件与素材制作 → QA0及实际验证 → 产品核对业务与版本 → 下游交接。存量延展、已有稿还原和从0到1按设计专家规则分流。
+> 使用 $fusion-product-agent。沿用这份已确认的需求和指定 Figma 主稿，完成当前模块的文案核对、设计精修和可操作本地体验，并整理研发交接材料。
 
-完整主线：想法与业务目标 → 产品目标/范围校准 → 领域需求、边界及方案 → 设计与体验 → PRD、验收与上下游交接。上面的设计流程只在有效产品输入支持的范围内启动；直接调用设计或Figma模块也要核对[产品启动条件](package/skills/fusion-product-agent/references/product-start.md)。
+你可以一并提供已有文档、截图、Figma 链接、现场反馈、已确认的规则及本次希望拿到的成果。材料不完整时可以边讨论边补充；业务专业知识由锤子主动研究，组织内部事实和关键取舍需要你提供或决定。
 
-已有本产品Figma主稿或已选Figma时，先在指定Figma完成设计：旧页Computer Use精修，新整页按需Figma Agent生成后精修，再由Dev Mode / MCP还原Demo。明确选择本地代码时才走本地组件路线；HTML转Figma为实际可用且显式选择的可选分支。
+### 3. 审阅成果并继续
 
-包内包含设计主模块、UI/UX Pro Max、Impeccable、Figma执行工作流及完整资源。方法和资源不附带Figma、素材、生图或浏览器账号与权限，需检查宿主实际能力和授权。
+根据当前结果指出哪里不符合实际、选择关键方向，或要求修改某个模块。说“继续”时，会承接已明确的目标和未完成工作；说“这次只做评审”或“先到方案为止”时，按指定终点交付。
 
-## 验证
+## 会拿到什么
+
+按任务范围逐步形成：
+
+- 产品目标、范围、领域依据和当前有效规则。
+- 产品方案、任务流程、对象状态、权限及异常处理说明。
+- 已审查的界面文案基线、共用组件与规则、异常页面和文案对应。
+- 设计稿、设计决策依据、可操作的本地前端体验及检查结果。
+- PRD、验收条件、接口与系统依赖、下游接手任务和待解决问题。
+
+成果沿用项目已有目录保存，规则与文案维护统一来源，设计、体验和交接材料引用同一基线。轻量咨询或局部评审直接给出结论，不要求建立完整项目。
+
+本地体验的界面、交互和文案按本次目标产品规格交付，服务接入可使用本地数据或受控返回；真实后端接入、生产工程实现及部署由技术 Agent 按授权承接。实际接收后才记录已交接。
+
+## 更新与使用条件
+
+市场来源已是本仓库时，执行：
 
 ```sh
-python3 package/scripts/validate_package.py
-python3 package/scripts/test_package.py
+codex plugin marketplace upgrade fusion-product-agent
+codex plugin add fusion-product-agent@fusion-product-agent
 ```
 
-当前源码已通过结构、来源摘要与121项离线安装/交付、导入适配、图库、风格及视觉检查回归；历史rc.7快照对应38项。v0.3.4的流程试用反馈不能代表本候选已验证。本候选尚需新会话检查文案前置、设计直接使用及修改回流，不以离线检查代替真实Figma或模型行为验证。
+更新后新建聊天加载。Figma、浏览器、Computer Use、生图及素材服务需要宿主工具、账号与相应授权；包内提供方法和资源。实际产出与验证情况以本次任务证据为准。
 
-来源的许可与权利说明继续适用；本包不添加未经确认的统一开放许可。历史[0.2.0 ZIP](downloads/fusion-product-agent-v0.2.0.zip)保留供回查，与本版内容不同。
+## 进一步阅读
 
-本轮冲突逐项处理及能力保留说明见[本地整合说明](docs/local-integration-notes.md)。
+- [完整工作流程与人机配合](docs/workflow.md)
+- [插件安装、更新与来源切换](docs/codex-plugin.md)
+- [项目级安装与完整能力包说明](package/README.md)
+- [产品主入口](package/skills/fusion-product-agent/SKILL.md) · [设计主入口](package/skills/fusion-design-core/SKILL.md) · [Figma 执行入口](package/skills/fusion-figma-workflow/SKILL.md)
+- [检查范围与能力边界](package/VALIDATION.md)
+- [更新日志](CHANGELOG.md) · [初始化与来源记录](docs/gitlab-initial-import.md)
+
+来源的许可与权利说明继续适用，详见包内来源文件。
