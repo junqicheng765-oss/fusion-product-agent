@@ -1,0 +1,19 @@
+{
+  "name": "fusion-product-agent",
+  "version": "0.3.6-rc.15",
+  "description": "帮助非专家从想法与目标构建领域需求、系统边界、体验及上下游交接。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "融合产品锤",
+    "shortDescription": "补齐产品与领域知识，构建需求、边界和交接，服务从想法到价值验证。",
+    "longDescription": "产品主线先校准目标与范围，自主研究领域需求、规则与边界，按本次范围形成方案、设计、Demo、PRD及交接。设计采用专业方法与QA0，作为产品工作中的环节运行；有效输入或明确委托充分时直接复用。",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "defaultPrompt": [
+      "使用融合产品锤；先校准我的想法、产品目标和范围，再研究领域需求与边界，按需要进入方案、设计、Demo、PRD和交接。"
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
