@@ -4,9 +4,9 @@
   "files": {
     "skills/fusion-design-core/SKILL.md": {
       "baseline_sha256": "279ceac5b523bf90a23cfa308d093443be667890fcb94417b4f7e7c79e2c83c6",
-      "sha256": "84f698e9a898aa1446906223bf2f1078225cbe75902427581c5fc62ca1548d3c",
+      "sha256": "0833cc63fdf9cf056a3607a723860d73da7dd1af6155c09810ee3e080db57536",
       "patch": "patches/skills/fusion-design-core/SKILL.md.patch",
-      "patch_sha256": "e79aa63bef3d3151f880c0b71ce3e2c2f887a47d394f44b77b59e7b4bdd9ebfc"
+      "patch_sha256": "2b655190d9c940483bacafd224bcf07d3dd77a8b18392c4d9da5d5cb150d3e7d"
     },
     "skills/fusion-design-core/WORKFLOW-REVIEW.md": {
       "baseline_sha256": "743cd0c19b0caf5fa93a36f670ffa57d9db2d4ff03981925ccd13f819e3efd3d",
@@ -16,15 +16,15 @@
     },
     "skills/fusion-design-core/framework.md": {
       "baseline_sha256": "16c9fe3bedf43287fd5a6741c5ee2f11d5d05a5bb7561c795ec8cde2010085e9",
-      "sha256": "0c42b65e543ab2a280c3734223222120a508abd85b41f8c6db4270dc119f48a9",
+      "sha256": "02ad9589f80a335c9883060619ad351709550b7da9566d06b0935181bc44dc82",
       "patch": "patches/skills/fusion-design-core/framework.md.patch",
-      "patch_sha256": "d87b3bbbaf2b07298d480c838be3b0a118aae765394d806fa4b0046cffba907f"
+      "patch_sha256": "2258b482ec62d5addd7523bbaaf8508287e64ba63614ffab83391f05a09533ec"
     },
     "skills/fusion-design-core/methods-close.md": {
       "baseline_sha256": "f5d91bee14443e534a03ab0f0b6a9171cd3952a22f67b7dc6ffe2fab94e13f36",
-      "sha256": "009ae8c6dd1e140fb52bcd867df5a25516de7d00cd34a253ff26dfb93245d84d",
+      "sha256": "01b1afb83b6cd15124d5cae3c34ebfb37c447ccae95249758fe30a8645216355",
       "patch": "patches/skills/fusion-design-core/methods-close.md.patch",
-      "patch_sha256": "a7a302bf4b1dc045f36969d371c1a2df246a050bc398fb8be271b58f04554edf"
+      "patch_sha256": "fd8e46b82488191c783e7a21433f4e7353539c6dee56b7256f137f71aecabb00"
     },
     "skills/fusion-design-core/methods-color.md": {
       "baseline_sha256": "58bd7e9579bab308d51d2716cf6af65ac898e1f79f07e726081dbe8d92dc65a5",
@@ -70,9 +70,9 @@
     },
     "skills/fusion-design-core/methods-intake.md": {
       "baseline_sha256": "167b75dd90cf840b93f590cc91e288011a4777c851ee6b2f60322b9966d1ca21",
-      "sha256": "511f4d93b0ab8f008c3ea0ada98b77cb1e7a77ae42b9287a32a3fc9c0679ceef",
+      "sha256": "4ab6d80e545ac521cece351bb4e001aca456f22cdf313f332eae3da7c5b434a3",
       "patch": "patches/skills/fusion-design-core/methods-intake.md.patch",
-      "patch_sha256": "c5fd6dd2cd0fb63ed4e60bac7a0b33df2a7f00318939a5014594f12862a21eaa"
+      "patch_sha256": "a829d0749d5c25124d8ea6968dc22f379106ecd5ecde3da8845b98e41ac7543f"
     },
     "skills/fusion-design-core/methods-interaction.md": {
       "baseline_sha256": "1332996689a87edff0c94dc1db6b8f38d6d43ac4eb4cd07f996db308e21b4938",
@@ -106,9 +106,9 @@
     },
     "skills/fusion-design-core/methods-routing.md": {
       "baseline_sha256": "3bdbaa6ab9de625fdb4031eb51f41b85ca1c794e5619e0b91d81737d73d84756",
-      "sha256": "154a089f192d08e8fef82deaa06487f7b54ed2b75fd3e2ddf94c9af12baa1111",
+      "sha256": "e1ed479fdeaa1b6ec0193a31c4fc2c64babef7ba78d64802bd13aff9450e2041",
       "patch": "patches/skills/fusion-design-core/methods-routing.md.patch",
-      "patch_sha256": "81e05b5d8914df04e235d12be45abc15fa064cc6656bf000776aa222397dcf04"
+      "patch_sha256": "5b9f96f831110b07b859419e7dac41cd5f8cdd9ab76f04880cd46460595889c8"
     },
     "skills/fusion-design-core/methods-style-engine.md": {
       "baseline_sha256": "a78a510d7192e74d6d91f95d496a734852217ccf669b636d4a74dd6fa8d0ef36",
@@ -124,21 +124,21 @@
     },
     "skills/fusion-design-core/methods-ui.md": {
       "baseline_sha256": "15196e12d6a7a675a1b324b9c2a0c2ef988d35a9f60ff8b72492b89190e7688c",
-      "sha256": "f6e63c7937cdd4369a6f0f184b6f678402b79b940eaf96319fce3fab376effce",
+      "sha256": "87b2ec010dd72187723c7314030d04dee27f277662274022a194bd288fe71051",
       "patch": "patches/skills/fusion-design-core/methods-ui.md.patch",
-      "patch_sha256": "fd628ac3f9bfee26671c28c21f162277135ab2447992631d43afe5950f2b9e91"
+      "patch_sha256": "52a0284658b00f9e4c493462ef2db923c3c7c2845b9346265103b5707207ed39"
     },
     "skills/fusion-design-core/methods-visual.md": {
       "baseline_sha256": "179d348b748c64864008c5d73219352b6de0f3f978b92b1ddeecf6715cfb431d",
-      "sha256": "0286be19543e151290474a36b971ffeea8e2958313e4acdd7243641237bf4949",
+      "sha256": "7c3d1a11ff6695a6b913b78491ac36d3d486e5f42279660094f72b0ad6b7dbbc",
       "patch": "patches/skills/fusion-design-core/methods-visual.md.patch",
-      "patch_sha256": "f62892592412a1a1d0045892db1512c91a09db35f3f279f3c1d591be3ae3a802"
+      "patch_sha256": "bc40ff5f61c093dd4b622b29f49a1ba78c217163c465a93fa3f207b888c86a26"
     },
     "skills/fusion-design-core/templates.md": {
       "baseline_sha256": "6f3ad6f0e2848476e3f5b5872b982012816cbddf444d7aff35a109d3cb684668",
-      "sha256": "d880284a298a0300c9976bd7ec30899e4836c745a31bdfd1ee70a10a19abfb1c",
+      "sha256": "3605f4a90cf8fe77403249ed7f15e0fd27b0a2d8bd66687a4dc739987f376884",
       "patch": "patches/skills/fusion-design-core/templates.md.patch",
-      "patch_sha256": "cf9f8526a797ba21f3ffc8fe50b5b7220a520c85bc6a0d79464ff8db8ce15a7d"
+      "patch_sha256": "0ada5ea5086e49bf950aeb16f698c0a5ea6c7cb1a3f0c4acf9bbad50cf76a5c0"
     },
     "skills/fusion-design-core/walkthrough.md": {
       "baseline_sha256": "d8213d578aa137234f03f8043227204a61c894b0c217ba2639bb78b50c8a7b4e",
@@ -246,15 +246,15 @@
   "extensions": {
     "skills/fusion-design-core/methods-creative-concept.md": {
       "file": "extensions/skills/fusion-design-core/methods-creative-concept.md",
-      "sha256": "85d41d99e8e74cf3fb9e9fea5b94a4e13bab19620806467f7b0863c3feeb3cd1"
+      "sha256": "392004943943a5c7123ea5ffa8df7767574380f9e063ecc09c9cc3975a4e4c71"
     },
     "skills/fusion-design-core/methods-deliverable-routing.md": {
       "file": "extensions/skills/fusion-design-core/methods-deliverable-routing.md",
-      "sha256": "5aa29e8636c780dac75a3995349362bff29a463e941094ce84c4af0df55b9ace"
+      "sha256": "c948458a03cb7f5f6a8a0e886c36058eee26033c45ccb1fa704dd285f53e32a5"
     },
     "skills/fusion-design-core/workflow-product-interface.md": {
       "file": "extensions/skills/fusion-design-core/workflow-product-interface.md",
-      "sha256": "aba8959fc184f5784af8a0ec4a323c7307e40368f3d9b8ad9a1130dae6524732"
+      "sha256": "010d6fc08ad8fadeec1ab287ece914132b6165fb49b0a4148cf4e69128318a0d"
     }
   },
   "integrated_prs": [
@@ -1340,6 +1340,24 @@
       "version": "0.3.6-rc.15",
       "date": "2026-11-10",
       "scope": "Cross-document history context and focus eligibility, asynchronous rebuild ordering and real keyboard verification; preserve established design methods."
+    },
+    {
+      "version": "0.3.6-rc.22",
+      "date": "2026-11-17",
+      "scope": "Independent AI copy generation and checking by target users/positioning; human decisions only for unresolved critical meaning or protected content; readable exact-text review.",
+      "files": [
+        "skills/fusion-design-core/SKILL.md",
+        "skills/fusion-design-core/framework.md",
+        "skills/fusion-design-core/methods-close.md",
+        "skills/fusion-design-core/methods-creative-concept.md",
+        "skills/fusion-design-core/methods-deliverable-routing.md",
+        "skills/fusion-design-core/methods-intake.md",
+        "skills/fusion-design-core/methods-routing.md",
+        "skills/fusion-design-core/methods-ui.md",
+        "skills/fusion-design-core/methods-visual.md",
+        "skills/fusion-design-core/templates.md",
+        "skills/fusion-design-core/workflow-product-interface.md"
+      ]
     }
   ]
 }

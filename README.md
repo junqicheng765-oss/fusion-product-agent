@@ -88,6 +88,8 @@ codex plugin add fusion-product-agent@fusion-product-agent
 
 ## 更新与使用条件
 
+当前公司仓库版本为 **v0.3.6-rc.22**。包含范围、固定安装包与专项评测结果见[本次更新记录](docs/rc22-internal-update.md)；文案专项通过，整包及工具能力仍按各自验证范围理解。
+
 市场来源已是本仓库时，执行：
 
 ```sh

@@ -2,9 +2,9 @@
   "repository": "https://github.com/savvydd/jq-product-agent",
   "branch": "feat/design-handoff-contract",
   "commit": "6dcc771bb7b5d0c5f4d2ca25fc13994af12c73a1",
-  "adaptations": "Isolated Skill names and parent references; remove old D/E wrapper alias. Preserve designer methods, style decisions and QA0; route Figma execution to bundled workflow, remove mandatory HTML-first and Figma-Agent bans, scope CSS-only gates to local component code. Bind design discovery, intake and routing to the product goal/scope evidence or explicit delegation; design is a stage, not a replacement product entry. MR1 localized entry overlays are hash-pinned; resource references resolve by host-selected Skill roots. Product owns reviewed interface copy, design owns presentation and page behavior. Visible copy-review handoff and formal-design artifact/source boundaries are integrated; tool checklist respects the existing Figma route and explicit carrier changes. No script, component or asset removed. Product-stage wrapper skills are not imported. Hash-pinned PR2/PR4 patches are replayed after the rc.6 baseline; three explicit local method extensions are restored. Separately curated visual resources remain in their canonical Git-versioned package paths and are hash-checked and registered on reimport. Unknown or missing inputs fail.",
+  "adaptations": "Isolated Skill names and parent references; remove old D/E wrapper alias. Preserve designer methods, style decisions and QA0; route Figma execution to bundled workflow, remove mandatory HTML-first and Figma-Agent bans, scope CSS-only gates to local component code. Bind design discovery, intake and routing to the product goal/scope evidence or explicit delegation; design is a stage, not a replacement product entry. MR1 localized entry overlays are hash-pinned; resource references resolve by host-selected Skill roots. Product owns reviewed interface copy, design owns presentation and page behavior. Visible copy-review handoff and formal-design artifact/source boundaries are integrated; tool checklist respects the existing Figma route and explicit carrier changes. No script, component or asset removed. Product-stage wrapper skills are not imported. Hash-pinned PR2/PR4 patches are replayed after the rc.6 baseline; three explicit local method extensions are restored. Separately curated visual resources remain in their canonical Git-versioned package paths and are hash-checked and registered on reimport. Unknown or missing inputs fail. rc.22 local adaptation: product AI generates and checks independent copy using users and positioning; only unresolved critical decisions/protected content require human confirmation, with exact text context.",
   "local_refinements": {
-    "date": "2026-11-09",
+    "date": "2026-11-17",
     "pr": "https://github.com/junqicheng765-oss/fusion-product-agent/pull/2",
     "pr_head": "7affdbe1ecabc61cf1d081e8d5d152894c40fa11",
     "integrated_prs": [
@@ -94,6 +94,24 @@
         "version": "0.3.6-rc.15",
         "date": "2026-11-10",
         "scope": "Cross-document history context and focus eligibility, asynchronous rebuild ordering and real keyboard verification; preserve established design methods."
+      },
+      {
+        "version": "0.3.6-rc.22",
+        "date": "2026-11-17",
+        "scope": "Independent AI copy generation and checking by target users/positioning; human decisions only for unresolved critical meaning or protected content; readable exact-text review.",
+        "files": [
+          "skills/fusion-design-core/SKILL.md",
+          "skills/fusion-design-core/framework.md",
+          "skills/fusion-design-core/methods-close.md",
+          "skills/fusion-design-core/methods-creative-concept.md",
+          "skills/fusion-design-core/methods-deliverable-routing.md",
+          "skills/fusion-design-core/methods-intake.md",
+          "skills/fusion-design-core/methods-routing.md",
+          "skills/fusion-design-core/methods-ui.md",
+          "skills/fusion-design-core/methods-visual.md",
+          "skills/fusion-design-core/templates.md",
+          "skills/fusion-design-core/workflow-product-interface.md"
+        ]
       }
     ],
     "changed_imported_files": [
@@ -255,7 +273,7 @@
       "destination": "skills/fusion-design-core/SKILL.md",
       "source_sha256": "d9f64406baf6b29bc2777891ac23d2094fd7fc32bc6f51569708e471e0f92288",
       "adapted": true,
-      "sha256": "84f698e9a898aa1446906223bf2f1078225cbe75902427581c5fc62ca1548d3c",
+      "sha256": "0833cc63fdf9cf056a3607a723860d73da7dd1af6155c09810ee3e080db57536",
       "integration_sha256": "279ceac5b523bf90a23cfa308d093443be667890fcb94417b4f7e7c79e2c83c6",
       "local_refinement": true
     },
@@ -1120,7 +1138,7 @@
       "destination": "skills/fusion-design-core/framework.md",
       "source_sha256": "16c9fe3bedf43287fd5a6741c5ee2f11d5d05a5bb7561c795ec8cde2010085e9",
       "adapted": true,
-      "sha256": "0c42b65e543ab2a280c3734223222120a508abd85b41f8c6db4270dc119f48a9",
+      "sha256": "02ad9589f80a335c9883060619ad351709550b7da9566d06b0935181bc44dc82",
       "integration_sha256": "16c9fe3bedf43287fd5a6741c5ee2f11d5d05a5bb7561c795ec8cde2010085e9",
       "local_refinement": true
     },
@@ -1129,7 +1147,7 @@
       "destination": "skills/fusion-design-core/methods-close.md",
       "source_sha256": "5a022478c8ae03faa7f1127e28e1e6efe4ef556e07ef6081e79c002c002fe683",
       "adapted": true,
-      "sha256": "009ae8c6dd1e140fb52bcd867df5a25516de7d00cd34a253ff26dfb93245d84d",
+      "sha256": "01b1afb83b6cd15124d5cae3c34ebfb37c447ccae95249758fe30a8645216355",
       "integration_sha256": "f5d91bee14443e534a03ab0f0b6a9171cd3952a22f67b7dc6ffe2fab94e13f36",
       "local_refinement": true
     },
@@ -1201,7 +1219,7 @@
       "destination": "skills/fusion-design-core/methods-intake.md",
       "source_sha256": "67ed9b5ddd8f4ffe33baff7707cd032fb463ef7b15e8d7054b8cd20badc90e93",
       "adapted": true,
-      "sha256": "511f4d93b0ab8f008c3ea0ada98b77cb1e7a77ae42b9287a32a3fc9c0679ceef",
+      "sha256": "4ab6d80e545ac521cece351bb4e001aca456f22cdf313f332eae3da7c5b434a3",
       "integration_sha256": "167b75dd90cf840b93f590cc91e288011a4777c851ee6b2f60322b9966d1ca21",
       "local_refinement": true
     },
@@ -1255,7 +1273,7 @@
       "destination": "skills/fusion-design-core/methods-routing.md",
       "source_sha256": "3793fff353db5ff9cafc98cca255a6838b72efcd27f7ddd43aa709592eebbc30",
       "adapted": true,
-      "sha256": "154a089f192d08e8fef82deaa06487f7b54ed2b75fd3e2ddf94c9af12baa1111",
+      "sha256": "e1ed479fdeaa1b6ec0193a31c4fc2c64babef7ba78d64802bd13aff9450e2041",
       "integration_sha256": "3bdbaa6ab9de625fdb4031eb51f41b85ca1c794e5619e0b91d81737d73d84756",
       "local_refinement": true
     },
@@ -1282,7 +1300,7 @@
       "destination": "skills/fusion-design-core/methods-ui.md",
       "source_sha256": "a439365430b4e07351f6ede017ec08052a866b220fc886d68a5df2ac222f5134",
       "adapted": true,
-      "sha256": "f6e63c7937cdd4369a6f0f184b6f678402b79b940eaf96319fce3fab376effce",
+      "sha256": "87b2ec010dd72187723c7314030d04dee27f277662274022a194bd288fe71051",
       "integration_sha256": "15196e12d6a7a675a1b324b9c2a0c2ef988d35a9f60ff8b72492b89190e7688c",
       "local_refinement": true
     },
@@ -1291,7 +1309,7 @@
       "destination": "skills/fusion-design-core/methods-visual.md",
       "source_sha256": "b44611081d536ab13bb32bc57ed54b47c972ac0b9d3080de45900c652e730f53",
       "adapted": true,
-      "sha256": "0286be19543e151290474a36b971ffeea8e2958313e4acdd7243641237bf4949",
+      "sha256": "7c3d1a11ff6695a6b913b78491ac36d3d486e5f42279660094f72b0ad6b7dbbc",
       "integration_sha256": "179d348b748c64864008c5d73219352b6de0f3f978b92b1ddeecf6715cfb431d",
       "local_refinement": true
     },
@@ -1937,7 +1955,7 @@
       "destination": "skills/fusion-design-core/templates.md",
       "source_sha256": "6f3ad6f0e2848476e3f5b5872b982012816cbddf444d7aff35a109d3cb684668",
       "adapted": true,
-      "sha256": "d880284a298a0300c9976bd7ec30899e4836c745a31bdfd1ee70a10a19abfb1c",
+      "sha256": "3605f4a90cf8fe77403249ed7f15e0fd27b0a2d8bd66687a4dc739987f376884",
       "integration_sha256": "6f3ad6f0e2848476e3f5b5872b982012816cbddf444d7aff35a109d3cb684668",
       "local_refinement": true
     },
@@ -3358,7 +3376,7 @@
       "source": null,
       "destination": "skills/fusion-design-core/methods-creative-concept.md",
       "source_sha256": null,
-      "sha256": "85d41d99e8e74cf3fb9e9fea5b94a4e13bab19620806467f7b0863c3feeb3cd1",
+      "sha256": "392004943943a5c7123ea5ffa8df7767574380f9e063ecc09c9cc3975a4e4c71",
       "adapted": false,
       "origin": "local-extension"
     },
@@ -3366,7 +3384,7 @@
       "source": null,
       "destination": "skills/fusion-design-core/methods-deliverable-routing.md",
       "source_sha256": null,
-      "sha256": "5aa29e8636c780dac75a3995349362bff29a463e941094ce84c4af0df55b9ace",
+      "sha256": "c948458a03cb7f5f6a8a0e886c36058eee26033c45ccb1fa704dd285f53e32a5",
       "adapted": false,
       "origin": "local-extension"
     },
@@ -3374,7 +3392,7 @@
       "source": null,
       "destination": "skills/fusion-design-core/workflow-product-interface.md",
       "source_sha256": null,
-      "sha256": "aba8959fc184f5784af8a0ec4a323c7307e40368f3d9b8ad9a1130dae6524732",
+      "sha256": "010d6fc08ad8fadeec1ab287ece914132b6165fb49b0a4148cf4e69128318a0d",
       "adapted": false,
       "origin": "local-extension"
     },
