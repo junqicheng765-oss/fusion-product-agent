@@ -255,7 +255,7 @@
       "destination": "skills/fusion-design-core/SKILL.md",
       "source_sha256": "d9f64406baf6b29bc2777891ac23d2094fd7fc32bc6f51569708e471e0f92288",
       "adapted": true,
-      "sha256": "84f698e9a898aa1446906223bf2f1078225cbe75902427581c5fc62ca1548d3c",
+      "sha256": "ab7c3114eed4bebe1486a70dc34c705877c68500b0130121766e3f00da7c2756",
       "integration_sha256": "279ceac5b523bf90a23cfa308d093443be667890fcb94417b4f7e7c79e2c83c6",
       "local_refinement": true
     },

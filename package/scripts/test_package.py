@@ -24,6 +24,29 @@ def run():
     install = load('fusion_install', ROOT / 'scripts/install.py')
     checker = load('delivery_check', ROOT / 'skills/fusion-product-agent/scripts/check_delivery.py')
     checks = []
+    product_entry = (ROOT / 'skills/fusion-product-agent/SKILL.md').read_text(encoding='utf-8')
+    figma_entry = (ROOT / 'skills/fusion-figma-workflow/SKILL.md').read_text(encoding='utf-8')
+    figma_execution = (ROOT / 'skills/fusion-figma-workflow/references/figma-execution.md').read_text(encoding='utf-8')
+    task_package = (ROOT / 'skills/fusion-figma-workflow/references/task-package.md').read_text(encoding='utf-8')
+    initialization = (ROOT / 'skills/fusion-figma-workflow/references/initialization.md').read_text(encoding='utf-8')
+    routing = (ROOT / 'skills/fusion-product-agent/references/design-and-demo.md').read_text(encoding='utf-8')
+    formal_delivery = (ROOT / 'skills/fusion-product-agent/references/formal-design-delivery.md').read_text(encoding='utf-8')
+    assert 'HTML、代码预览、截图或仅写好的提示词都不能替代' in product_entry
+    assert '标为 Figma Agent 的页面不得自行改走 HTML' in figma_entry
+    assert '不继续该页 Demo 还原' in figma_execution
+    assert 'Figma Agent 执行证据' in task_package
+    assert '通过 Question 一次提出两种选择' in initialization
+    assert '选择 HTML 后记录本轮本地路线' in initialization
+    assert '没有可用账号不等于已有 Figma 稿失效' in initialization
+    assert '账号与执行条件' in task_package
+    assert '不能仅凭“HTML”“Demo”或“Figma”' in routing
+    assert '接单时传入逐页任务包' in routing
+    assert '用户指定制作方式' in task_package
+    assert '有账号但本轮缺少 Agent 权益' in initialization
+    assert '只有本轮明确同时要求正式 Demo' in formal_delivery
+    assert '仅交 HTML 设计稿或代码 Demo' in (ROOT / 'skills/fusion-figma-workflow/references/preflight.md').read_text(encoding='utf-8')
+    checks.append('selected Figma Agent route cannot be replaced by HTML and requires editable-node evidence before Demo reconstruction')
+    checks.append('request intent, explicit tool choice, unavailable Figma capabilities, and HTML design scope remain distinct')
     with tempfile.TemporaryDirectory(prefix='fusion-package-test-') as tmp:
         base = Path(tmp)
         for mode in ['skill', 'agent']:
