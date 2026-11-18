@@ -174,6 +174,10 @@ Agent 必须同时从 **「一、用户可用性审查（好不好用）」**、
 
 ### 0.3 交付前强制终审（最后一步；用整套方法论验收成品，不可跳过）
 
+界面成果先回查技能 `fusion-product-agent` 内 `references/design-preparation.md` 的完成依据：现状、主稿/成品要求、有效路线选择、实际目标及能力是否与本轮成品一致。缺真实决定或执行证据时保留候选和具体缺口，回补后再判相关交付，不因页面已经生成而倒填确认；不让非界面或纯研究任务补无关配置。
+
+终审同时执行[布局优先表达](../fusion-product-agent/references/copy-quality.md#布局优先表达)门槛：结合实际画面复核页头、区域说明、控件周边、表格页脚和状态文案，不能只对字表。仍有无增量解释则本轮相关范围不通过；回产品同一文案基线修正并同步成品，摘要保留删除/保留理由与复验位置。必要信息及保护项按该标准处理；不可访问的画面只标未验证。
+
 成品由整套方法论推出，验收也用整套方法论：问题与价值、成功标准、流程、交互、UI、视觉、动效、验证，逐层对照**最终成品**检查。条目见 `SKILL.md`「审查不通过必须改完再交」的 A–H 共 25 条。几何脚本只覆盖 UI 层的对齐、分区碰撞和图标来源，跑过脚本不等于审过。
 
 1. **先以设计总监视角看成品。** 用 `Read` 打开成品截图（Figma 稿用导出图），核对是否达到最初的设计目标、功能与交互控件是否完备合理、风格与材质是否到位，并用 `side_by_side.py` 与同类成熟产品截图并排比对；仅 DS1 KV 样张按 0.1 使用适用的视觉参考。若交付了 HTML/代码界面，再运行 `python3 scripts/ui_geometry_audit.py <html文件> --width <目标宽> --height <目标高>`；多页面的预设路线运行 `python3 scripts/style_consistency_audit.py <所有页面> --preset <预设>`，DS2 任务推导规格路线运行 `python3 scripts/style_consistency_audit.py <所有页面>` 并按 0.1/DS5 补齐 DS2 逐项数值与状态证据，两项均须通过；对比度运行 `python3 scripts/color_intelligence.py contrast --css <主题CSS>`、无障碍运行 `python3 scripts/a11y_audit.py <html文件>`。可操作 Demo 还要按主路径实际点一遍，包括一个失败分支。不看图、不走路径，不算审过。

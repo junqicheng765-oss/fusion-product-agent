@@ -70,6 +70,8 @@ description: 在 Fusion Product Agent 中执行 Figma 设计工作流，检查�
 
 ## 1. 初始化与恢复
 
+先引用或补齐同包技能 `fusion-product-agent` 内 `references/design-preparation.md` 的准备依据；直接调用本模块也适用，不用“已提Figma”代替主稿、目标与授权核对。已有明确工具/文件/动作要求直接复用其范围，缺口只补必要项。
+
 读取 [设计能力初始化与复用](references/initialization.md)，先按设计专家 TR0（技能 `fusion-design-core` 内的 `methods-tool-routing.md`） 推荐与确认制作路线。本模块在 Figma 路线已明确选择后执行；只读能力和目标检查可先做。已有本产品主稿优先推荐沿用，但没有覆盖本轮的明确选择时须说明理由并请人决定；已有批准直接引用，不重复确认。首次制作前展示推荐、目标、能力和取舍，未获明确选择不写入或生成。
 
 按本次动作逐项验证，不把全部工具当作所有任务的共同前提：

@@ -93,6 +93,45 @@
         "version": "0.3.6-rc.15",
         "date": "2026-11-10",
         "scope": "Cross-document history context and focus eligibility, asynchronous rebuild ordering and real keyboard verification; preserve established design methods."
+      },
+      {
+        "version": "0.3.6-rc.22",
+        "date": "2026-11-17",
+        "scope": "Independent AI copy generation and checking by target users/positioning; human decisions only for unresolved critical meaning or protected content; readable exact-text review.",
+        "files": [
+          "skills/fusion-design-core/SKILL.md",
+          "skills/fusion-design-core/framework.md",
+          "skills/fusion-design-core/methods-close.md",
+          "skills/fusion-design-core/methods-creative-concept.md",
+          "skills/fusion-design-core/methods-deliverable-routing.md",
+          "skills/fusion-design-core/methods-intake.md",
+          "skills/fusion-design-core/methods-routing.md",
+          "skills/fusion-design-core/methods-ui.md",
+          "skills/fusion-design-core/methods-visual.md",
+          "skills/fusion-design-core/templates.md",
+          "skills/fusion-design-core/workflow-product-interface.md"
+        ]
+      },
+      {
+        "version": "0.3.6-rc.27",
+        "issue": "Auxiliary copy necessity and rendered delivery gate",
+        "files": [
+          "skills/fusion-design-core/methods-ui.md",
+          "skills/fusion-design-core/methods-close.md",
+          "skills/fusion-figma-workflow/references/demo-review.md"
+        ]
+      },
+      {
+        "version": "0.3.6-rc.28",
+        "issue": "Shared preparation before any interface production",
+        "files": [
+          "skills/fusion-design-core/SKILL.md",
+          "skills/fusion-design-core/methods-tool-routing.md",
+          "skills/fusion-design-core/workflow-product-interface.md",
+          "skills/fusion-design-core/methods-close.md",
+          "skills/fusion-figma-workflow/SKILL.md",
+          "skills/fusion-figma-workflow/references/initialization.md"
+        ]
       }
     ],
     "changed_imported_files": [
@@ -115,7 +154,7 @@
       "source_sha256": "7489045df0d6ed26e43e585291f312b5ae607c595160e99921c8464cbde4f9e6",
       "adapted": true,
       "excerpt": false,
-      "sha256": "a01ec3b9e86f30475cfc9039e8ad88b036a15adabf11ea6ed22fa44b2d36d5b9",
+      "sha256": "8daa5eb796c615d245518741790522bbc7b7c04adf263ae62eec90f0e6a9996d",
       "integration_sha256": "da608fd4fcf7d5f0ed6179070a961dc4243895f9529a449b1af5721ad351953b",
       "local_refinement": true
     },
@@ -145,7 +184,7 @@
       "source_sha256": "e883411cb983bd411bf2cc4647a261256569e0c3a6120d47245391901c1fd76e",
       "adapted": true,
       "excerpt": false,
-      "sha256": "ffd7343c5470f94e94316876b696d89ed527c7dc08049a14d2f128bf49622e95",
+      "sha256": "39bf8d1707b89bfd4b0cc69c4ce832707fd4d0328de3b7d91f7b01aaba410de8",
       "integration_sha256": "0ce64cef2327eb82a6415615a0d340056089e08be20ee047a89f76de9c736002",
       "local_refinement": true
     },
@@ -175,7 +214,7 @@
       "source_sha256": "7e0f27da82c85e21076552f085661a68825790c5b78dafb9a5cd9cb0678f09b0",
       "adapted": true,
       "excerpt": false,
-      "sha256": "99436f220a7e880a21d27d0c706b73f145578ed5c43bbd95927aced722b98e7c",
+      "sha256": "a20cc3900d7398e81da3c6a1ccea2460f566758ec0c6f01ce503173debe23fdc",
       "integration_sha256": "771a70040d4b0b2f89a33e6aa17b76247dc012bd3574744c324a4662d48aa3a3",
       "local_refinement": true
     }

@@ -2,7 +2,7 @@
 name: fusion-product-agent
 description: 融合产品锤：先辨清本次动作、项目对象与终点，按授权和改动影响处理咨询、局部迭代或完整产品任务；构建必要领域需求、规则、方案、设计、Demo、PRD及交接。适用于缺乏产品和业务领域知识的使用者；设计是产品主线内的环节，由同包设计能力承接。
 metadata:
-  version: "0.3.6-rc.26"
+  version: "0.3.6"
 ---
 
 # 融合产品锤
@@ -27,7 +27,7 @@ metadata:
 | 用户选择/委托、有效决定变更、暂停或恢复 | [对话与状态](references/dialogue-and-state.md)，只问影响当前判断的真实缺口；选择题按[单选/多选交互](references/question-interaction.md)匹配真实控件 |
 | 异常规格、呈现、恢复与验收 | [异常分层](references/exception-layers.md)：先辨必需、正常变式、增强与假设；采用范围形成[异常与文案对应](assets/exception-page-map.md)，制作按[呈现复用](references/exception-presentation-reuse.md)核对 |
 | 界面文字编写/审查/修改 | 局部先取[局部修订](references/product-copy.md#局部文案修订)，新基线按[独立步骤](references/product-copy.md)；应用[质量标准](references/copy-quality.md)，按需用[文案模板](assets/interface-copy.md) |
-| 页面、交互、视觉或Demo | 先核对有效产品输入与[产品到设计交接](references/design-and-demo.md)，再调用同包技能 `fusion-design-core` 的 `SKILL.md`；不自行另跑旧设计方法 |
+| 页面、交互、视觉或Demo | 制作前执行[设计准备](references/design-preparation.md)，核对有效产品输入与[交接](references/design-and-demo.md)，再调用同包 `fusion-design-core` 的 `SKILL.md` |
 | Figma配置、设计或还原 | [Figma接入](references/figma-adapter.md)及同包技能 `fusion-figma-workflow` 的 `SKILL.md`，核对授权文件、工具与账号，不乱建项目 |
 | 共用组件/规则及跨页变更 | [共用基线](references/shared-components-and-rules.md)：优先已有资产，维护允许变体、使用位置与共享影响，不另造规则/文案副本 |
 | 资金、权限、不可逆、异步/并发、多系统责任 | [复杂系统](references/complex-systems.md)，按风险加深；页面少不能豁免高影响问题 |
@@ -48,9 +48,9 @@ metadata:
 
 产品主线依据目标用户、产品定位与真实任务，独立生成、核对并维护可打开的文案基线，设计直接使用；普通新编或改字在有效任务范围内由AI完成，不自动请求人工审核。只有尚未解决的关键含义/承诺/品牌取舍或明确保护项才按[关键文案确认](references/product-copy.md#ai自主生成与关键文案确认)处理；内容变化回同一文案步骤，排版/呈现由设计判断。设计专家负责页面职责、控件、交互、风格、组件/素材及QA0，可以质疑上游建议；影响业务规则或已确认范围时回传产品主线，不能把自检当业务批准。已有研究和决定复用，风格等有效人工选择与设计停止点按设计方法保留，不被“少提问/合并步骤”跳过。
 
-界面遵循[布局优先表达](references/copy-quality.md#布局优先表达)：避免多余的辅助标签和描述，用布局与层级说明关系；必要标识、风险与操作帮助仍保留。随文案交设计并做实屏复核。
+界面执行[布局优先表达](references/copy-quality.md#布局优先表达)：默认不补辅助说明；删除无增量解释，必要信息保留并说明理由。文案就绪及设计/前端实屏复核均检查，冗余未改不得报通过。
 
-已有本产品Figma主稿或已选Figma时，先在授权文件完成主稿：旧页直接精修，新整页按需Figma Agent生成再精修，之后由Dev Mode / MCP按同版设计还原。明确本地路线才走本地制作；配置/权限/现状稿缺口及可选路线按Figma接入与设计交接处理，不把HTML冒充已修改Figma。
+界面制作均先做设计准备，核对现状资产、主稿要求、路线决定、目标与能力；不能因只说Demo就直接选代码。已有Figma主稿或已选Figma时，在授权文件完成主稿：旧页精修，新整页按需Agent生成再精修，同版还原。明确本地路线才本地制作；缺项按接入引导，不静默换载体。
 
 Demo按[正式产品的本地前端](references/formal-design-delivery.md)交付：约定范围内界面、交互、文案与目标生产规格一致；只允许服务接入层使用本地数据/受控返回，不能放演示解释、删必要交互或降低前端标准。探索稿只服务其明确问题，不自动成为正式主稿。画面、操作和服务接入分别验证，不能以静态图代替可操作体验或以模拟代替生产验收。
 

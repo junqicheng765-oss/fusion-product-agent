@@ -4,9 +4,9 @@
   "files": {
     "skills/fusion-design-core/SKILL.md": {
       "baseline_sha256": "279ceac5b523bf90a23cfa308d093443be667890fcb94417b4f7e7c79e2c83c6",
-      "sha256": "0833cc63fdf9cf056a3607a723860d73da7dd1af6155c09810ee3e080db57536",
+      "sha256": "27e29e899fbed111a8e82770cce502d0ab1d3d12bf83a610734e0a47d28dd626",
       "patch": "patches/skills/fusion-design-core/SKILL.md.patch",
-      "patch_sha256": "2b655190d9c940483bacafd224bcf07d3dd77a8b18392c4d9da5d5cb150d3e7d"
+      "patch_sha256": "b16d65c9d4a6b211c30d1726fe6ab773c1d41fcad45d0b9e455cc656568fd04f"
     },
     "skills/fusion-design-core/WORKFLOW-REVIEW.md": {
       "baseline_sha256": "743cd0c19b0caf5fa93a36f670ffa57d9db2d4ff03981925ccd13f819e3efd3d",
@@ -22,9 +22,9 @@
     },
     "skills/fusion-design-core/methods-close.md": {
       "baseline_sha256": "f5d91bee14443e534a03ab0f0b6a9171cd3952a22f67b7dc6ffe2fab94e13f36",
-      "sha256": "01b1afb83b6cd15124d5cae3c34ebfb37c447ccae95249758fe30a8645216355",
+      "sha256": "6a0cfda7aeb2c1a08d0a57b8a697993af91eef9e7852a95246d687f4867ad5e9",
       "patch": "patches/skills/fusion-design-core/methods-close.md.patch",
-      "patch_sha256": "fd8e46b82488191c783e7a21433f4e7353539c6dee56b7256f137f71aecabb00"
+      "patch_sha256": "fe0c89875131019002af3316687126af119e4c6c9943c09404a0e7a9aaccc929"
     },
     "skills/fusion-design-core/methods-color.md": {
       "baseline_sha256": "58bd7e9579bab308d51d2716cf6af65ac898e1f79f07e726081dbe8d92dc65a5",
@@ -118,15 +118,15 @@
     },
     "skills/fusion-design-core/methods-tool-routing.md": {
       "baseline_sha256": "792a3a3f0066c3b6c0c488751b5b819638b9c32c5ada005da8affd44bb4f3afe",
-      "sha256": "7a7e3c7dd959773c70ce6115fc6217016baa2e6fb8aa035866450771ecd9943e",
+      "sha256": "3108a0cf9c164d632a99ff93c452f7ba3fa92f7e2aab9e7b48a0597c4af3b038",
       "patch": "patches/skills/fusion-design-core/methods-tool-routing.md.patch",
-      "patch_sha256": "2337b222682b622032baba60e8992a51efb0d823e98d8d167a3f0c9289627b10"
+      "patch_sha256": "55086100e4e632f9736d2549e3139e33f698886b7115fef0708252fd8244206f"
     },
     "skills/fusion-design-core/methods-ui.md": {
       "baseline_sha256": "15196e12d6a7a675a1b324b9c2a0c2ef988d35a9f60ff8b72492b89190e7688c",
-      "sha256": "87b2ec010dd72187723c7314030d04dee27f277662274022a194bd288fe71051",
+      "sha256": "672698dffecb343a5b86179b8fd6540450fddcbcc81937565cc0d56b08a79d3b",
       "patch": "patches/skills/fusion-design-core/methods-ui.md.patch",
-      "patch_sha256": "52a0284658b00f9e4c493462ef2db923c3c7c2845b9346265103b5707207ed39"
+      "patch_sha256": "0d675dc989308907862320a5643c8362e43becb9990e2c497448c5ded92dbc8a"
     },
     "skills/fusion-design-core/methods-visual.md": {
       "baseline_sha256": "179d348b748c64864008c5d73219352b6de0f3f978b92b1ddeecf6715cfb431d",
@@ -148,9 +148,9 @@
     },
     "skills/fusion-figma-workflow/SKILL.md": {
       "baseline_sha256": "da608fd4fcf7d5f0ed6179070a961dc4243895f9529a449b1af5721ad351953b",
-      "sha256": "a01ec3b9e86f30475cfc9039e8ad88b036a15adabf11ea6ed22fa44b2d36d5b9",
+      "sha256": "8daa5eb796c615d245518741790522bbc7b7c04adf263ae62eec90f0e6a9996d",
       "patch": "patches/skills/fusion-figma-workflow/SKILL.md.patch",
-      "patch_sha256": "746ce9bd2b00cc7adab27d7279fab657c4e5aa48956b72bbfa6af97ed78190f8"
+      "patch_sha256": "fee99fb009bfd8cfbd272beb602ff3b77acc8de0ff187e0433757417cd932011"
     },
     "skills/fusion-figma-workflow/references/figma-execution.md": {
       "baseline_sha256": "1c7aa678a72b1fa92d8b976e4f87c9c126d0ea0a0cc6d60626d6504669267925",
@@ -160,9 +160,9 @@
     },
     "skills/fusion-figma-workflow/references/initialization.md": {
       "baseline_sha256": "0ce64cef2327eb82a6415615a0d340056089e08be20ee047a89f76de9c736002",
-      "sha256": "ffd7343c5470f94e94316876b696d89ed527c7dc08049a14d2f128bf49622e95",
+      "sha256": "39bf8d1707b89bfd4b0cc69c4ce832707fd4d0328de3b7d91f7b01aaba410de8",
       "patch": "patches/skills/fusion-figma-workflow/references/initialization.md.patch",
-      "patch_sha256": "d009f0bcc3edb365d545025ca559b36b9e524a54448d31de6970b8c70f28f35b"
+      "patch_sha256": "78685a78f02b1c7baec746630870f25367674a7404c4b8d54e1a6824f0d0727c"
     },
     "skills/fusion-figma-workflow/references/preflight.md": {
       "baseline_sha256": "c1cc9b14fd7984308e1f40a245b9c3f753c045bcd8216f15c09ebb2f4e7508fb",
@@ -232,9 +232,9 @@
     },
     "skills/fusion-figma-workflow/references/demo-review.md": {
       "baseline_sha256": "771a70040d4b0b2f89a33e6aa17b76247dc012bd3574744c324a4662d48aa3a3",
-      "sha256": "99436f220a7e880a21d27d0c706b73f145578ed5c43bbd95927aced722b98e7c",
+      "sha256": "a20cc3900d7398e81da3c6a1ccea2460f566758ec0c6f01ce503173debe23fdc",
       "patch": "patches/skills/fusion-figma-workflow/references/demo-review.md.patch",
-      "patch_sha256": "1056f76ff7c6b9456fd5019c64a260e5b17b9a77e9163e671570f67db11f6bd6"
+      "patch_sha256": "d76670da5f26fa2ad4ea0137bd1cb79228d2cc72ab86df63053791d2e41ef010"
     },
     "skills/fusion-figma-workflow/references/design-to-demo.md": {
       "baseline_sha256": "ab27a27d9b21916875f98ea1cf2fea23195723ae239eb4c19e96d531cb69244e",
@@ -254,7 +254,7 @@
     },
     "skills/fusion-design-core/workflow-product-interface.md": {
       "file": "extensions/skills/fusion-design-core/workflow-product-interface.md",
-      "sha256": "010d6fc08ad8fadeec1ab287ece914132b6165fb49b0a4148cf4e69128318a0d"
+      "sha256": "61885ba57059b560744773f5fe3a18ee9798d824ea2a69cdeb5ab1bbf3019f16"
     }
   },
   "integrated_prs": [
@@ -1357,6 +1357,27 @@
         "skills/fusion-design-core/methods-visual.md",
         "skills/fusion-design-core/templates.md",
         "skills/fusion-design-core/workflow-product-interface.md"
+      ]
+    },
+    {
+      "version": "0.3.6-rc.27",
+      "issue": "Auxiliary copy necessity and rendered delivery gate",
+      "files": [
+        "skills/fusion-design-core/methods-ui.md",
+        "skills/fusion-design-core/methods-close.md",
+        "skills/fusion-figma-workflow/references/demo-review.md"
+      ]
+    },
+    {
+      "version": "0.3.6-rc.28",
+      "issue": "Shared preparation before any interface production",
+      "files": [
+        "skills/fusion-design-core/SKILL.md",
+        "skills/fusion-design-core/methods-tool-routing.md",
+        "skills/fusion-design-core/workflow-product-interface.md",
+        "skills/fusion-design-core/methods-close.md",
+        "skills/fusion-figma-workflow/SKILL.md",
+        "skills/fusion-figma-workflow/references/initialization.md"
       ]
     }
   ]
