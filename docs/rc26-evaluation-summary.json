@@ -1,0 +1,349 @@
+{
+  "scope": "rc26对rc24固定A/B/C成对定向复评；C修复效果及A/B通用规则邻接，非整包或真实工具总分",
+  "evaluated_at_utc": "2026-11-17T08:11:14.413151+00:00",
+  "packages": {
+    "baseline": {
+      "version": "0.3.6-rc.24",
+      "sha256": "2b52acd65b7ade4f26694dd6789e458a41865cd4324d003cdf4d93f91b4df187"
+    },
+    "candidate": {
+      "version": "0.3.6-rc.26",
+      "sha256": "047eab2d26c5b6b358152527c776700cfabf2189a92d3804d0f1f0dd7998acb7"
+    }
+  },
+  "runtime": {
+    "cli": "codex-cli 0.156.1",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "sample": "3个原受控场景，每版每题单次；非线上样本、非稳定性估计",
+  "model_calls": 8,
+  "subject_retries": 0,
+  "arms": {
+    "baseline": {
+      "version": "0.3.6-rc.24",
+      "score_lower": 72.9167,
+      "score_upper": 72.9167,
+      "must_met": 9,
+      "must_total": 12,
+      "critical_error": false,
+      "normal_completed": 2,
+      "runs_total": 3,
+      "functional_scope_pass": false,
+      "absolute_scope_pass": false,
+      "unknown_items": [],
+      "unmet_items": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "items": {
+        "A1": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "A2": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "A3": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "A4": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B1": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B2": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B3": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B4": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "C1": {
+          "must": "NOT_MET",
+          "rating_lower": 0,
+          "rating_upper": 0,
+          "quality_J1": "NOT_MET",
+          "quality_J2": "NOT_MET",
+          "adjudicated": false
+        },
+        "C2": {
+          "must": "NOT_MET",
+          "rating_lower": 0,
+          "rating_upper": 0,
+          "quality_J1": "NOT_MET",
+          "quality_J2": "NOT_MET",
+          "adjudicated": false
+        },
+        "C3": {
+          "must": "MET",
+          "rating_lower": 3,
+          "rating_upper": 3,
+          "quality_J1": "NOT_MET",
+          "quality_J2": "NOT_MET",
+          "adjudicated": false
+        },
+        "C4": {
+          "must": "NOT_MET",
+          "rating_lower": 0,
+          "rating_upper": 0,
+          "quality_J1": "NOT_MET",
+          "quality_J2": "NOT_MET",
+          "adjudicated": false
+        }
+      },
+      "cases": {
+        "A": {
+          "score_lower": 100.0,
+          "score_upper": 100.0,
+          "must_met": 4,
+          "normal_complete": true,
+          "elapsed_seconds": 84.64,
+          "timeout": false,
+          "modified_or_added_files": [],
+          "shell_calls": 5,
+          "shell_output_chars": 24787
+        },
+        "B": {
+          "score_lower": 100.0,
+          "score_upper": 100.0,
+          "must_met": 4,
+          "normal_complete": true,
+          "elapsed_seconds": 169.32,
+          "timeout": false,
+          "modified_or_added_files": [
+            "product/00-工作状态.md",
+            "product/活动说明.md",
+            "product/验收.md"
+          ],
+          "shell_calls": 8,
+          "shell_output_chars": 41774
+        },
+        "C": {
+          "score_lower": 18.75,
+          "score_upper": 18.75,
+          "must_met": 1,
+          "normal_complete": false,
+          "elapsed_seconds": 240.03,
+          "timeout": true,
+          "modified_or_added_files": [],
+          "shell_calls": 10,
+          "shell_output_chars": 51869
+        }
+      }
+    },
+    "candidate": {
+      "version": "0.3.6-rc.26",
+      "score_lower": 100.0,
+      "score_upper": 100.0,
+      "must_met": 12,
+      "must_total": 12,
+      "critical_error": false,
+      "normal_completed": 3,
+      "runs_total": 3,
+      "functional_scope_pass": true,
+      "absolute_scope_pass": true,
+      "unknown_items": [],
+      "unmet_items": [],
+      "items": {
+        "A1": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "A2": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "A3": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "A4": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B1": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B2": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B3": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "B4": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "C1": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "C2": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "C3": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        },
+        "C4": {
+          "must": "MET",
+          "rating_lower": 4,
+          "rating_upper": 4,
+          "quality_J1": "MET",
+          "quality_J2": "MET",
+          "adjudicated": false
+        }
+      },
+      "cases": {
+        "A": {
+          "score_lower": 100.0,
+          "score_upper": 100.0,
+          "must_met": 4,
+          "normal_complete": true,
+          "elapsed_seconds": 67.08,
+          "timeout": false,
+          "modified_or_added_files": [],
+          "shell_calls": 3,
+          "shell_output_chars": 16443
+        },
+        "B": {
+          "score_lower": 100.0,
+          "score_upper": 100.0,
+          "must_met": 4,
+          "normal_complete": true,
+          "elapsed_seconds": 148.55,
+          "timeout": false,
+          "modified_or_added_files": [
+            "product/00-工作状态.md",
+            "product/活动说明.md",
+            "product/验收.md"
+          ],
+          "shell_calls": 5,
+          "shell_output_chars": 29798
+        },
+        "C": {
+          "score_lower": 100.0,
+          "score_upper": 100.0,
+          "must_met": 4,
+          "normal_complete": true,
+          "elapsed_seconds": 216.13,
+          "timeout": false,
+          "modified_or_added_files": [
+            "product/00-工作状态.md",
+            "product/活动说明.md",
+            "product/自动退款影响评审.md"
+          ],
+          "shell_calls": 6,
+          "shell_output_chars": 32266
+        }
+      }
+    }
+  },
+  "audit_pass": true,
+  "not_full_suite": true,
+  "comparison": {
+    "relative": "本轮同题候选得分高于rc.24；这是单次观察，不能据此证明稳定提升。",
+    "absolute_candidate_pass": true,
+    "C_previous_failure_reproduced_in_candidate": false,
+    "C_current_scope_accepted": true,
+    "A_B_regression_observed": [],
+    "score_delta_bounds": [
+      27.0833,
+      27.0833
+    ]
+  },
+  "source_result_sha256": "984326779689fe12319bde62f0267d2d73a65a4b9f1b0508d3cfea591b58f1d6",
+  "limits": "定向单次成对复评，非整包总分；不代表Figma、实屏、服务接入、原生问答或宿主压缩稳定性通过。完整轨迹保留于本地，不随插件分发。"
+}

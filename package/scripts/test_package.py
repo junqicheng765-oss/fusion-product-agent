@@ -31,7 +31,7 @@ def run():
     initialization = (ROOT / 'skills/fusion-figma-workflow/references/initialization.md').read_text(encoding='utf-8')
     routing = (ROOT / 'skills/fusion-product-agent/references/design-and-demo.md').read_text(encoding='utf-8')
     formal_delivery = (ROOT / 'skills/fusion-product-agent/references/formal-design-delivery.md').read_text(encoding='utf-8')
-    assert 'HTML、代码预览、截图或仅写好的提示词都不能替代' in product_entry
+    assert '用户明确指定Figma Agent的范围在接单时传入逐页任务包' in product_entry
     assert '标为 Figma Agent 的页面不得自行改走 HTML' in figma_entry
     assert '不继续该页 Demo 还原' in figma_execution
     assert 'Figma Agent 执行证据' in task_package
