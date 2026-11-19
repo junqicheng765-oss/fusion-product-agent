@@ -32,7 +32,7 @@ codex plugin add fusion-product-agent@fusion-product-agent
 
 ## 能力与验证边界
 
-本版包含产品主入口、三项设计 Skill 及一项 Figma 执行 Skill。插件声明 IconScout MCP，仍需实际账号及授权；安装不代表 Figma、浏览器、Computer Use、生图或付费素材权限已具备。宿主发现、实际调用和设计效果分别验证。
+本版包含产品主入口、统一设计核心及 Figma 执行工作流三项 Skill。插件声明 IconScout MCP，仍需实际账号及授权；安装不代表 Figma、浏览器、Computer Use、生图或付费素材权限已具备。宿主发现、实际调用和设计效果分别验证。
 
 不使用插件时，可按[项目级安装](../package/README.md)选择 Skill 或 Subagent 方式；已装插件无需重复建立同名入口。
 

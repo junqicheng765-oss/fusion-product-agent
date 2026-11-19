@@ -73,7 +73,7 @@
 
 实际制作前，设计专家按 TR0（技能 `fusion-design-core` 内的 `methods-tool-routing.md`） 结合成果、现有主稿与实际能力给出工具路线推荐、理由、修改位置和预期成果，请人明确确认。已有适用选择直接引用；已有 Figma 主稿优先推荐沿用，不自动替人选路。选定 Figma 后读取同包 执行工作流（技能 `fusion-figma-workflow` 内的 `SKILL.md`），在授权目标形成主稿，QA0 后按需要依据同版上下文还原 Demo；选定代码路线则在目标项目制作和实测。方向样张也须先有路线选择；工具缺失需变更载体时解释影响并重新确认，不能静默替换或承诺未验证的转换能力。
 
-辅助资料同包提供：UI/UX Pro Max（技能 `fusion-design-ui-ux-pro-max` 内的 `SKILL.md`） 用于设计知识检索，Impeccable（技能 `fusion-design-impeccable` 内的 `SKILL.md`） 用于对应的视觉制作/审视/精修。它们服务设计专家，不取代其主流程、制作路线和QA0结论。按需加载，不机械连续运行三套工作流。
+设计任务统一由技能 `fusion-design-core` 内的 `SKILL.md` 按当前动作分流；图表及专项检查按其 `references/design-support.md` 取用，沿用同一专业流程和QA0，不另启辅助Skill。Figma实际执行仍调用原同包工作流。
 
 设计模块的脚本必须从实际Skill目录调用；产物写到用户项目，不写能力包目录。Skill安装不代表MCP、浏览器、生图服务、账号与素材权限已具备。工具与授权按 [接入检查](figma-adapter.md)核实，不伪造调用。
 

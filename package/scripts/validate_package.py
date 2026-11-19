@@ -39,10 +39,10 @@ def validate():
     if not entry.startswith('---\nname: fusion-product-agent\n'):
         errors.append('main Skill frontmatter/name invalid')
     skills = list((ROOT / 'skills').glob('*/SKILL.md'))
-    design_skills = {'fusion-design-core', 'fusion-design-impeccable', 'fusion-design-ui-ux-pro-max'}
+    design_skills = {'fusion-design-core'}
     expected_skills = design_skills | {'fusion-product-agent', 'fusion-figma-workflow'}
     if {p.parent.name for p in skills} != expected_skills:
-        errors.append('expected product entry, three design Skills and bundled Figma execution Skill')
+        errors.append('expected product entry, unified design core and bundled Figma execution Skill')
     for p in skills:
         if not p.read_text(encoding='utf-8').startswith('---\nname: ' + p.parent.name + '\n'):
             errors.append('Skill frontmatter/name invalid: ' + p.parent.name)

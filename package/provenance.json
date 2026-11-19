@@ -116,7 +116,7 @@
       "skills/fusion-product-agent/knowledge/product-capability-model/standards/P1/cases.md": "5f518fad6fb45fb2ee76b22f0e60b3b8d15d9607737f12824ae47f9f20486690"
     }
   },
-  "runtime": "Product/domain runtime inherited from fusion 0.2.0; design runtime replaced by designer core and its complete bundled dependencies.",
+  "runtime": "Product/domain runtime with unified designer core and selected chart support; full Figma execution workflow retained.",
   "redistribution": "Local internal trial. No unified upstream redistribution license is asserted.",
   "base_package": {
     "version": "0.1.0",
@@ -138,8 +138,8 @@
     "branch": "feat/design-handoff-contract",
     "commit": "6dcc771bb7b5d0c5f4d2ca25fc13994af12c73a1",
     "inventory": "design-source.json",
-    "integration": "Replace previous fusion design runtime, not parallelize; keep domain/product reasoning and unique product baseline. Import full design core plus its auxiliary skill trees.",
-    "status": "Distribution version 0.3.0; structural and offline checks passed; real-project design effectiveness remains unverified."
+    "integration": "Designer core owns design execution; original full import is historical. rc.3 retires auxiliary runtime Skills and preserves selected chart data, core methods/assets and separate Figma execution.",
+    "status": "Local 0.3.7-rc.3 candidate; package checks and model validation reported separately."
   },
   "figma_execution_restoration": {
     "source": "JQ Product Agent 1.1.5",
@@ -147,5 +147,40 @@
     "design_judgment": "fusion-design-core",
     "execution": "fusion-figma-workflow",
     "scope": "Configuration reuse, authorized target, Figma Agent generation, Computer Use refinement, Dev Mode/MCP reconstruction and copy/interaction verification."
+  },
+  "current_consolidation": {
+    "version": "0.3.7-rc.3",
+    "date": "2026-11-19",
+    "source": "design-source.json",
+    "removed_skills": [
+      "fusion-design-impeccable",
+      "fusion-design-ui-ux-pro-max"
+    ],
+    "preserved": "Designer core methods/scripts/components/reference assets and complete seven-file Figma execution layer; selected chart data retained.",
+    "execution": "Action-scoped loading, same-task read reuse, incremental real artifact persistence and truthful final delivery.",
+    "model_validation": "NOT_RUN"
+  },
+  "preparation_candidate_revision": {
+    "version": "0.3.7-rc.4",
+    "date": "2026-11-19",
+    "parent_fixed_candidate": "0.3.7-rc.3",
+    "scope": "Carrier-undecided design preparation only; candidate artifact persistence is distinct from formal copy/design readiness.",
+    "runtime_changes": [
+      "skills/fusion-product-agent/references/design-preparation.md",
+      "skills/fusion-product-agent/references/product-copy.md"
+    ],
+    "preserved": "All design-core and Figma files unchanged from fixed rc.3; selected HTML/Figma production and formal copy requirements retained.",
+    "model_validation": "NOT_RUN"
+  },
+  "release_promotion": {
+    "version": "0.3.7",
+    "date": "2026-11-19",
+    "candidate": "0.3.7-rc.4",
+    "candidate_sha256": "a7388c52b6b7595dab169fa9b80895ddebdf230a573d5b2434f6346a6572f95a",
+    "runtime_rules_changed": false,
+    "design_preparation_evaluation": "PASS, 4/4 must items met by both independent reviewers, one candidate execution",
+    "full_suite_acceptance": "NOT_RUN",
+    "real_figma_integration": "NOT_RUN",
+    "historical_D2_reacceptance": "NOT_RUN"
   }
 }

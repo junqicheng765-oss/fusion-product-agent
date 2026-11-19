@@ -1,12 +1,12 @@
-# v0.3.7-rc.2 · 本地整合候选
+# v0.3.7-rc.3 · 本地整合候选
 
-2026-11-19：整合v0.3.7-rc.1阶段出口修复与GitLab MR !1设计交付/Figma Agent路线修改（6d1b950）。固定包接受独立定向复评，正式发布和本机运行插件仍为v0.3.6。
+2026-11-19：设计核心统一，移除两项辅助Skill独立入口；按当前动作加载规则、同任务已读复用、主体成果分段保存与及时交付。继承rc.2设计/Figma及阶段出口修改。尚未真实模型复测，不据包检查宣称设计质量或执行效率已通过；本轮不发布或安装。
 
-# 融合产品锤 v0.3.6
+# 融合产品锤 v0.3.7
 
-2026-11-18 正式版。包含产品主线、产品领域能力校验、专业设计、界面文案和 Figma 执行工作流，帮助使用者从业务想法形成需求、边界、界面体验及研发交接材料。
+正式版。载体未定的设计准备先保存实际候选与必要问题，不提前宣称正式文案或设计就绪；该分支独立复评四项必须项全部达到。包含产品主线、产品领域能力校验、专业设计、界面文案和 Figma 执行工作流，帮助使用者从业务想法形成需求、边界、界面体验及研发交接材料。
 
-本版承接 rc.28 的完整运行时内容。所有界面制作先执行[设计准备](skills/fusion-product-agent/references/design-preparation.md)，核对现状资产、正式主稿要求、路线、目标与执行条件；复用已有有效决定和配置。选定 Figma 后完成主稿，再按同版设计还原本地体验。
+本版承接 rc.2 有效产品与设计/Figma规则。所有界面制作先执行[设计准备](skills/fusion-product-agent/references/design-preparation.md)，核对现状资产、正式主稿要求、路线、目标与执行条件；复用已有有效决定和配置。选定 Figma 后完成主稿，再按同版设计还原本地体验。
 
 文案、设计与实屏检查采用同一[布局优先表达标准](skills/fusion-product-agent/references/copy-quality.md#布局优先表达)：删除没有新增信息价值的辅助文字，允许说明位为空，保留必要状态、风险、恢复及无障碍信息，审查结果和关键修改可见。
 
@@ -20,9 +20,7 @@
 
 - [fusion-product-agent](skills/fusion-product-agent/SKILL.md)：产品主线，提供目标、领域依据、规则、范围与验收预期；接回设计结果，核对业务与版本。
 - [fusion-design-core](skills/fusion-design-core/SKILL.md)：设计主责，负责设计研究、竞品、信息架构、流程/交互、风格、组件/素材、提示词与QA0终审。
-- [fusion-design-ui-ux-pro-max](skills/fusion-design-ui-ux-pro-max/SKILL.md)：按设计任务检索UI/UX方法与实现建议。
 - [fusion-figma-workflow](skills/fusion-figma-workflow/SKILL.md)：初始化与复用、工具/文件权限、生成/精修、真实画布证据、Dev Mode到Demo还原及文案/交互复核。
-- [fusion-design-impeccable](skills/fusion-design-impeccable/SKILL.md)：按需制作、审视和精修；服务设计主流程，不另立产品规则或覆盖QA0。
 
 旧设计判断方法已撤换；原有Figma配置、目标绑定、生成/精修、Dev Mode还原和专项复核由同包执行模块承接。产品能力模型保留原文，作为产品判断依据；它不与新设计模块争夺设计执行权。详见[替换范围与来源](SOURCE-MAP.md)。
 
@@ -47,7 +45,7 @@ python3 scripts/install.py --project /absolute/path/to/project --mode skill --dr
 python3 scripts/install.py --project /absolute/path/to/project --mode skill
 ```
 
-五项Skill完整复制到项目`.agents/skills/`，新会话使用`$fusion-product-agent`。
+三项Skill完整复制到项目`.agents/skills/`，新会话使用`$fusion-product-agent`。
 
 项目级Subagent：
 
@@ -56,11 +54,11 @@ python3 scripts/install.py --project /absolute/path/to/project --mode agent --dr
 python3 scripts/install.py --project /absolute/path/to/project --mode agent
 ```
 
-五份完整资源复制到项目`.codex/resources/`，注册一个产品主Subagent。子Agent按相邻路径读取设计模块，不注册第二套项目Skill，也不自动启动额外Agent。主任务统一向用户提问。
+三份完整资源复制到项目`.codex/resources/`，注册一个产品主Subagent。子Agent按相邻路径读取设计模块，不注册第二套项目Skill，也不自动启动额外Agent。主任务统一向用户提问。
 
 两种安装方式互斥；任一同名资源已存在时拒绝整个安装，不覆盖本地定制；复制中途失败撤回本次资源。安装记录包含所有资源路径与摘要。既有项目配置保持原样，无配置时按原安装器规则写入最小Agent配置；不改全局设置。
 
-包内插件元数据同时指向五项Skill和IconScout MCP声明。项目安装器仅复制规则/资源，不修改宿主MCP配置。首次安装后新会话加载；文件存在不代表运行已验证。
+包内插件元数据同时指向三项Skill和IconScout MCP声明。项目安装器仅复制规则/资源，不修改宿主MCP配置。首次安装后新会话加载；文件存在不代表运行已验证。
 
 ## 工具条件
 
@@ -79,6 +77,6 @@ python3 scripts/test_package.py
 
 校验范围见[验证说明](VALIDATION.md)。安装清单`.codex/fusion-product-agent-install.json`包含`resources`及每份资源的摘要；卸载或升级要检查这些资源是否被本地修改，保留项目产物与定制，不整体删除`.agents`或`.codex`。旧版本仍用旧记录处理。
 
-专业设计来源固定为同事分支`6dcc771`，见[设计来源清单](design-source.json)；原JQ 1.1.5的Figma执行层及本地适配见[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。脚本、组件和素材未删改。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
+专业设计来源固定为同事分支`6dcc771`，见[设计来源清单](design-source.json)；原JQ 1.1.5的Figma执行层及本地适配见[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。设计核心原有脚本、组件和素材保留；两个辅助包已移除，仅择要保留图表数据，详见来源清单。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
 
 文案编写、审查和实屏复核统一使用[界面文案质量标准](skills/fusion-product-agent/references/copy-quality.md)：四组标准与模型相关能力要求合并，文案基线记录适用性、依据和后续验证要求，不逐句重复全模型检查。

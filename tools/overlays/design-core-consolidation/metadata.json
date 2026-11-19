@@ -1,0 +1,66 @@
+{
+  "version": "0.3.7-rc.3",
+  "baseline_commit": "4abcaad489a5cd951950930cb777cbeec4fdd356",
+  "removed_skills": [
+    "fusion-design-impeccable",
+    "fusion-design-ui-ux-pro-max"
+  ],
+  "files": {
+    "skills/fusion-design-core/SKILL.md": {
+      "baseline_sha256": "72020495cd5fb40f98ec2feae6165ae7878d7df05aca735f19ec7cf3c62568c5",
+      "sha256": "74542b9b35a5fbf58efd2574a1a9e77ee319e560bc7e6355269b108c1476b3cc",
+      "patch": "patches/SKILL.md.patch",
+      "patch_sha256": "b63e125849ba29d76ffea5f763c2e3a057ea373aefdab0298119c8b6617a184c"
+    },
+    "skills/fusion-design-core/methods-resource-routing.md": {
+      "baseline_sha256": "ecba9dfb6bfb30e159527c83038f8b64bf7fdf8c839e8ab55f67dad14d1522fc",
+      "sha256": "d4ec88f4d46cfc44bb00cdf9d8a6b2ec80e95102c33ca68296ac281bab3e77cd",
+      "patch": "patches/methods-resource-routing.md.patch",
+      "patch_sha256": "2ff1cd504ecf91e4e2b32c53bf00beda32e37f756605dc2cca81c48c9c306f39"
+    },
+    "skills/fusion-design-core/workflow-product-interface.md": {
+      "baseline_sha256": "61885ba57059b560744773f5fe3a18ee9798d824ea2a69cdeb5ab1bbf3019f16",
+      "sha256": "0d8a60e3f3c76033b727a9447a90fdb89b676ea5b65088c2edfeeb74e66bb471",
+      "patch": "patches/workflow-product-interface.md.patch",
+      "patch_sha256": "edc39b64744c20531f46bad91b56c2189fd54d7f71539bd2329bf44dc4b19f3f"
+    },
+    "skills/fusion-design-core/methods-deliverable-routing.md": {
+      "baseline_sha256": "c948458a03cb7f5f6a8a0e886c36058eee26033c45ccb1fa704dd285f53e32a5",
+      "sha256": "be0d4427936f3f6904fdf934b5b04170b77820c2872787d3b624c038f73a2f11",
+      "patch": "patches/methods-deliverable-routing.md.patch",
+      "patch_sha256": "7cc59aff6915ddf4c773ba7c626ef0568701d5d7bb404c54101d7fbc3d0d4a3d"
+    }
+  },
+  "additions": {
+    "skills/fusion-design-core/data/charts.csv": {
+      "file": "additions/charts.csv",
+      "sha256": "4115cf1120680f2cedef0676cb648f30c7ef4699e2a947535d4113e71ed3b12a",
+      "source": "plugins/tc-product-agent/skills/ui-ux-pro-max/data/charts.csv",
+      "source_sha256": "4115cf1120680f2cedef0676cb648f30c7ef4699e2a947535d4113e71ed3b12a",
+      "origin": "retained-design-support",
+      "upstream_repository": "https://github.com/savvydd/jq-product-agent",
+      "upstream_commit": "6dcc771bb7b5d0c5f4d2ca25fc13994af12c73a1"
+    },
+    "skills/fusion-design-core/workflow-design-methods.md": {
+      "file": "additions/workflow-design-methods.md",
+      "sha256": "7375f5b8926a223a187fdf8bfb2ea773f5d291c9f777dc8a8f8d60897566bf83",
+      "source": null,
+      "source_sha256": null,
+      "origin": "local-core-support"
+    },
+    "skills/fusion-design-core/references/design-support.md": {
+      "file": "additions/references/design-support.md",
+      "sha256": "13cf4ecea9fe53d6bc3980c71f2f31f381d9206305004362250c567e01498b66",
+      "source": null,
+      "source_sha256": null,
+      "origin": "local-core-support"
+    },
+    "skills/fusion-design-core/scripts/chart_reference.py": {
+      "file": "additions/scripts/chart_reference.py",
+      "sha256": "1bc01d910200bc7357033a634da3b87db0efa606b5bb1073971108a769117033",
+      "source": null,
+      "source_sha256": null,
+      "origin": "local-core-support"
+    }
+  }
+}

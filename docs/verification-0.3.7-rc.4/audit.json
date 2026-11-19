@@ -1,0 +1,75 @@
+{
+  "version": "0.3.7-rc.4",
+  "source_root": "/Users/junqicheng/.codex/worktrees/product-release-036/product",
+  "branch": "junqi/design-preparation-037rc4",
+  "base_commit": "4abcaad489a5cd951950930cb777cbeec4fdd356",
+  "source_changes_committed": false,
+  "archive": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.7-rc.4.zip",
+  "sha256": "a7388c52b6b7595dab169fa9b80895ddebdf230a573d5b2434f6346a6572f95a",
+  "previous_fixed_package_sha256": "067850638199df677e59e2d8529b81a4551d2db613a143686b05f4e0ce2c0a7d",
+  "changed_package_paths": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "old_sha256": "dc5e9afe47b82f06e2dbc41863eaaddeae85825352516de5499831796bb160c8",
+      "sha256": "2bc6bf6b09209248ade1f99d8f81d153e2eaeeec78d5f26eec47efdcd889954c"
+    },
+    {
+      "path": "README.md",
+      "old_sha256": "0cc1af56fc7d2693b902964fe844fee987f5b364ddfc712358845d60581d28fd",
+      "sha256": "bce6689e42e159ff5fb9066d8289f6e0d21e2385aca881d51b806b7a588cbdef"
+    },
+    {
+      "path": "SOURCE-MAP.md",
+      "old_sha256": "9832baec0e4840f0b4bbbd1be49baf89b7afeda9ee4b6f3cf1310b7c682245ef",
+      "sha256": "77c0bc6ab8faa2c0b257051d5e6b381cc2879ea5fb2f9db0879dde3e7696188b"
+    },
+    {
+      "path": "VALIDATION.md",
+      "old_sha256": "dcf89395c638f417247c889ec684fdaecde3c1c249354c448ce727c743a3871d",
+      "sha256": "dc7aac0a557deb5b2409d5fcae3eeabab6fe52a63b944e56c89ed64b7387fea9"
+    },
+    {
+      "path": "manifest.json",
+      "old_sha256": "e14034d3209dc7bdd2619a043864925ad656940d39935aec18f7ee38a0d44699",
+      "sha256": "2e809fd94ed0e3235cfc84670cbc66365f6cc448ca7175bd31393be86a367c55"
+    },
+    {
+      "path": "provenance.json",
+      "old_sha256": "e80d8dca4a9e6e7dd3365815b9a1a46eae699ef36c2e75cd3a1875287e0ecb79",
+      "sha256": "d81c15ce844b9c06c72868ad8952473652a3a0578acd6ce8e9fbc9d006e7e939"
+    },
+    {
+      "path": "skills/fusion-product-agent/SKILL.md",
+      "old_sha256": "1d238e9dcf82aed71afcef533a84a4d8b7a336ca1442c4ca9cca0e4818933b00",
+      "sha256": "8731f3b42885bc0ac8a626ee56bc1f076df7ad71a9ba09e3c43f253ccf5faa9d"
+    },
+    {
+      "path": "skills/fusion-product-agent/references/design-preparation.md",
+      "old_sha256": "fad4e2c5b2f9390ff4802faacf389c6e8bdf4f07c9a4233ca520ce9196d40bc1",
+      "sha256": "b9f033664caae6355c409350e2f090d2b746f9eb2c861948b2145956a5e9c975"
+    },
+    {
+      "path": "skills/fusion-product-agent/references/product-copy.md",
+      "old_sha256": "7aa2cdd52c85fd8d93bf3c84b2e2bdc4d2c7d046f6d5ea75c58724c7687e0778",
+      "sha256": "8f20c52175c760a6c772436f31c4d1a921953114291dd225d28bc296ca51da3d"
+    }
+  ],
+  "added_package_paths": [],
+  "removed_package_paths": [],
+  "protected_files_byte_identical": 443,
+  "checks": {
+    "zip_matches_package": true,
+    "manifest_matches_package": true,
+    "formal_copy_body_unchanged": true,
+    "selected_route_sections_unchanged": true,
+    "main_entry_version_only": true,
+    "repository_tests": 131,
+    "installation_checks": 26,
+    "preparation_default_reader": "ok",
+    "skill_frontmatter": "valid"
+  },
+  "model_evaluation": "NOT_RUN",
+  "next_scope": "G/design preparation only, one candidate execution under frozen independent evaluation protocol",
+  "published": false,
+  "installed": false
+}

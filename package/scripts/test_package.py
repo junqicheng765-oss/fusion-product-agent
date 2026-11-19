@@ -57,12 +57,14 @@ def run():
             result = install.install(project, mode)
             target = Path(result['skill_or_resource'])
             assert install.digest_tree(target) == install.digest_tree(ROOT / 'skills/fusion-product-agent')
-            assert len(result['resources']) == 5
+            assert len(result['resources']) == 3
             for name, dest in result['resources'].items():
                 assert install.digest_tree(Path(dest)) == install.digest_tree(ROOT / 'skills' / name)
             assert (target.parent / 'fusion-design-core/component-recipes/registry.json').is_file()
-            assert (target.parent / 'fusion-design-ui-ux-pro-max/scripts/search.py').is_file()
-            assert (target.parent / 'fusion-design-impeccable/SKILL.md').is_file()
+            assert (target.parent / 'fusion-design-core/scripts/chart_reference.py').is_file()
+            assert (target.parent / 'fusion-design-core/data/charts.csv').is_file()
+            assert not (target.parent / 'fusion-design-ui-ux-pro-max').exists()
+            assert not (target.parent / 'fusion-design-impeccable').exists()
             figma = target.parent / 'fusion-figma-workflow'
             assert len(list(figma.rglob('*.md'))) == 7
             assert (figma / 'references/design-to-demo.md').is_file()
