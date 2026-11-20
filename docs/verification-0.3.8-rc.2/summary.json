@@ -1,0 +1,20 @@
+{
+  "version": "0.3.8-rc.2",
+  "branch": "junqi/flow-scope-038-rc1",
+  "source_gitlab": "28d7e7509bc5d7eb7ab588683282349da18eda1a",
+  "local_snapshot": "939bc6f56ac44ccef662445470b4b7eb12196812",
+  "repository_tests": 131,
+  "package_checks": 28,
+  "structural_pass": true,
+  "package_files": 504,
+  "discoverable_skills": 4,
+  "entry_bytes": 11991,
+  "entry_limit": 12000,
+  "archive": "downloads/fusion-product-agent-v0.3.8-rc.2.zip",
+  "archive_sha256": "cd6aa8e31fcf01d80ea07872aacd993fd2b7062a49a8faf7f2a63983f0393320",
+  "zip_matches_package": true,
+  "independent_behavior_evaluation": false,
+  "installed_in_this_task": false,
+  "pushed": false,
+  "published": false
+}

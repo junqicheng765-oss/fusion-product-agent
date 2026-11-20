@@ -1,0 +1,23 @@
+{
+  "name": "tiexin-doc",
+  "source_site": "https://skill-relay-joe.pages.dev/",
+  "source_version": "2026.08.25+b6cf578",
+  "artifact_url": "https://skill-relay-joe.pages.dev/skills/downloads/codex-tiexin-doc-b6cf578518.zip",
+  "artifact_sha256": "0cd34dd09582a176f87e349eba94bfb7fb5f74cebf4a9a7bde87c8351635ed96",
+  "destination": "skills/tiexin-doc",
+  "imported_at": "2026-11-20",
+  "adaptations": "None. The website package is bundled as a sibling Skill; the product Skill only adds routing and feedback-table workflow rules. Local runtime work directories are not part of the website artifact.",
+  "files": {
+    "skills/tiexin-doc/SKILL.md": "a8847c68598ea67413c401b4d1b69fe5d1d0e3f40784b7c106843af449274153",
+    "skills/tiexin-doc/_meta.json": "1a24dcdb0ab34f802da48fd2764e5f568a62890bf77ec679d121881792292d46",
+    "skills/tiexin-doc/agents/openai.yaml": "ab4ef4ef8d89f7b22c282af85cd150a444f3bc8b68e6290ee981f79e63fb003f",
+    "skills/tiexin-doc/references/tencent-office-mcp.md": "349346f1bfff0fa87053beeb94b6702377fd6a041c95343b2ac91fbbb2f34831",
+    "skills/tiexin-doc/references/workflows.md": "b0ede98a5a13afa612944f853096f7255008fb1a2d0691522d07329243282460",
+    "skills/tiexin-doc/scripts/install_cli.sh": "56e0e3f48a4ca17c159f6df73f54d6851c151453945b418280ed1df3eaaa58ef",
+    "skills/tiexin-doc/scripts/markdown_write_policy.py": "8f6bff315568b06cec05fb67a20146e067d4bd391fae3ff446081ce69b1c2295",
+    "skills/tiexin-doc/scripts/standardize_markdown_images.py": "4c0b611aecaf67bf1cc6bb5c8d048a9fd952f9c5277de4cf19f8dfa29b672482",
+    "skills/tiexin-doc/scripts/tiexin_cli_helper.py": "8a3fdb9a32aee003fe0d2a13bc2a4f0348d9757ed5d4b77e3148bd41e29db752",
+    "skills/tiexin-doc/scripts/trim_image_whitespace.py": "0790a9ea6dcaf00df8d4c4665c0802de746bfa41eda7eb3c786b4c63e2cfe6af",
+    "skills/tiexin-doc/scripts/wiki_md_sync.py": "be70eba9ecf80c1062fb9ff825cd97619ad83b18cf6c3b687c928a8eeb1b1264"
+  }
+}
