@@ -1,0 +1,37 @@
+{
+  "candidate": "0.3.8-rc.1",
+  "base_commit": "52bf214",
+  "checks": [
+    {
+      "check": "repository-tests",
+      "exit": 0
+    },
+    {
+      "check": "package-validation",
+      "exit": 0
+    },
+    {
+      "check": "skill-format",
+      "exit": 0
+    },
+    {
+      "check": "diff-check",
+      "exit": 0
+    },
+    {
+      "check": "installation-tests",
+      "exit": 0,
+      "count": 26
+    }
+  ],
+  "author_scenario_walkthrough": 12,
+  "independent_behavior_evaluation": false,
+  "published": false,
+  "installed": true,
+  "repository_test_count": 131,
+  "archive": "downloads/fusion-product-agent-v0.3.8-rc.1.zip",
+  "archive_sha256": "8f48156400c629411d749cd0541053f13f816def2397e75c7ac8c36f5325cb39",
+  "archive_integrity_verified": true,
+  "design_figma_bytes_unchanged": true,
+  "installed_version": "0.3.8-rc.1"
+}
