@@ -1,8 +1,12 @@
+# v0.3.8-rc.1 · 用户确认与连续反馈候选
+
+2026-11-20：正式产品判断前增加目标用户、用户目标和使用场景的上下文门；部分信息由 AI 补齐时先展示任务执行清单并取得确认。用户明确要求反馈时，自动整理版本、原始 Query 和相关对话，调用同包 `tiexin-doc` 查重并直接写入固定反馈表；仅 Toca 登录需要用户操作，成功后自动续写并回到原任务。
+
 # v0.3.7-rc.3 · 本地整合候选
 
 2026-11-19：设计核心统一，移除两项辅助Skill独立入口；按当前动作加载规则、同任务已读复用、主体成果分段保存与及时交付。继承rc.2设计/Figma及阶段出口修改。尚未真实模型复测，不据包检查宣称设计质量或执行效率已通过；本轮不发布或安装。
 
-# 融合产品锤 v0.3.7
+# 融合产品锤 v0.3.8-rc.1
 
 正式版。载体未定的设计准备先保存实际候选与必要问题，不提前宣称正式文案或设计就绪；该分支独立复评四项必须项全部达到。包含产品主线、产品领域能力校验、专业设计、界面文案和 Figma 执行工作流，帮助使用者从业务想法形成需求、边界、界面体验及研发交接材料。
 
@@ -21,6 +25,7 @@
 - [fusion-product-agent](skills/fusion-product-agent/SKILL.md)：产品主线，提供目标、领域依据、规则、范围与验收预期；接回设计结果，核对业务与版本。
 - [fusion-design-core](skills/fusion-design-core/SKILL.md)：设计主责，负责设计研究、竞品、信息架构、流程/交互、风格、组件/素材、提示词与QA0终审。
 - [fusion-figma-workflow](skills/fusion-figma-workflow/SKILL.md)：初始化与复用、工具/文件权限、生成/精修、真实画布证据、Dev Mode到Demo还原及文案/交互复核。
+- [tiexin-doc](skills/tiexin-doc/SKILL.md)：Toca 文档、在线 Sheet 和登录恢复能力；在产品主线收到明确反馈指令时承接查重、写入及回读。
 
 旧设计判断方法已撤换；原有Figma配置、目标绑定、生成/精修、Dev Mode还原和专项复核由同包执行模块承接。产品能力模型保留原文，作为产品判断依据；它不与新设计模块争夺设计执行权。详见[替换范围与来源](SOURCE-MAP.md)。
 
@@ -45,7 +50,7 @@ python3 scripts/install.py --project /absolute/path/to/project --mode skill --dr
 python3 scripts/install.py --project /absolute/path/to/project --mode skill
 ```
 
-三项Skill完整复制到项目`.agents/skills/`，新会话使用`$fusion-product-agent`。
+四项Skill完整复制到项目`.agents/skills/`，新会话使用`$fusion-product-agent`。
 
 项目级Subagent：
 
@@ -54,11 +59,11 @@ python3 scripts/install.py --project /absolute/path/to/project --mode agent --dr
 python3 scripts/install.py --project /absolute/path/to/project --mode agent
 ```
 
-三份完整资源复制到项目`.codex/resources/`，注册一个产品主Subagent。子Agent按相邻路径读取设计模块，不注册第二套项目Skill，也不自动启动额外Agent。主任务统一向用户提问。
+四份完整资源复制到项目`.codex/resources/`，注册一个产品主Subagent。子Agent按相邻路径读取设计与文档模块，不注册第二套项目Skill，也不自动启动额外Agent。主任务统一向用户提问。
 
 两种安装方式互斥；任一同名资源已存在时拒绝整个安装，不覆盖本地定制；复制中途失败撤回本次资源。安装记录包含所有资源路径与摘要。既有项目配置保持原样，无配置时按原安装器规则写入最小Agent配置；不改全局设置。
 
-包内插件元数据同时指向三项Skill和IconScout MCP声明。项目安装器仅复制规则/资源，不修改宿主MCP配置。首次安装后新会话加载；文件存在不代表运行已验证。
+包内插件元数据同时指向四项Skill和IconScout MCP声明。项目安装器仅复制规则/资源，不修改宿主MCP配置。`tiexin-doc` 自带幂等 CLI 安装与认证恢复方法，但本反馈流程默认运行依赖可用，只在实际缺少 Toca 登录时发起一次登录。首次安装后新会话加载；文件存在不代表运行已验证。
 
 ## 工具条件
 

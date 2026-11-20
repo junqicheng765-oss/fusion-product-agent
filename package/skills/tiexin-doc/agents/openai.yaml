@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tiexin Doc"
+  short_description: "Toca docs, Excel, and SmartSheet operations"
+  default_prompt: "Use $tiexin-doc to work with Toca Wiki documents or Tencent online Excel, Word, SmartSheet, and SmartCanvas files through the correct CLI or MCP path."
