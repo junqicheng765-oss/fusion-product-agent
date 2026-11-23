@@ -1,0 +1,19 @@
+{
+  "base": "downloads/fusion-product-agent-v0.3.8-rc.3.zip",
+  "candidate": "downloads/fusion-product-agent-v0.3.8-rc.4.zip",
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "design-source.json",
+    "figma-source.json",
+    "manifest.json",
+    "skills/fusion-design-core/SKILL.md",
+    "skills/fusion-design-core/methods-close.md",
+    "skills/fusion-design-core/workflow-product-interface.md",
+    "skills/fusion-product-agent/SKILL.md",
+    "skills/fusion-product-agent/references/design-and-demo.md",
+    "skills/fusion-product-agent/references/product-copy.md"
+  ],
+  "added": [],
+  "removed": []
+}

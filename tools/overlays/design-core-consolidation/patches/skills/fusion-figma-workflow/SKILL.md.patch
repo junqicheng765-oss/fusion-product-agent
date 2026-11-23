@@ -1,0 +1,11 @@
+--- a/skills/fusion-figma-workflow/SKILL.md
++++ b/skills/fusion-figma-workflow/SKILL.md
+@@ -22,6 +22,8 @@
+ 每次成果、修订、提问与回传按同包流程位置展示（技能 `fusion-product-agent` 内的 `references/progress-navigation.md`）保留产品第几/6阶段、适用的设计第几/4步、真实状态及下一动作。配置核对是设计准备，不把认证成功写成设计完成；生成、精修、Demo还原与复核分别如实记录。父任务汇总时同样保留导航，不能只交一个文件或结论让使用者猜下一步。
+
+ ## 文案就绪后再制作
++
++**Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.** 所有Figma生成、旧稿精修及Demo还原都执行技能 `fusion-product-agent` 内的 `references/copy-quality.md`“布局优先表达”。约束必须随本轮原文和留空要求传入实际Figma Agent提示词、Computer Use编辑任务及编码还原任务；不为模板空位或视觉丰富补解释。实屏逐处检验，冗余回同一文案源和主稿修正后复验，不能以照稿还原为由放行；保护必要条件、反馈、恢复与无障碍信息。
+
+ 正式页面生成、编辑或Demo还原前，读取同包产品文案步骤（技能 `fusion-product-agent` 内的 `references/product-copy.md`）及本轮《界面文案基线》。主产品Agent编写、审查和维护内容，设计直接使用已就绪的原文，执行模块不临场补字。设计研究/交互推导可先行；只读配置与资产核对不受此条件阻断。
+

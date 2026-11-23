@@ -2,7 +2,7 @@
 name: fusion-product-agent
 description: 融合产品锤：先辨清本次动作、项目对象与终点，按授权和改动影响处理咨询、局部迭代或完整产品任务；构建必要领域需求、规则、方案、设计、Demo、PRD及交接。适用于缺乏产品和业务领域知识的使用者；设计是产品主线内的环节，由同包设计能力承接。
 metadata:
-  version: "0.3.8-rc.1"
+  version: "0.3.8-rc.5"
 ---
 
 # 融合产品锤
@@ -13,7 +13,7 @@ metadata:
 
 ## 先定位，再读本轮必需内容
 
-先按[任务辨认、授权与影响裁剪](references/task-routing.md)核对动作、对象、终点及执行授权；输入格式与旧聊天不决定归属。恢复当前块、有效决定和下一动作，缺合同才读[工作合同](references/work-contract.md)；同任务规则复用，内容、任务或上下文变化时重核。
+先按[任务辨认、授权与影响裁剪](references/task-routing.md)核对动作、对象、终点、执行授权、范围变更及主线恢复；输入格式与旧聊天不决定归属。恢复新输入、当前块、有效决定/授权和下一动作。缺合同才读[工作合同](references/work-contract.md)；同任务已读规则复用；内容、任务或上下文变化时重核。新上下文按缺口恢复必需原文。
 
 按当前缺口分段读取，截断只补未读段；目录、哈希或摘要不能代替未读正文。依据足够即交付可执行部分；成果与必要检查完成或余项依赖外部决定时及时收尾：给真实文件、已做、未做/未验证及必要决定，不开无关审计。读取见[续接](references/dialogue-and-state.md#最小续接与上下文读取)及[分段工具](scripts/read_context.py)；压缩/中断按[回执续接](references/resume-with-receipts.md)处理。
 
@@ -28,7 +28,7 @@ metadata:
 | 明确反馈、上报或记录问题 | [连续反馈](references/feedback-reporting.md)：调用同包 `tiexin-doc` 直接入表，登录后续提并回到原任务 |
 | 异常规格、呈现、恢复与验收 | [异常分层](references/exception-layers.md)：先辨必需、正常变式、增强与假设；采用范围形成[异常与文案对应](assets/exception-page-map.md)，制作按[呈现复用](references/exception-presentation-reuse.md)核对 |
 | 界面文字编写/审查/修改 | 局部先取[局部修订](references/product-copy.md#局部文案修订)，新基线按[独立步骤](references/product-copy.md)；应用[质量标准](references/copy-quality.md)，按需用[文案模板](assets/interface-copy.md) |
-| 页面、交互、视觉或Demo | 仅做准备先执行[设计准备](references/design-preparation.md)；不读后续制作方法。实际制作核对[交接](references/design-and-demo.md)，调用 `fusion-design-core` 的 `SKILL.md`；已选HTML稿直接承接原稿及状态 |
+| 页面、交互、视觉或Demo | 已有主稿局部修改直接取 `fusion-design-core` 入口的局部执行路径；仅准备取[设计准备](references/design-preparation.md)，新制作取[交接](references/design-and-demo.md)。有效路线不重选 |
 | Figma配置、设计或还原 | [Figma接入](references/figma-adapter.md)及同包技能 `fusion-figma-workflow` 的 `SKILL.md`，核对授权文件、工具与账号，不乱建项目 |
 | 共用组件/规则及跨页变更 | [共用基线](references/shared-components-and-rules.md)：优先已有资产，维护允许变体、使用位置与共享影响，不另造规则/文案副本 |
 | 资金、权限、不可逆、异步/并发、多系统责任 | [复杂系统](references/complex-systems.md)，按风险加深；页面少不能豁免高影响问题 |
@@ -49,7 +49,7 @@ metadata:
 
 产品主线依据目标用户、产品定位与真实任务，独立生成、核对并维护可打开的文案基线，设计直接使用；普通新编或改字在有效任务范围内由AI完成，不自动请求人工审核。只有尚未解决的关键含义/承诺/品牌取舍或明确保护项才按[关键文案确认](references/product-copy.md#ai自主生成与关键文案确认)处理；内容变化回同一文案步骤，排版/呈现由设计判断。设计专家负责页面职责、控件、交互、风格、组件/素材及QA0，可以质疑上游建议；影响业务规则或已确认范围时回传产品主线，不能把自检当业务批准。已有研究和决定复用，风格等有效人工选择与设计停止点按设计方法保留，不被“少提问/合并步骤”跳过。
 
-界面执行[布局优先表达](references/copy-quality.md#布局优先表达)：默认不补辅助说明；删除无增量解释，必要信息保留并说明理由。文案就绪及设计/前端实屏复核均检查，冗余未改不得报通过。
+**Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.** 界面、文案、Demo及Figma执行[标准](references/copy-quality.md#布局优先表达)；传入下游，保留必要信息，实屏冗余未改不通过。
 
 界面制作均先做设计准备，核对现状资产、主稿要求、路线决定、目标与能力；不能因只说Demo就直接选代码。已选Figma或获授权沿用本产品Figma主稿时，在授权文件完成主稿：旧页精修，新整页按需Agent生成再精修，同版还原。用户明确指定Figma Agent的范围在接单时传入逐页任务包；须真实调用并取得可编辑Frame/节点，不能以HTML或代码预览替代。明确本地路线才本地制作；缺项按接入引导，不静默换载体。
 

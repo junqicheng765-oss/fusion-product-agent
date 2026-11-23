@@ -69,14 +69,31 @@ class ConsolidationTests(unittest.TestCase):
 
     def test_figma_model_and_unmodified_core_resources_preserved(self):
         modified = set(core.inventory()['files'])
+        external = {r['destination']: r for r in core.inventory()['external_resources']['files']}
         with ZipFile(BASE) as archive:
             old = {name.removeprefix(PREFIX): archive.read(name) for name in archive.namelist() if not name.endswith('/')}
         protected = [p for p in old if p.startswith(('skills/fusion-figma-workflow/',
                       'skills/fusion-product-agent/knowledge/', 'skills/fusion-design-core/')) and p not in modified]
         self.assertGreater(len(protected), 400)
         for relative in protected:
-            self.assertEqual((PACKAGE / relative).read_bytes(), old[relative], relative)
-        self.assertEqual((PACKAGE / 'figma-source.json').read_bytes(), old['figma-source.json'])
+            if relative in external:
+                self.assertFalse((PACKAGE / relative).exists())
+                self.assertEqual(external[relative]['sha256'], core.digest(old[relative]))
+            else:
+                self.assertEqual((PACKAGE / relative).read_bytes(), old[relative], relative)
+        # Output refinements can evolve while the upstream source identities
+        # and bytes of untouched execution resources remain pinned.
+        previous = json.loads(old['figma-source.json'])
+        current = json.loads((PACKAGE / 'figma-source.json').read_bytes())
+        self.assertEqual(current['source'], previous['source'])
+        self.assertEqual(current['repository'], previous['repository'])
+        for record in previous['files']:
+            actual = next(item for item in current['files']
+                          if item['destination'] == record['destination'])
+            for key in ('source', 'source_sha256', 'integration_sha256'):
+                self.assertEqual(actual.get(key), record.get(key), key)
+            self.assertEqual(actual['sha256'], core.digest(
+                (PACKAGE / record['destination']).read_bytes()))
         for name in core.inventory()['removed_skills']:
             self.assertFalse((PACKAGE / 'skills' / name).exists())
 
@@ -84,6 +101,7 @@ class ConsolidationTests(unittest.TestCase):
         import import_design_core as importer
         raw = b'pinned upstream resource'
         source = 'plugins/tc-product-agent/skills/design-thinking-os/assets/native.dat'
+        relocated = 'plugins/tc-product-agent/skills/design-thinking-os/color-presets/radix/scales.json'
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             for name in core.inventory()['removed_skills']:
@@ -92,7 +110,7 @@ class ConsolidationTests(unittest.TestCase):
             def upstream(command, **kwargs):
                 if 'ls-tree' in command:
                     self.assertEqual(command[-1], 'plugins/tc-product-agent/skills/design-thinking-os/')
-                    return source + '\n'
+                    return source + '\n' + relocated + '\n'
                 self.assertEqual(command[-1], importer.COMMIT + ':' + source)
                 return raw
             with patch.object(importer, 'ROOT', root), \
@@ -103,6 +121,7 @@ class ConsolidationTests(unittest.TestCase):
                  contextlib.redirect_stdout(io.StringIO()):
                 importer.main()
             self.assertEqual((root / 'package/skills/fusion-design-core/assets/native.dat').read_bytes(), raw)
+            self.assertFalse((root / 'package/skills/fusion-design-core/color-presets/radix/scales.json').exists())
             record = json.loads((root / 'package/design-source.json').read_text())
             self.assertEqual(len(record['files']), 1 + len(core.additions()))
             self.assertEqual(record['files'][0]['source_sha256'], core.digest(raw))

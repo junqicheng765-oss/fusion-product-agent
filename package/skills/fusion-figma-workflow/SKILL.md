@@ -23,6 +23,8 @@ description: 在 Fusion Product Agent 中执行 Figma 设计工作流，检查�
 
 ## 文案就绪后再制作
 
+**Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.** 所有Figma生成、旧稿精修及Demo还原都执行技能 `fusion-product-agent` 内的 `references/copy-quality.md`“布局优先表达”。约束必须随本轮原文和留空要求传入实际Figma Agent提示词、Computer Use编辑任务及编码还原任务；不为模板空位或视觉丰富补解释。实屏逐处检验，冗余回同一文案源和主稿修正后复验，不能以照稿还原为由放行；保护必要条件、反馈、恢复与无障碍信息。
+
 正式页面生成、编辑或Demo还原前，读取同包产品文案步骤（技能 `fusion-product-agent` 内的 `references/product-copy.md`）及本轮《界面文案基线》。主产品Agent编写、审查和维护内容，设计直接使用已就绪的原文，执行模块不临场补字。设计研究/交互推导可先行；只读配置与资产核对不受此条件阻断。
 
 任务包必须带文案入口/版本、本次页面与状态的COPY ID及原文、动态变量和呈现约束。缺失或有影响本范围的文案阻断，先返回产品文案步骤；不能把自动补字的稿件交作正式设计。本轮适用的方向样张使用同一份就绪的代表页文案。生成提示词与Computer Use均按原文放置，不自行润色；必要增删或缩写返回产品主线更新同一基线后，再同步主稿和Demo。

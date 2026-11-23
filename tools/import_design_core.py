@@ -52,8 +52,11 @@ def main():
         prefix = 'plugins/tc-product-agent/skills/' + old + '/'
         names = subprocess.check_output(['git', '-C', str(args.source_repo), 'ls-tree', '-r', '--name-only', COMMIT, prefix], text=True).splitlines()
         for source in names:
-            raw = subprocess.check_output(['git', '-C', str(args.source_repo), 'show', COMMIT + ':' + source])
             rel = Path('skills') / new / source[len(prefix):]
+            if rel.as_posix() in {record['destination'] for record in
+                    consolidation.inventory().get('external_resources', {}).get('files', [])}:
+                continue
+            raw = subprocess.check_output(['git', '-C', str(args.source_repo), 'show', COMMIT + ':' + source])
             dest = ROOT / 'package' / rel
             baseline = adapt(raw, dest.suffix, dest.name)
             converted = refine(baseline, rel.as_posix())
@@ -72,8 +75,9 @@ def main():
         stale = ROOT / 'package/skills' / name
         if stale.exists():
             shutil.rmtree(stale)
-    source['core_consolidation'] = {k: v for k, v in consolidation.inventory().items() if k not in ('files', 'additions')}
+    source['core_consolidation'] = {k: v for k, v in consolidation.inventory().items() if k not in ('files', 'additions', 'external_resources')}
     source['visual_reference_library'] = inventory()['visual_reference_library']
+    source['external_resources'] = consolidation.inventory().get('external_resources', {})
     source_path.write_text(json.dumps(source, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'imported': len(files), 'adapted': sum(f['adapted'] for f in files), 'commit': COMMIT}))
 
