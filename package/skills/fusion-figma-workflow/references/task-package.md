@@ -10,6 +10,7 @@
 
 - taskPackageId / packageVersion：<唯一标识>。
 - 产品输入：当前产品正文版本；SC/UC、R、UX、AC 的引用。
+- 界面表达约束：Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining. <按技能 `fusion-product-agent` 内的 `references/copy-quality.md`“布局优先表达”，传入本轮无需填字位置、必要保留项和同版原文；Figma Agent、Computer Use及Demo还原均带入，不自行补标签/小字；QA0及实屏检查冗余，回同一文案源/主稿修正>。
 - 界面文案基线：<入口、有效版本、已审查就绪范围与记录；本轮COPY ID及原文，变量/缺值、呈现约束与需制作后验证的适用要求；阻断项和影响。缺少时回产品文案步骤，不交给设计临场补字>。
 - 异常页面与文案对应：<适用时给实际表/等价入口、有效版本、当前就绪/阻断和覆盖；按技能 `fusion-product-agent` 内的 `references/exception-layers.md` 关联本轮页面/异常、R/状态、共用项、呈现/阻断与并存、动作/去向、输入保留与状态更新、COPY角色/版本/可读原文及AC；制作后回填节点和验证。不是逐行新增Frame清单>。
 - 本地体验稿/技术执行边界：<按技能 `fusion-product-agent` 内的 `references/technical-handoff.md` 标明可写本地目录/文件、运行方式与保护项；生产工程接入/变更及Git写入/发布交技术Agent，本任务不因此取得仓库操作职责；技术任务入口/接收方及真实接力状态，未调用写未交接>。

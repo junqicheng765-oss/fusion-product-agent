@@ -22,6 +22,7 @@
 已确认 / 已冻结：
 明确不做：
 明确制作要求、否决点及验收标准 / 来源与范围 / 对应制作项与成品证据 / 满足或未满足、变更依据：
+界面表达：Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining. 本轮无需填字位置 / 必要保留项 / 同版文案；随实际制作任务传递，按产品copy-quality.md检查，不增加台账或审批。
 正式主稿 / 设计系统 / 资产：
 主成果或独立环节：
 本轮工作范围与起止：

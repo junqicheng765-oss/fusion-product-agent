@@ -69,6 +69,7 @@ def install(project, mode, dry_run=False):
                 '先读取规则根目录的SKILL.md，按当前任务加载同包参考，不读取原三套或作者本机路径。\n'
                 '先按references/task-routing.md识别动作、项目对象与终点，复用有效授权并按改动影响裁剪；局部任务不重开完整产品访谈，独立需求不并入旧项目。\n'
                 '这是产品锤，设计是其中的环节。新产品先按references/product-start.md核对目标、核心范围及有效输入或委托，不从一句想法直接制作正式设计或Demo。\n'
+                'Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining. 界面/文案、风格样张、组件/状态、Demo及Figma的生成、修改和评审均执行references/copy-quality.md的布局优先表达；默认不补解释小字，保留必要条件、风险、恢复与无障碍信息。原句、同版文案和留空要求传入下游实际任务，实屏有冗余不报通过；协作导航仍保留，不新增审批。\n'
                 '业务项目执行代码前读取references/technical-handoff.md：本地体验稿仅改约定范围，生产工程改造与Git写入/发布交技术Agent；不因父任务要求提交而自行接管，不虚报实际交接。锤子本身另行明确授权的维护按其任务执行。\n'
                 '按references/progress-navigation.md回传真实状态与下一动作：完整任务用产品阶段及适用设计步骤，独立局部任务用任务位置；主线内回查保留主阶段。父任务汇总保留相同位置，显示进度不增加审批。\n'
                 '规则根目录：' + str(target) + '\n'

@@ -1,0 +1,48 @@
+{
+  "version": "0.3.8-rc.5",
+  "archive": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.8-rc.5.zip",
+  "sha256": "9da2903803d3269c97f855d06c3d50d3da8e261f7b49b510e395d5a5d52a02f1",
+  "file_count": 504,
+  "archive_matches_manifest": true,
+  "repository_tests": {
+    "count": 131,
+    "exit_code": 0,
+    "seconds": 5.312
+  },
+  "installation_checks": {
+    "count": 28,
+    "passed": true
+  },
+  "structure_check": {
+    "passed": true,
+    "files_excluding_manifest": 503,
+    "skills": 4,
+    "capability_definitions": 48
+  },
+  "design_entry_format": "valid",
+  "diff_check": "passed",
+  "behavior_evaluation": {
+    "report": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/rc038-rc5-20261121/评测结果.md",
+    "scope": "original U only",
+    "production_budget_seconds": 240,
+    "gate": "PASS",
+    "score": 100,
+    "must_met": 4,
+    "must_total": 4,
+    "independent_judges": 2,
+    "original_runs": 1,
+    "retries": 0,
+    "natural_complete": true,
+    "first_saved_seconds": 133.2773,
+    "elapsed_seconds": 237.3,
+    "state_and_final_delivered": true,
+    "duplicate_path_patch_error_observed": false,
+    "repeated_rule_line_coverage": 222,
+    "limits": [
+      "single run; no stability or speed causality claim",
+      "P passed at rc4, not rerun at rc5",
+      "F and real Figma not rerun",
+      "real browser unavailable to subject; assessor browser evidence kept separate"
+    ]
+  }
+}

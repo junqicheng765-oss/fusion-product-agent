@@ -1,0 +1,13 @@
+{
+  "base": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.8-rc.4.zip",
+  "candidate": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.8-rc.5.zip",
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "design-source.json",
+    "figma-source.json",
+    "manifest.json",
+    "skills/fusion-design-core/SKILL.md",
+    "skills/fusion-product-agent/SKILL.md"
+  ]
+}

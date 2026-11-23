@@ -94,7 +94,7 @@ def bundled_resources(prefix):
 
 def provenance(prefix):
     data = inventory()
-    return dict(date='2026-11-19', consolidation_version=consolidation.inventory()['version'],
+    return dict(date=consolidation.inventory().get('date', '2026-11-19'), consolidation_version=consolidation.inventory()['version'],
                 removed_runtime_skills=consolidation.inventory()['removed_skills'], pr=data['pr'], pr_head=data['pr_head'],
                 integrated_prs=data.get('integrated_prs', []),
                 integration_baseline='0.3.6-rc.6', local_updates=data.get('local_updates', []),

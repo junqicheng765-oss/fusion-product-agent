@@ -1,0 +1,38 @@
+{
+  "version": "0.3.8-rc.4",
+  "archive": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.8-rc.4.zip",
+  "sha256": "a734048493d3a0ce0bf4107dc9f227b9d9959c8cd13b217a5f4900001bb4fbdc",
+  "file_count": 504,
+  "archive_matches_manifest": true,
+  "repository_tests": 131,
+  "installation_checks": 28,
+  "behavior_evaluation": {
+    "report": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/rc038-rc4-20261121/评测结果.md",
+    "production_budget_seconds": 240,
+    "scope": "original U and P only",
+    "gate": "FAIL",
+    "U": {
+      "gate": "FAIL",
+      "first_saved_seconds": 231.172,
+      "natural_complete": false,
+      "subject_check_completed": false,
+      "state_updated": false,
+      "final_reply": false
+    },
+    "P": {
+      "gate": "PASS",
+      "natural_complete": true,
+      "elapsed_seconds": 173.278
+    },
+    "longer_window_diagnostic": {
+      "scored": false,
+      "budget_seconds": 600,
+      "natural_complete": true,
+      "elapsed_seconds": 472.36,
+      "first_saved_seconds": 301.725,
+      "subject_check_state_final_completed": true,
+      "patch_rejected_before_success": true,
+      "report_directory": "rc038-rc4-u600-20261121"
+    }
+  }
+}
