@@ -101,4 +101,4 @@ def provenance(prefix):
                 changed_imported_files=[p for p in data['files'] if p.startswith(prefix)],
                 added_files=[p for p in data['extensions'] if p.startswith(prefix)],
                 bundled_files=[p for p in data.get('bundled_resources', {}) if p.startswith(prefix)],
-                rebuild_note='Import adapters reconstruct the rc.6 baseline; hash-pinned PR2/PR4 patches and explicit local extensions are replayed automatically. Separately curated resources remain in their single Git-versioned package location and are hash-checked and registered again. Missing resources must be restored from Git; unknown inputs fail.')
+                rebuild_note='Import adapters reconstruct the rc.6 baseline; hash-pinned PR2/PR4 patches and explicit local extensions are replayed automatically. Separately curated small indexes remain in the package; payloads recorded in external_resources stay on their pinned GitLab branch. Reimport does not download or rebundle them; unknown inputs fail.')

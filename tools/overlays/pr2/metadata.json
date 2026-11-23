@@ -273,7 +273,7 @@
       "source": null,
       "destination": "skills/fusion-design-core/scripts/visual_reference.py",
       "source_sha256": null,
-      "sha256": "83cd8edc024d75b6c4e3f1e717f8d8188bebfb6f472d3f916de4a4e8a6927f65",
+      "sha256": "429fd13376d3379f7cf883172e0b1f4684827e43f31f962e785132f5bea41294",
       "adapted": false,
       "origin": "bundled-visual-reference"
     },
@@ -281,7 +281,7 @@
       "source": null,
       "destination": "skills/fusion-design-core/visual-reference-library/README.md",
       "source_sha256": null,
-      "sha256": "791cae41483b8a4eb81d074938d2d1314912f1dba52b9e5d846188f9667ea36e",
+      "sha256": "be132e85e8019b9cf59e8676a7e5919cbceff543271f7bfdf8d096ace2e794e0",
       "adapted": false,
       "origin": "bundled-visual-reference"
     },
@@ -290,854 +290,6 @@
       "destination": "skills/fusion-design-core/visual-reference-library/catalog.json",
       "source_sha256": null,
       "sha256": "a7ab9066a05ae23b4769a5454d0fd386fb84ac4f2fdbf8ef94ae2dd7a80c73ee",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-1823290881.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-1823290881.webp",
-      "source_sha256": null,
-      "sha256": "e604f09278d3f8148917197a59a03c8d153c24c1884bf5dcbfeaa91942a29d07",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-2820998435.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-2820998435.webp",
-      "source_sha256": null,
-      "sha256": "e8b4d9beb05bd35b9489f0f29e9ee8c437f6fecb70fe0424d5daae8b75232389",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-3112476067.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-3112476067.webp",
-      "source_sha256": null,
-      "sha256": "2b1298ee2712f4b8006e6f11e5f36a54ac2e00ec6305a28230d09c3d10f132e4",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-3328081118.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-3328081118.webp",
-      "source_sha256": null,
-      "sha256": "24e41e4e93fe8f160297a7cdcbb7a34704e6b9e40ae169f595ed73a49b2bfd1a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-4205575926.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4205575926.webp",
-      "source_sha256": null,
-      "sha256": "6f222fd5a88bf536fc9225b3effe2d992d07cc993dd67e2208be811d8736326a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-4337806704.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4337806704.webp",
-      "source_sha256": null,
-      "sha256": "ef7c31b572d427b5873564de7b4566658bbb690ffeafa9026afef83475d4c9c1",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-4611134562.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4611134562.webp",
-      "source_sha256": null,
-      "sha256": "a1ddda2a421ce113707cc5eb16c261bb937cb9cd0740e3890aeaa8a8dd67dde0",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-4731383746.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4731383746.webp",
-      "source_sha256": null,
-      "sha256": "741cc4d1543881908541885380658e030832e218fc2ea87f229c4100c3677462",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-4795352360.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4795352360.webp",
-      "source_sha256": null,
-      "sha256": "8aaf981dcbfdae21d90123bd8dfc25e1ee23177823d9b04e8f2c8f164155dbda",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-5268319110.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5268319110.webp",
-      "source_sha256": null,
-      "sha256": "1de14bf9826f17fb82a4c8969d420190545eadd55ea7ac42f79961ca961b0288",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-5466620194.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5466620194.webp",
-      "source_sha256": null,
-      "sha256": "646f0d6d34faa66f2d70d4891e698110596b201135b2d62c60a19edac2b8dd00",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-5518977081.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5518977081.webp",
-      "source_sha256": null,
-      "sha256": "128f3707cf11f96d023619ebd86b5842936c986387b62e56c8d4484070cd532a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-5700158752.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5700158752.webp",
-      "source_sha256": null,
-      "sha256": "195f1f8396fb308a4a86db10038a3f530d1d10aad7eae43a0631c9f241ada0de",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6195921187.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6195921187.webp",
-      "source_sha256": null,
-      "sha256": "b559a01b4c2baa5dc043fb53511239de5cb0653b87f58b6bd6400f860c7f1a2a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6251374503.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6251374503.webp",
-      "source_sha256": null,
-      "sha256": "e6bfa1ab7e3f84c2f344aaef65f85d31acef0288ac1b0c633a6e207bf6592510",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6273630538.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6273630538.webp",
-      "source_sha256": null,
-      "sha256": "cacf03b14ad7081abdf782b4b171f30e3e7c5f1f86803a9115826a6c16692af6",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6334376273.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6334376273.webp",
-      "source_sha256": null,
-      "sha256": "3ae66a4d6ea5e96419cec1ef976e297b880c8632d74b3c1d72056e7e1b686d9d",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6341987389.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6341987389.webp",
-      "source_sha256": null,
-      "sha256": "69e3c45b3b5c36a28d1befee9038bbf04a01f4cdc9f947e09d59f6d2461d9b68",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6342935204.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6342935204.webp",
-      "source_sha256": null,
-      "sha256": "545eaf42cec50033c8ec7fddd457604ab2c83aefcbab9e5ee8f29dfcb06322ea",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6344502040.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6344502040.webp",
-      "source_sha256": null,
-      "sha256": "32aaac7220ab023d13568a6570df58ba3023b0f740653fdac9fb58dae9f508c9",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6381967588.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6381967588.webp",
-      "source_sha256": null,
-      "sha256": "487585e0daed25fc42390cf002eaba384922d67f7adef5416847163bac558a78",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6393753116.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6393753116.webp",
-      "source_sha256": null,
-      "sha256": "e707cffb788f7f7908b4f2085702badc1c0d317af2deee1ef110e170c6813c11",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6423881967.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6423881967.webp",
-      "source_sha256": null,
-      "sha256": "a7fea11976e19a1d91fcc873104f3ee4e974e1c187a62d2590b4cdaa668c793d",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6445147669.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6445147669.webp",
-      "source_sha256": null,
-      "sha256": "5ee4eb8d97c8cd846f847a5d129edcda6e5503ad096364826775f406e08f28b0",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6449886676.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6449886676.webp",
-      "source_sha256": null,
-      "sha256": "9eebd24be089cb4885f2c9ca55827cce39a1ae1eeaa3df809de850ec639a2f65",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6450396633.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6450396633.webp",
-      "source_sha256": null,
-      "sha256": "a982a880f4911fa37e9bae26e3cc9f3fdb91ae31180914f0dff553dc5e20c519",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6450600202.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6450600202.webp",
-      "source_sha256": null,
-      "sha256": "22b37f6fc9ba1f76ffe70c8ca3c9485c044178e056b08b0e04924224b0d727ec",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6450755324.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6450755324.webp",
-      "source_sha256": null,
-      "sha256": "a6adb61dee40da90b430b9cddb836c5354d9d644394c57028f713ca41534d888",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6465057410.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6465057410.webp",
-      "source_sha256": null,
-      "sha256": "5ded75005c92a7b2d4c1e40cdc397c2ec106238a801ac98fa78cb04467610a3e",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6466282002.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6466282002.webp",
-      "source_sha256": null,
-      "sha256": "bab6f0fc3ec2450cc6d9583b0bab198531d69a334a151f55c75190aecf8ba0a7",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6466316855.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6466316855.webp",
-      "source_sha256": null,
-      "sha256": "4a10ef030f9a82d37cd80b1994ca70dc7efbe44a0a4dbedae96080fb2ac4cbad",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6479591168.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6479591168.webp",
-      "source_sha256": null,
-      "sha256": "0c76485772ecee51e7568ffb42f29dccf922d3c9e96184f9520deb98af831daf",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6480059609.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6480059609.webp",
-      "source_sha256": null,
-      "sha256": "1f3c6144d56772c7e5e15228c438d876a4bb8477dd72c530dfa4093f12dacf10",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6487490072.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6487490072.webp",
-      "source_sha256": null,
-      "sha256": "cb713f565e62768be74f1a11810bde320f6c0b1eba1c62aa64ea4f37033cfcc2",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6490934892.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6490934892.webp",
-      "source_sha256": null,
-      "sha256": "f549fd5ea273baa4c88a026006335ec38ae8ec171ec1448f0a23c368e7469dc7",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6524273685.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6524273685.webp",
-      "source_sha256": null,
-      "sha256": "96f49b2ae3ad9770d2eed4b46a81698951456232c3331cf20a1a100f1d397e67",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6546724065.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6546724065.webp",
-      "source_sha256": null,
-      "sha256": "1e7fd9b0b0a745ceafca58b7affbde6ef00b9ef1eaddca0f1fe43df2ad04b3a5",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6610638651.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6610638651.webp",
-      "source_sha256": null,
-      "sha256": "9018987966b9d78cff20d77146641aacec2ff6b7d67a766985b9efd24ab212e9",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6643581984.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6643581984.webp",
-      "source_sha256": null,
-      "sha256": "d39e62144b2a18fe7bc0cf32ef2f10e68dff96d4d0fcf71e047b498b5c349ab4",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6655662110.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6655662110.webp",
-      "source_sha256": null,
-      "sha256": "52ce6f04e69558cae7feb49ae273b33ec6e3e21298a41480d6c3cccf84100b37",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6658516749.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6658516749.webp",
-      "source_sha256": null,
-      "sha256": "c047bf716a3ff058cc9d0a4f8835a8174582b0f8353fa1beff6926e6c45c376a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6695023218.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6695023218.webp",
-      "source_sha256": null,
-      "sha256": "fd2d1e329c288480a02224e9115687878345534c6284606b630e57b6ff1a33b7",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6714599886.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6714599886.webp",
-      "source_sha256": null,
-      "sha256": "a8bea4612ea2f261f1ee87048561fdd73a7a3994dc44e6fdf99452891ac0090e",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6752022443.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6752022443.webp",
-      "source_sha256": null,
-      "sha256": "5dcaf3177924d958d4eb680a4b76944f2ff4fc1d384515b2aa1923a16f2bbb84",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6752081445.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6752081445.webp",
-      "source_sha256": null,
-      "sha256": "a92c3a76e3288e85d2eeb8345f10e084a4508349e5cb82c0fe5df906e05b71fa",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6778792408.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6778792408.webp",
-      "source_sha256": null,
-      "sha256": "ae6f568ded73d5c6ef5da5646863e835899870e407640b34b914e055632eafde",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6812406561.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6812406561.webp",
-      "source_sha256": null,
-      "sha256": "df493442c57fad9097e1132435c3f258833a793fae61a1674efd16ecf75df1e9",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6815488045.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6815488045.webp",
-      "source_sha256": null,
-      "sha256": "efb0fafa4c516c17299777c507cd8c2a9793dee6dd87abbac1b13e647f52889e",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6834007421.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6834007421.webp",
-      "source_sha256": null,
-      "sha256": "d2d6f1597d48676000dd75f0a7e90cdfe76d0388a03a22b2932ab0706a80a575",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6835884913.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6835884913.webp",
-      "source_sha256": null,
-      "sha256": "71c26fa3983157ddf5f1d2d9e844d5f99e2a271792443911e4d5a3ca40800a0a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6857332288.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6857332288.webp",
-      "source_sha256": null,
-      "sha256": "1cde490386a8cc417da79e8c740af3414ca5703778310ace15ec5804675230e3",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6864573678.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6864573678.webp",
-      "source_sha256": null,
-      "sha256": "163d65e2b6458544e527cd00dddde996cbd3efd303c6ed9dd151050cb38c0075",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6867022747.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6867022747.webp",
-      "source_sha256": null,
-      "sha256": "fd1119bc179c8a4dff4445c4bc24412c74071ce1ac9e60167a9a92c31f7ea17a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6940568082.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6940568082.webp",
-      "source_sha256": null,
-      "sha256": "9838f04d941569e491c10cefe55a3875b86c430eed86ae9a73f52b28ca5c17ab",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6963464193.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6963464193.webp",
-      "source_sha256": null,
-      "sha256": "b08054e4c39da27bf60e96a19370329242dc7d5f7ec5586be42a4bfab73d6a60",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-6967543797.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6967543797.webp",
-      "source_sha256": null,
-      "sha256": "fcc4373b95bc90a25d140e23d2aaa69ad536031cb95dd1847d0b836163e264a8",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7038726724.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7038726724.webp",
-      "source_sha256": null,
-      "sha256": "08371df7b190188964516deb010595cb1c731984d83f20891ad264716b112450",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7042521321.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7042521321.webp",
-      "source_sha256": null,
-      "sha256": "a9944885b3bccc88f692014b450e9f7a00cd7471031823cb943b06a4d8690a8b",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7050855078.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7050855078.webp",
-      "source_sha256": null,
-      "sha256": "2fb47dbbc50c735fd0d17f43407143ff5a7f0f9ff989fdcfda793884874e3455",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7068025553.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7068025553.webp",
-      "source_sha256": null,
-      "sha256": "cfc5e6b4f33e08bf93f17eef94a099bb6e768a4af236e2e2933b07295f5ad27f",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7079800295.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7079800295.webp",
-      "source_sha256": null,
-      "sha256": "bc19bba1277aa272b440c317fde2548c8998975f93501d1464598c82fe7304b1",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7094966228.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7094966228.webp",
-      "source_sha256": null,
-      "sha256": "7f01af0930279cd17df4e1efaad0776f46f4234c8e801f6a16e2cde5e5c67ee5",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7096285981.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7096285981.webp",
-      "source_sha256": null,
-      "sha256": "35b26767e1fb2cd0b487c0df5de2025711aabb3ef1d5ecf3e4c1da8c36db194a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7132722144.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7132722144.webp",
-      "source_sha256": null,
-      "sha256": "e76eee8e9c43be3a36eb7f602a1271f7133788e68786383f52614b3620e515b3",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7134057826.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7134057826.webp",
-      "source_sha256": null,
-      "sha256": "36ed71e839e91488e6950cca92a291386e56bc2edab61f00ca974682a6605772",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7134689547.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7134689547.webp",
-      "source_sha256": null,
-      "sha256": "e5b446ec35f3e93226f4ccf532b6ff175e77806fe8a1e23ce388adc34fb6c0dc",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7137059688.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7137059688.webp",
-      "source_sha256": null,
-      "sha256": "d6357a6edab9b2e5777edc20acab1f481c6cd8c906d947227e24414be22fdcbf",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7147593333.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7147593333.webp",
-      "source_sha256": null,
-      "sha256": "1892b44afda724b0853ff22b009162ebf78012d739b032c54b8483bea9690e43",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7194422034.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7194422034.webp",
-      "source_sha256": null,
-      "sha256": "5e0555f3863d0b577dc0c7354efe35a1356363b378973981472f80bc166d1734",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7195217572.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7195217572.webp",
-      "source_sha256": null,
-      "sha256": "cac3d66bdd95cb7d9df06caf6a812c56fca67a7b2bd2747a6c29c9af9c28ca0a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7205997205.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7205997205.webp",
-      "source_sha256": null,
-      "sha256": "f8c84324c16eafe651dc31f1c5bc0f6191ba763798f51856662f54201bd7620a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7214963695.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7214963695.webp",
-      "source_sha256": null,
-      "sha256": "2e83acac51bc508e78eb5527fd73eb5e75e30e3cbeac4f569971770469bda273",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7220577848.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7220577848.webp",
-      "source_sha256": null,
-      "sha256": "54a25d1a0ed804f4b29a58809beaf3b17cc79a46c48dfae9258ad97b77c6e2a8",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7220853258.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7220853258.webp",
-      "source_sha256": null,
-      "sha256": "a6f28471d69d99f06bd615cce5c9484f069c8ad2a55e21c6d02ea12e13c0dab1",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7224375607.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7224375607.webp",
-      "source_sha256": null,
-      "sha256": "dc2a4c8819f4f86aa39816abd471bab32e189b0f2422d69f80bc01d9e5af6904",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7225238192.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7225238192.webp",
-      "source_sha256": null,
-      "sha256": "9a0b6844114a2c7aecf400db1a6ce22fa195f1a90e2248bde988f45e69acf910",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7225470622.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7225470622.webp",
-      "source_sha256": null,
-      "sha256": "eb8cc593a4446749a478feb010c045e979aa6559b7bd20f948bb2e6a804b9056",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7226589212.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7226589212.webp",
-      "source_sha256": null,
-      "sha256": "063eb6cf7f797af9fcac3d20a60706a4158484bb952d5ed4f459a9e2281eb4a4",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7237754112.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7237754112.webp",
-      "source_sha256": null,
-      "sha256": "a6ef3c8114479298bb612465b4df27572affe50a87275950ce49a7344c02feff",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7242962071.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7242962071.webp",
-      "source_sha256": null,
-      "sha256": "ae5de64a111166a7132c4dc03d5313e0c04e92d98f39bf787de56f3a3f3e0c4b",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7252857052.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7252857052.webp",
-      "source_sha256": null,
-      "sha256": "eef4c930c462a5a41774835355d9c16f6a94259eb1cd273a5093970bc917356a",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7252866738.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7252866738.webp",
-      "source_sha256": null,
-      "sha256": "fd0366dc8f8d381f935c3ea36ba126599488eda1eecdd39a295d58af6ab5cf6c",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7267946651.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7267946651.webp",
-      "source_sha256": null,
-      "sha256": "0a054b4d277bb4f913cf01c5e2a6cf0aeb25e50c05b3400b73e508716c767d06",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7274800587.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7274800587.webp",
-      "source_sha256": null,
-      "sha256": "6ec8814679520b82e4e289a23fff8e56cc37763c8a1d5a40fa80870e5f9ee911",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7277650270.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7277650270.webp",
-      "source_sha256": null,
-      "sha256": "8371018ab75888bd9c79e075335d86e6e8fbe79d5e0563c3ca3cc83e05a311ea",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7287077264.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7287077264.webp",
-      "source_sha256": null,
-      "sha256": "427972fc1000a1cb1cd21916af86e8f5ea26a6b5cde152493b08b997ec3ea168",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7293812312.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7293812312.webp",
-      "source_sha256": null,
-      "sha256": "e3bce2fda7f800fce58c13102b4983a9aa7a63e8c0a8d50e6c2ce4b517ee2bf2",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7296221682.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7296221682.webp",
-      "source_sha256": null,
-      "sha256": "62863e294b5df2cad48692cb6073469801f19a5c47b4e1502375591604974b4f",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7306980950.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7306980950.webp",
-      "source_sha256": null,
-      "sha256": "2f218ef7f527fc6e5292062e5d5a580208e1f2fa6f40456cfc07497ae462c237",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7311749733.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311749733.webp",
-      "source_sha256": null,
-      "sha256": "381dfb83c7801bb8fb6ad7b7a1805862e170a691787cfde4c0e937c71bc785c0",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7311838111.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311838111.webp",
-      "source_sha256": null,
-      "sha256": "9cd105cb556d1e2244677dd50b38bf78059f4f37ecfb1442f8b3cecff00f81f7",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7311965246.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311965246.webp",
-      "source_sha256": null,
-      "sha256": "9260e318b1ac72510e004d71bc99a7ecd82487243638a4606040d644b37d3743",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7311991923.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311991923.webp",
-      "source_sha256": null,
-      "sha256": "2fe00b37b1d6950b2986ffe1c7a1dd627d0d5bba4eb7ac8b0a8f086469a55dc9",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7311994112.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311994112.webp",
-      "source_sha256": null,
-      "sha256": "fad3d4d2afa5ba20d6b9c35dae930d0c4ae56b2e410b076d273b9fe239a6d920",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7311995877.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311995877.webp",
-      "source_sha256": null,
-      "sha256": "a75f6e9af77779737d001c743d6a82c95c7427241fbff270c0be8f35c329a902",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7312007926.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312007926.webp",
-      "source_sha256": null,
-      "sha256": "c71a1790bd396f0f485593f75c8901deb18cf7246610a0b712932d7e87f726bd",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7312047376.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312047376.webp",
-      "source_sha256": null,
-      "sha256": "34a78569875b9391cfe90e0f8f00d5b0c8497c07ee699b2d9568bb736153295c",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7312061247.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312061247.webp",
-      "source_sha256": null,
-      "sha256": "b639c9a01e82a5216f59b94ef55d67eaf3311bf154e42aa3422893b56e6f1a2f",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7312557399.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312557399.webp",
-      "source_sha256": null,
-      "sha256": "8cabf4394359b33299de6cd14abd7fc7eb93a742e198e0de5121695cfb87ec0b",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7315484384.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315484384.webp",
-      "source_sha256": null,
-      "sha256": "487197b1cae629fd805f838b41caa9128b44deb10e4c808a69f7392aee69c7bb",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7315552828.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315552828.webp",
-      "source_sha256": null,
-      "sha256": "3e124f6ccbc9c33fe81c06874923137ee248aeb21792032ca8347e07c22ebb92",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7315929260.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315929260.webp",
-      "source_sha256": null,
-      "sha256": "a2d7ea98a2a3477c69abe9d1c741c96949967a2d2657b6e958530099ad3757c4",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7315938812.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315938812.webp",
-      "source_sha256": null,
-      "sha256": "916abf84f1227c2eb41d980abc448cff7e2ff14d038fedc4486a0f0dfa05df85",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7316095034.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7316095034.webp",
-      "source_sha256": null,
-      "sha256": "2085c33cb5c71b104f89958768924a7291c21e388495715a32d0e49084cd256c",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7317362029.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7317362029.webp",
-      "source_sha256": null,
-      "sha256": "d7e48b6c75802e7127bf73c6156343b7384885b852faa6ee6719390ef57f50f8",
-      "adapted": false,
-      "origin": "bundled-visual-reference"
-    },
-    "skills/fusion-design-core/visual-reference-library/images/huaban-7317477345.webp": {
-      "source": null,
-      "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7317477345.webp",
-      "source_sha256": null,
-      "sha256": "c6ee42cf0f0a395e357a0ba3e780cc6ab61d90e94fb6bd631444bd48aba80476",
       "adapted": false,
       "origin": "bundled-visual-reference"
     }
@@ -1151,119 +303,15 @@
     "files": [
       "skills/fusion-design-core/scripts/visual_reference.py",
       "skills/fusion-design-core/visual-reference-library/README.md",
-      "skills/fusion-design-core/visual-reference-library/catalog.json",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-1823290881.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-2820998435.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-3112476067.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-3328081118.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-4205575926.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-4337806704.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-4611134562.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-4731383746.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-4795352360.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-5268319110.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-5466620194.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-5518977081.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-5700158752.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6195921187.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6251374503.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6273630538.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6334376273.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6341987389.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6342935204.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6344502040.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6381967588.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6393753116.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6423881967.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6445147669.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6449886676.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6450396633.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6450600202.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6450755324.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6465057410.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6466282002.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6466316855.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6479591168.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6480059609.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6487490072.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6490934892.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6524273685.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6546724065.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6610638651.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6643581984.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6655662110.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6658516749.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6695023218.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6714599886.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6752022443.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6752081445.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6778792408.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6812406561.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6815488045.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6834007421.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6835884913.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6857332288.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6864573678.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6867022747.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6940568082.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6963464193.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-6967543797.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7038726724.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7042521321.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7050855078.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7068025553.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7079800295.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7094966228.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7096285981.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7132722144.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7134057826.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7134689547.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7137059688.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7147593333.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7194422034.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7195217572.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7205997205.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7214963695.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7220577848.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7220853258.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7224375607.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7225238192.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7225470622.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7226589212.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7237754112.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7242962071.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7252857052.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7252866738.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7267946651.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7274800587.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7277650270.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7287077264.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7293812312.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7296221682.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7306980950.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7311749733.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7311838111.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7311965246.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7311991923.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7311994112.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7311995877.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7312007926.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7312047376.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7312061247.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7312557399.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7315484384.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7315552828.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7315929260.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7315938812.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7316095034.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7317362029.webp",
-      "skills/fusion-design-core/visual-reference-library/images/huaban-7317477345.webp"
+      "skills/fusion-design-core/visual-reference-library/catalog.json"
     ],
     "input_files": 150,
     "unique_images": 148,
-    "bundled_images": 106,
+    "bundled_images": 0,
     "excluded_ui_images": 42,
-    "original_imported_resources_preserved": true
+    "original_imported_resources_preserved": true,
+    "external_images": 106,
+    "distribution": "pinned-gitlab-resource-branch"
   },
   "local_updates": [
     {
@@ -1415,5 +463,2185 @@
         "skills/fusion-design-core/SKILL.md"
       ]
     }
-  ]
+  ],
+  "external_resources": {
+    "repository": "https://git.17usoft.com/matrix-expert/product",
+    "branch": "codex/design-resources",
+    "visual_revision": "411e76dc40c47d4f2a7028f54680f1d3ace8f34b",
+    "library_revision": "dc90aa487f72049b899ad200c8878f82c39b5e02",
+    "implementation_source_commit": "75f59858e2201465f01a2ace17184c57dffe0ad6",
+    "files": [
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/radix/LICENSE",
+        "destination": "skills/fusion-design-core/color-presets/radix/LICENSE",
+        "source_sha256": "d981bc30e0d78b9ffc8f279fcaa274ea0444ff51d983548a609397d5c8a42dc2",
+        "adapted": false,
+        "sha256": "d981bc30e0d78b9ffc8f279fcaa274ea0444ff51d983548a609397d5c8a42dc2"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/radix/scales.json",
+        "destination": "skills/fusion-design-core/color-presets/radix/scales.json",
+        "source_sha256": "d78405ae6a74f209c904c829c30459013436bd851ac40892faece5befffef22e",
+        "adapted": false,
+        "sha256": "d78405ae6a74f209c904c829c30459013436bd851ac40892faece5befffef22e"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/systems/ai-gradient.json",
+        "destination": "skills/fusion-design-core/color-presets/systems/ai-gradient.json",
+        "source_sha256": "4af67643591942a1aa3908743241e91f2246b7de4ffaf5273e869c7091048161",
+        "adapted": false,
+        "sha256": "4af67643591942a1aa3908743241e91f2246b7de4ffaf5273e869c7091048161"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/systems/apple-minimal.json",
+        "destination": "skills/fusion-design-core/color-presets/systems/apple-minimal.json",
+        "source_sha256": "b5e28f82fe963eac27d86eadffc684418f111d53d73b824edaace88c898edb97",
+        "adapted": false,
+        "sha256": "b5e28f82fe963eac27d86eadffc684418f111d53d73b824edaace88c898edb97"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/systems/dark-premium.json",
+        "destination": "skills/fusion-design-core/color-presets/systems/dark-premium.json",
+        "source_sha256": "2784d0f18887a6d98ccaa20540d3a608a2d1eeedc05dc20ffb2904591303bb51",
+        "adapted": false,
+        "sha256": "2784d0f18887a6d98ccaa20540d3a608a2d1eeedc05dc20ffb2904591303bb51"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/systems/nature-calm.json",
+        "destination": "skills/fusion-design-core/color-presets/systems/nature-calm.json",
+        "source_sha256": "841de1f216df9c8700d54ca0f6df23d17285bb1a2f0799ccc127db738ffb1e2d",
+        "adapted": false,
+        "sha256": "841de1f216df9c8700d54ca0f6df23d17285bb1a2f0799ccc127db738ffb1e2d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/color-presets/systems/warm-editorial.json",
+        "destination": "skills/fusion-design-core/color-presets/systems/warm-editorial.json",
+        "source_sha256": "fa4a849a7d0539bdc268d24d638d85915fb06f7d0dd6943ad9f6c256e6cea8d1",
+        "adapted": false,
+        "sha256": "fa4a849a7d0539bdc268d24d638d85915fb06f7d0dd6943ad9f6c256e6cea8d1"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/LICENSE-lucide.txt",
+        "destination": "skills/fusion-design-core/component-recipes/icons/LICENSE-lucide.txt",
+        "source_sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+        "adapted": false,
+        "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/arrow-right.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/arrow-right.svg",
+        "source_sha256": "12b97a4d2821da556ce7df95f89df46deb94aa711d46b36a848be0de0ac2a7f0",
+        "adapted": false,
+        "sha256": "12b97a4d2821da556ce7df95f89df46deb94aa711d46b36a848be0de0ac2a7f0"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/bookmark.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/bookmark.svg",
+        "source_sha256": "241aeb7d7e27ff9bd3ffca766820c9c080418d62b0bfb0e56458ed3ec48316c4",
+        "adapted": false,
+        "sha256": "241aeb7d7e27ff9bd3ffca766820c9c080418d62b0bfb0e56458ed3ec48316c4"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/calendar.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/calendar.svg",
+        "source_sha256": "2e2a7df92c2cca71dd6de34bb3f7187e276e8e8e003abe2e80b2ffd13347af60",
+        "adapted": false,
+        "sha256": "2e2a7df92c2cca71dd6de34bb3f7187e276e8e8e003abe2e80b2ffd13347af60"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/camera.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/camera.svg",
+        "source_sha256": "89b7493fb7f18b3a303184f9dea61e989521eae4a98349bbaa979a586f063cba",
+        "adapted": false,
+        "sha256": "89b7493fb7f18b3a303184f9dea61e989521eae4a98349bbaa979a586f063cba"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/check.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/check.svg",
+        "source_sha256": "538432eec072ceeccf5a7aacf347a2ad2bff9937d203dbd0b4f4245d7accd93c",
+        "adapted": false,
+        "sha256": "538432eec072ceeccf5a7aacf347a2ad2bff9937d203dbd0b4f4245d7accd93c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/chevron-down.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/chevron-down.svg",
+        "source_sha256": "04458777b8a99214cd167dc9a8c8a1e35dcc9373b7577f74d5b5da6418ffcf67",
+        "adapted": false,
+        "sha256": "04458777b8a99214cd167dc9a8c8a1e35dcc9373b7577f74d5b5da6418ffcf67"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/chevron-left.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/chevron-left.svg",
+        "source_sha256": "a185985349089649d06747570c72f47fe1f5eb293a9a0f11278f6442b0b9d25c",
+        "adapted": false,
+        "sha256": "a185985349089649d06747570c72f47fe1f5eb293a9a0f11278f6442b0b9d25c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/chevron-right.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/chevron-right.svg",
+        "source_sha256": "fea488a3b60fd7738bbbf8ca98826ef5c0381347c5fd1048d45ee70a75a51cfe",
+        "adapted": false,
+        "sha256": "fea488a3b60fd7738bbbf8ca98826ef5c0381347c5fd1048d45ee70a75a51cfe"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/circle-alert.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/circle-alert.svg",
+        "source_sha256": "2c65a5c03a73d3115ce493779f82af98d94f0d72facf1d97c61ea08566bb401c",
+        "adapted": false,
+        "sha256": "2c65a5c03a73d3115ce493779f82af98d94f0d72facf1d97c61ea08566bb401c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/clock.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/clock.svg",
+        "source_sha256": "4bd6906a9b756dea41ff62ed88b594ce9a231c19f1a06522571457b6e4d774e6",
+        "adapted": false,
+        "sha256": "4bd6906a9b756dea41ff62ed88b594ce9a231c19f1a06522571457b6e4d774e6"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/club.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/club.svg",
+        "source_sha256": "bbc86a3d129ff5e95c0346085000e1d71f269b686b1c57d906611e52ff0c887c",
+        "adapted": false,
+        "sha256": "bbc86a3d129ff5e95c0346085000e1d71f269b686b1c57d906611e52ff0c887c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/coins.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/coins.svg",
+        "source_sha256": "15c74fea83191438eb16486369a151620899fcdae48ad0a7d545eb79c33b6d58",
+        "adapted": false,
+        "sha256": "15c74fea83191438eb16486369a151620899fcdae48ad0a7d545eb79c33b6d58"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/diamond.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/diamond.svg",
+        "source_sha256": "8e0e62e2b1911c01b70082df288ab1c852abcd6d7dcb9ffa34dc9420140cbeba",
+        "adapted": false,
+        "sha256": "8e0e62e2b1911c01b70082df288ab1c852abcd6d7dcb9ffa34dc9420140cbeba"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/globe.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/globe.svg",
+        "source_sha256": "c3543ac3883a0841aa5d37ff974708fbc37d9c6afe64e14b03d56ed798b0b788",
+        "adapted": false,
+        "sha256": "c3543ac3883a0841aa5d37ff974708fbc37d9c6afe64e14b03d56ed798b0b788"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/hand.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/hand.svg",
+        "source_sha256": "102f6c2107e43ef50ee65910858f2a0e7bf01f5151d2c0f103c16c6271400271",
+        "adapted": false,
+        "sha256": "102f6c2107e43ef50ee65910858f2a0e7bf01f5151d2c0f103c16c6271400271"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/heart.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/heart.svg",
+        "source_sha256": "3e0ea938f896725eb5d9f1440bec881671761a6864f8d0eb1948065f3de99aae",
+        "adapted": false,
+        "sha256": "3e0ea938f896725eb5d9f1440bec881671761a6864f8d0eb1948065f3de99aae"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/house.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/house.svg",
+        "source_sha256": "2c13f570d9b9727c9b6c23400c95acfa9737e91884ed926332edb18fd47a2a76",
+        "adapted": false,
+        "sha256": "2c13f570d9b9727c9b6c23400c95acfa9737e91884ed926332edb18fd47a2a76"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/info.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/info.svg",
+        "source_sha256": "8b0a0b5641a875a2e0d8c04080c55cf6c1808c1f76477acb89958e8da00ba5a1",
+        "adapted": false,
+        "sha256": "8b0a0b5641a875a2e0d8c04080c55cf6c1808c1f76477acb89958e8da00ba5a1"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/lightbulb.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/lightbulb.svg",
+        "source_sha256": "31124a7d64a9f2639dbfa0441aeae845717d2fcc3e259fa6feab4b2562c969f8",
+        "adapted": false,
+        "sha256": "31124a7d64a9f2639dbfa0441aeae845717d2fcc3e259fa6feab4b2562c969f8"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/loader-circle.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/loader-circle.svg",
+        "source_sha256": "44ad0f822a89b28a3feecf7276686c818a92a4a9c77cc51404c58929e30f0f3a",
+        "adapted": false,
+        "sha256": "44ad0f822a89b28a3feecf7276686c818a92a4a9c77cc51404c58929e30f0f3a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/map-pin.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/map-pin.svg",
+        "source_sha256": "ad781fbeaaa4c67a1a0c2144c6b3472877fc06c2dddf230bffcbe61a6adce984",
+        "adapted": false,
+        "sha256": "ad781fbeaaa4c67a1a0c2144c6b3472877fc06c2dddf230bffcbe61a6adce984"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/menu.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/menu.svg",
+        "source_sha256": "a8da12c1e9b80d9f70001e957ab7e8464d9ad676975702f07d86da8fb47ecdf3",
+        "adapted": false,
+        "sha256": "a8da12c1e9b80d9f70001e957ab7e8464d9ad676975702f07d86da8fb47ecdf3"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/message-circle.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/message-circle.svg",
+        "source_sha256": "f62830d9fbbbf697e53555398d31a342ddec8dd008d707f21cd90bb19befcc87",
+        "adapted": false,
+        "sha256": "f62830d9fbbbf697e53555398d31a342ddec8dd008d707f21cd90bb19befcc87"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/mic.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/mic.svg",
+        "source_sha256": "6b7893c14bc1d1a9f839571ee2119dd8c5b96d7301c87cb6735e43278788f934",
+        "adapted": false,
+        "sha256": "6b7893c14bc1d1a9f839571ee2119dd8c5b96d7301c87cb6735e43278788f934"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/minus.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/minus.svg",
+        "source_sha256": "116a64e7f95fe2c31490f084d4abbf49dc15af8e7fab4a29ed5b84bb3c26c00b",
+        "adapted": false,
+        "sha256": "116a64e7f95fe2c31490f084d4abbf49dc15af8e7fab4a29ed5b84bb3c26c00b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/plus.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/plus.svg",
+        "source_sha256": "b29207ee8f5cc0e829c0bab2e5b223fc88687599c6bd40b94ba35f52327615d6",
+        "adapted": false,
+        "sha256": "b29207ee8f5cc0e829c0bab2e5b223fc88687599c6bd40b94ba35f52327615d6"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/route.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/route.svg",
+        "source_sha256": "89ddd60ddeeb633f71890ab923509f80b18f74b116eff501fc0fb80ec542a9ee",
+        "adapted": false,
+        "sha256": "89ddd60ddeeb633f71890ab923509f80b18f74b116eff501fc0fb80ec542a9ee"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/search.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/search.svg",
+        "source_sha256": "e11a04d51c122a8a759211424920efc65fa36b7ab06237c34ef90317d920ddf9",
+        "adapted": false,
+        "sha256": "e11a04d51c122a8a759211424920efc65fa36b7ab06237c34ef90317d920ddf9"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/send.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/send.svg",
+        "source_sha256": "c12c313d7409cb0e3c98aa07562e6e49dd5359dbcfe54692a0263a7eb57a8194",
+        "adapted": false,
+        "sha256": "c12c313d7409cb0e3c98aa07562e6e49dd5359dbcfe54692a0263a7eb57a8194"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/settings.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/settings.svg",
+        "source_sha256": "ceea1a72d04b112291222ba9ad0779a12d47d816079fe4174900c724f360b55c",
+        "adapted": false,
+        "sha256": "ceea1a72d04b112291222ba9ad0779a12d47d816079fe4174900c724f360b55c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/share-2.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/share-2.svg",
+        "source_sha256": "c5bf7b02192ee893b0554351d0e08d14091cb3c7a86528b2e51a28393584a36f",
+        "adapted": false,
+        "sha256": "c5bf7b02192ee893b0554351d0e08d14091cb3c7a86528b2e51a28393584a36f"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/sliders-horizontal.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/sliders-horizontal.svg",
+        "source_sha256": "995507595c7c24deffef382bacc452a24b40a2efc4aa54908563a0f09b6a75aa",
+        "adapted": false,
+        "sha256": "995507595c7c24deffef382bacc452a24b40a2efc4aa54908563a0f09b6a75aa"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/spade.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/spade.svg",
+        "source_sha256": "c044f58eef0cec0b5bc6f126ac0c2a54dff793c6725a7901828aa0d07b6a9712",
+        "adapted": false,
+        "sha256": "c044f58eef0cec0b5bc6f126ac0c2a54dff793c6725a7901828aa0d07b6a9712"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/sparkles.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/sparkles.svg",
+        "source_sha256": "40a7c96d3ad44a83803c7dc2f449653b972602763cda2adfea7f72f3925c375e",
+        "adapted": false,
+        "sha256": "40a7c96d3ad44a83803c7dc2f449653b972602763cda2adfea7f72f3925c375e"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/star.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/star.svg",
+        "source_sha256": "8169933b68b55d52313fd768386a435038f77dcc49acd198fb5afa965b26ce8b",
+        "adapted": false,
+        "sha256": "8169933b68b55d52313fd768386a435038f77dcc49acd198fb5afa965b26ce8b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/suit-club.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/suit-club.svg",
+        "source_sha256": "8665c0467b41b7a1dce0d4944a3af0744a8a987a6b588657358d3874429c7353",
+        "adapted": false,
+        "sha256": "8665c0467b41b7a1dce0d4944a3af0744a8a987a6b588657358d3874429c7353"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/suit-diamond.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/suit-diamond.svg",
+        "source_sha256": "fe2f46b58cc2feccb81d858bb4f23a488aa64247151022d388204f4b72d3df1d",
+        "adapted": false,
+        "sha256": "fe2f46b58cc2feccb81d858bb4f23a488aa64247151022d388204f4b72d3df1d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/suit-heart.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/suit-heart.svg",
+        "source_sha256": "175811be6f4300ae15d82195b11f900156571b2b5f8ced5700c8937f343ce959",
+        "adapted": false,
+        "sha256": "175811be6f4300ae15d82195b11f900156571b2b5f8ced5700c8937f343ce959"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/suit-spade.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/suit-spade.svg",
+        "source_sha256": "f6da9543137ce8b9667c45b544f14c9bba4fe18fd9a3a075375722332d4bf905",
+        "adapted": false,
+        "sha256": "f6da9543137ce8b9667c45b544f14c9bba4fe18fd9a3a075375722332d4bf905"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/user.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/user.svg",
+        "source_sha256": "bb1e0531065db51238a34b348cf8fb8267cd31932dc3f680c9f204a58d1520ea",
+        "adapted": false,
+        "sha256": "bb1e0531065db51238a34b348cf8fb8267cd31932dc3f680c9f204a58d1520ea"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/users.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/users.svg",
+        "source_sha256": "b3ed379df6aea1aa451ff4bbf8b2884c210849ed30fc220484eced85f5d53c2c",
+        "adapted": false,
+        "sha256": "b3ed379df6aea1aa451ff4bbf8b2884c210849ed30fc220484eced85f5d53c2c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/utensils.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/utensils.svg",
+        "source_sha256": "63fc811d3f7dde1676a3f40a44df5b2027fe1e1357f10d1bc6a77fc6597048b5",
+        "adapted": false,
+        "sha256": "63fc811d3f7dde1676a3f40a44df5b2027fe1e1357f10d1bc6a77fc6597048b5"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/volume-2.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/volume-2.svg",
+        "source_sha256": "915b847fcee9bba25e4b5fbe8f78305ad3d22c903a51c239c57ca1c248c904e5",
+        "adapted": false,
+        "sha256": "915b847fcee9bba25e4b5fbe8f78305ad3d22c903a51c239c57ca1c248c904e5"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/icons/x.svg",
+        "destination": "skills/fusion-design-core/component-recipes/icons/x.svg",
+        "source_sha256": "0f38855d9d5775c10960ae53e46b745f77914b43f78c43bf8abc39f4d5e06de1",
+        "adapted": false,
+        "sha256": "0f38855d9d5775c10960ae53e46b745f77914b43f78c43bf8abc39f4d5e06de1"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-0-0.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-0-0.png",
+        "source_sha256": "a0cac4678846222eaacd75659f78ff835124d26988f8a0304f3c3982e822d043",
+        "adapted": false,
+        "sha256": "a0cac4678846222eaacd75659f78ff835124d26988f8a0304f3c3982e822d043"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-0-1.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-0-1.png",
+        "source_sha256": "cf9761654957d0eafbd1e9101dac8f4118ea4c88323111836d7d65ba99b4f727",
+        "adapted": false,
+        "sha256": "cf9761654957d0eafbd1e9101dac8f4118ea4c88323111836d7d65ba99b4f727"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-0-2.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-0-2.png",
+        "source_sha256": "e4c24a625ba42e058cf110f9215336ab26ed67726946fe484fc4922f68290d4c",
+        "adapted": false,
+        "sha256": "e4c24a625ba42e058cf110f9215336ab26ed67726946fe484fc4922f68290d4c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-1-0.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-1-0.png",
+        "source_sha256": "bc3c3a93069867c0bf590c83c8f55428cd4324163f03be4418767fb0914e9371",
+        "adapted": false,
+        "sha256": "bc3c3a93069867c0bf590c83c8f55428cd4324163f03be4418767fb0914e9371"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-1-1.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-1-1.png",
+        "source_sha256": "6e128acfd61320c21c418b2fe16550172caabbb6248b322df603fb562084ed80",
+        "adapted": false,
+        "sha256": "6e128acfd61320c21c418b2fe16550172caabbb6248b322df603fb562084ed80"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-1-2.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-1-2.png",
+        "source_sha256": "71e1eccbb9a726e4dacf87ca36ad2408acb3e998a33d6c17e489ecb7ae6fabbc",
+        "adapted": false,
+        "sha256": "71e1eccbb9a726e4dacf87ca36ad2408acb3e998a33d6c17e489ecb7ae6fabbc"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-2-0.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-2-0.png",
+        "source_sha256": "cb2aea803ee6aa18dfc739c60c86c5369cd40b661e4d635ae642c0d8af78f060",
+        "adapted": false,
+        "sha256": "cb2aea803ee6aa18dfc739c60c86c5369cd40b661e4d635ae642c0d8af78f060"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-2-1.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-2-1.png",
+        "source_sha256": "653b5a56298a8f3b164bb4508cb52bd1632e8dd097cffd07b498f8104481cc49",
+        "adapted": false,
+        "sha256": "653b5a56298a8f3b164bb4508cb52bd1632e8dd097cffd07b498f8104481cc49"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/map-2-2.png",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/map-2-2.png",
+        "source_sha256": "18b2baa37966df460b28544aa5593fefa9086673f0e795b9f1cb368ae2d0719c",
+        "adapted": false,
+        "sha256": "18b2baa37966df460b28544aa5593fefa9086673f0e795b9f1cb368ae2d0719c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1015.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1015.jpg",
+        "source_sha256": "d2311cb59110328cd0915e802396d34986765529602b5ee1e73535f612e41b8c",
+        "adapted": false,
+        "sha256": "d2311cb59110328cd0915e802396d34986765529602b5ee1e73535f612e41b8c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1036.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1036.jpg",
+        "source_sha256": "62b26ab79a332ccd6a31f86435b5254007b79f86fe17b940489917ea76d0030d",
+        "adapted": false,
+        "sha256": "62b26ab79a332ccd6a31f86435b5254007b79f86fe17b940489917ea76d0030d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1040.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1040.jpg",
+        "source_sha256": "1823ac854288e7f21b4deca6f15081a37dbfd9564f4ce77b8c9ee70f76da7768",
+        "adapted": false,
+        "sha256": "1823ac854288e7f21b4deca6f15081a37dbfd9564f4ce77b8c9ee70f76da7768"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1043.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1043.jpg",
+        "source_sha256": "90c61a5996a36b62b3fcd90b182efdbcc853745c3af414a0babb5ac4658a4ee3",
+        "adapted": false,
+        "sha256": "90c61a5996a36b62b3fcd90b182efdbcc853745c3af414a0babb5ac4658a4ee3"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1047.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1047.jpg",
+        "source_sha256": "3e23f0ce01bdc500e6f62226cab208a452d6df31c7861f2ba8be493441a6cd23",
+        "adapted": false,
+        "sha256": "3e23f0ce01bdc500e6f62226cab208a452d6df31c7861f2ba8be493441a6cd23"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1067.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1067.jpg",
+        "source_sha256": "77088529a6fb541f4bc34762185f8df1c895e6092bb52870b34c6e0d7ec4e7d3",
+        "adapted": false,
+        "sha256": "77088529a6fb541f4bc34762185f8df1c895e6092bb52870b34c6e0d7ec4e7d3"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-1080.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-1080.jpg",
+        "source_sha256": "41a11dba5a6438ca53f45e605145e0f7fff4a35525bf7710a6c28c1847cd8f02",
+        "adapted": false,
+        "sha256": "41a11dba5a6438ca53f45e605145e0f7fff4a35525bf7710a6c28c1847cd8f02"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/preview-assets/photo-164.jpg",
+        "destination": "skills/fusion-design-core/component-recipes/preview-assets/photo-164.jpg",
+        "source_sha256": "c086f090fc537a695b8c184908751c0994d0df51a5e2eed96ffcaa7812be94e9",
+        "adapted": false,
+        "sha256": "c086f090fc537a695b8c184908751c0994d0df51a5e2eed96ffcaa7812be94e9"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/accordion.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/accordion.html",
+        "source_sha256": "efc25865d2668329a468b990e8eb42343439a939e40935c6d55c286b59fe7795",
+        "adapted": false,
+        "sha256": "efc25865d2668329a468b990e8eb42343439a939e40935c6d55c286b59fe7795"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/action-pill.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/action-pill.html",
+        "source_sha256": "5ea9fd81bbc5dc76d56c83d7d833a1c0ee634bef3522d8f7219509e3145bf04b",
+        "adapted": false,
+        "sha256": "5ea9fd81bbc5dc76d56c83d7d833a1c0ee634bef3522d8f7219509e3145bf04b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/ai-result-card.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/ai-result-card.html",
+        "source_sha256": "50c52ad9f050cf206141d732295f6c289aefb7cc264ea95221e2b927c6c85878",
+        "adapted": false,
+        "sha256": "50c52ad9f050cf206141d732295f6c289aefb7cc264ea95221e2b927c6c85878"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/ai-thinking.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/ai-thinking.html",
+        "source_sha256": "f60c336221602720dc5771920c1f6ce07d1e25c964434732cd1fc3cebaa03abc",
+        "adapted": false,
+        "sha256": "f60c336221602720dc5771920c1f6ce07d1e25c964434732cd1fc3cebaa03abc"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/app-bar.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/app-bar.html",
+        "source_sha256": "82745de0e7ffda07fb6c832c6904729a778cc0f26637649f6fa3a3a31d7af4da",
+        "adapted": false,
+        "sha256": "82745de0e7ffda07fb6c832c6904729a778cc0f26637649f6fa3a3a31d7af4da"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/avatar.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/avatar.html",
+        "source_sha256": "20baaf5a0bfb0a3c767b1f4496d19b71a0128b21cf3500a65283f5cbc7f43dce",
+        "adapted": false,
+        "sha256": "20baaf5a0bfb0a3c767b1f4496d19b71a0128b21cf3500a65283f5cbc7f43dce"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/badge.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/badge.html",
+        "source_sha256": "2cf1b64106fbe874a3e82fed0569313bb967f06082035bde5dae9b9478c3481b",
+        "adapted": false,
+        "sha256": "2cf1b64106fbe874a3e82fed0569313bb967f06082035bde5dae9b9478c3481b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/blur-fade.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/blur-fade.html",
+        "source_sha256": "34b142552ca2b9b1e7b9517a005e2324de3fa292fe7af4c0b5a461a86841698c",
+        "adapted": false,
+        "sha256": "34b142552ca2b9b1e7b9517a005e2324de3fa292fe7af4c0b5a461a86841698c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/button.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/button.html",
+        "source_sha256": "303c98bb854fa2db5fb478227e0b6cd44cce62000685baffc8919107a4933f9c",
+        "adapted": false,
+        "sha256": "303c98bb854fa2db5fb478227e0b6cd44cce62000685baffc8919107a4933f9c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/card.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/card.html",
+        "source_sha256": "4b937caf965ee4627c6b6b1c80718add9202dd90adebeb41f94268f414d404f6",
+        "adapted": false,
+        "sha256": "4b937caf965ee4627c6b6b1c80718add9202dd90adebeb41f94268f414d404f6"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/carousel.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/carousel.html",
+        "source_sha256": "2aa8b5f1b9f604fe94749b25a60258a5589bc2d4e58f8de8a0164e4cc0e76f8b",
+        "adapted": false,
+        "sha256": "2aa8b5f1b9f604fe94749b25a60258a5589bc2d4e58f8de8a0164e4cc0e76f8b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/checkbox.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/checkbox.html",
+        "source_sha256": "152801679baffe6852f642490231750f6ff892d92930a1e7cfc20dde62a8cdd4",
+        "adapted": false,
+        "sha256": "152801679baffe6852f642490231750f6ff892d92930a1e7cfc20dde62a8cdd4"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/chip-group.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/chip-group.html",
+        "source_sha256": "e2e0ea637e68dfa03363cb6cd38ce7166a9efbf8a11411a48b5950ec4ca5d92d",
+        "adapted": false,
+        "sha256": "e2e0ea637e68dfa03363cb6cd38ce7166a9efbf8a11411a48b5950ec4ca5d92d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/countdown-ring.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/countdown-ring.html",
+        "source_sha256": "78e5b7b695616750990b5b5e86ea4ffb2f92f0401f4f1839dacd785cb99f770e",
+        "adapted": false,
+        "sha256": "78e5b7b695616750990b5b5e86ea4ffb2f92f0401f4f1839dacd785cb99f770e"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/destination-hero.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/destination-hero.html",
+        "source_sha256": "f869cc2dbc310a1103b87f427eb40098943b4da91713e6decfcafda0e4354c6c",
+        "adapted": false,
+        "sha256": "f869cc2dbc310a1103b87f427eb40098943b4da91713e6decfcafda0e4354c6c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/dialog.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/dialog.html",
+        "source_sha256": "92ff8075171f927430cf53fac5958942c8723d23afe071c83abf064d9168e650",
+        "adapted": false,
+        "sha256": "92ff8075171f927430cf53fac5958942c8723d23afe071c83abf064d9168e650"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/empty-state.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/empty-state.html",
+        "source_sha256": "80bba62f9f8024ad4553802841129a6c680771639c3265733452d6d36dfe48c7",
+        "adapted": false,
+        "sha256": "80bba62f9f8024ad4553802841129a6c680771639c3265733452d6d36dfe48c7"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/feed-masonry.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/feed-masonry.html",
+        "source_sha256": "9e0dbbf007e97a8bf364ff28ab16c0cb4adcf54a073aa89a53cb5f87c4652bf2",
+        "adapted": false,
+        "sha256": "9e0dbbf007e97a8bf364ff28ab16c0cb4adcf54a073aa89a53cb5f87c4652bf2"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/felt-table.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/felt-table.html",
+        "source_sha256": "fae5e44ef77138bb5f367b923ff4d8d44fa7c98d5ef3e6347974ea4a08371a73",
+        "adapted": false,
+        "sha256": "fae5e44ef77138bb5f367b923ff4d8d44fa7c98d5ef3e6347974ea4a08371a73"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/field.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/field.html",
+        "source_sha256": "6a9b6ea3762309cbd13afd4485ae80c95a3e4f75800bbc8d6bb7f72decae8799",
+        "adapted": false,
+        "sha256": "6a9b6ea3762309cbd13afd4485ae80c95a3e4f75800bbc8d6bb7f72decae8799"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/game-tokens.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/game-tokens.html",
+        "source_sha256": "0d0bc64b758c98bf547da55d75b955ced6b70f60429e8414088f75d9c50a5a6b",
+        "adapted": false,
+        "sha256": "0d0bc64b758c98bf547da55d75b955ced6b70f60429e8414088f75d9c50a5a6b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/hand-fan.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/hand-fan.html",
+        "source_sha256": "5b043df30a088e56132d71f5f4531f0995825aff50983b048feba6b006234c9a",
+        "adapted": false,
+        "sha256": "5b043df30a088e56132d71f5f4531f0995825aff50983b048feba6b006234c9a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/hero-media.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/hero-media.html",
+        "source_sha256": "c88b0c9b39c0f0d33aa62b505874a5931f3ef6d9822b29b1366530909661a530",
+        "adapted": false,
+        "sha256": "c88b0c9b39c0f0d33aa62b505874a5931f3ef6d9822b29b1366530909661a530"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/itinerary-preview-card.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/itinerary-preview-card.html",
+        "source_sha256": "344411fb5ba320c510598eef864ff1591592ac6e30d1946949ac5dd32c1313bd",
+        "adapted": false,
+        "sha256": "344411fb5ba320c510598eef864ff1591592ac6e30d1946949ac5dd32c1313bd"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/itinerary-timeline.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/itinerary-timeline.html",
+        "source_sha256": "b2a13cb3e102918d58e636a832aca09bd27a14bf33677ec833b52364ed546f59",
+        "adapted": false,
+        "sha256": "b2a13cb3e102918d58e636a832aca09bd27a14bf33677ec833b52364ed546f59"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/map-with-sheet.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/map-with-sheet.html",
+        "source_sha256": "a2b407d363d4ca00f27e097d70adcfd6a85e30923eaada12717e3d10090d1eaa",
+        "adapted": false,
+        "sha256": "a2b407d363d4ca00f27e097d70adcfd6a85e30923eaada12717e3d10090d1eaa"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/number-stepper.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/number-stepper.html",
+        "source_sha256": "9f598dbcd88ed52230ff1a557d69e953bf8effbad66af4253c5077f9e47034e0",
+        "adapted": false,
+        "sha256": "9f598dbcd88ed52230ff1a557d69e953bf8effbad66af4253c5077f9e47034e0"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/photo-card.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/photo-card.html",
+        "source_sha256": "a8428940808497c5a34805b31d28ea9ff11a025f1369231838202d1cc4f28ef6",
+        "adapted": false,
+        "sha256": "a8428940808497c5a34805b31d28ea9ff11a025f1369231838202d1cc4f28ef6"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/place-row.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/place-row.html",
+        "source_sha256": "6fdf125f9ae3d646d0c9f5c5dff6113dad12907e151b8769baf6148dff9327b3",
+        "adapted": false,
+        "sha256": "6fdf125f9ae3d646d0c9f5c5dff6113dad12907e151b8769baf6148dff9327b3"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/playing-card.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/playing-card.html",
+        "source_sha256": "d2442081f6bfcfd20420d1d31c17db91414dd9bdded10afe800fc22355042aa0",
+        "adapted": false,
+        "sha256": "d2442081f6bfcfd20420d1d31c17db91414dd9bdded10afe800fc22355042aa0"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/progress.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/progress.html",
+        "source_sha256": "973b7bbcea9036466b5989f7b4c1ebfab96d7305a86f752c52307dedcc6e182a",
+        "adapted": false,
+        "sha256": "973b7bbcea9036466b5989f7b4c1ebfab96d7305a86f752c52307dedcc6e182a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/prompt-composer.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/prompt-composer.html",
+        "source_sha256": "687fb6eb45c5575e5863b19d5879d5102e6d4976cdab18e382451ff1f9fb86cf",
+        "adapted": false,
+        "sha256": "687fb6eb45c5575e5863b19d5879d5102e6d4976cdab18e382451ff1f9fb86cf"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/radio-group.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/radio-group.html",
+        "source_sha256": "0cec1573697db9a2a4bdcf5d9d4b7fa62bc0153e2e421813b78d468e4429f270",
+        "adapted": false,
+        "sha256": "0cec1573697db9a2a4bdcf5d9d4b7fa62bc0153e2e421813b78d468e4429f270"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/search-field.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/search-field.html",
+        "source_sha256": "c90ba4132d61da19cf90d528d157f27f0d925c382d3457e122563a4b1139b692",
+        "adapted": false,
+        "sha256": "c90ba4132d61da19cf90d528d157f27f0d925c382d3457e122563a4b1139b692"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/seat-nameplate.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/seat-nameplate.html",
+        "source_sha256": "efc97d7ca5667eb5a0be894abf08dbd90700f1bccd9d5992a1df17d3104a77ef",
+        "adapted": false,
+        "sha256": "efc97d7ca5667eb5a0be894abf08dbd90700f1bccd9d5992a1df17d3104a77ef"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/section-header.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/section-header.html",
+        "source_sha256": "9c4c5d60a60e8d0e1858989dcbc1afe2db5da63e253907551ad5d18ff8dd8dfc",
+        "adapted": false,
+        "sha256": "9c4c5d60a60e8d0e1858989dcbc1afe2db5da63e253907551ad5d18ff8dd8dfc"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/segmented.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/segmented.html",
+        "source_sha256": "18e64609a4c5c6258c91501e27f59253f82bcfa49b1ef297dda6957177876d72",
+        "adapted": false,
+        "sha256": "18e64609a4c5c6258c91501e27f59253f82bcfa49b1ef297dda6957177876d72"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/select.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/select.html",
+        "source_sha256": "623c0b855b721f4e2491b172a8c72ef018c14bc2e1b8e4f293b4bf37e3935317",
+        "adapted": false,
+        "sha256": "623c0b855b721f4e2491b172a8c72ef018c14bc2e1b8e4f293b4bf37e3935317"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/sheet.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/sheet.html",
+        "source_sha256": "f9d5e962502ffba101b2b18f6b4374c9c6b4ca226394cc011a51ef2fd71cdda2",
+        "adapted": false,
+        "sha256": "f9d5e962502ffba101b2b18f6b4374c9c6b4ca226394cc011a51ef2fd71cdda2"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/skeleton.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/skeleton.html",
+        "source_sha256": "45a9b5cc6b60cca156caf43801bfb6267c4ad17410e16202adb2966e883627df",
+        "adapted": false,
+        "sha256": "45a9b5cc6b60cca156caf43801bfb6267c4ad17410e16202adb2966e883627df"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/slider.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/slider.html",
+        "source_sha256": "e1d25b42cd6f327e57e5f3b3abeba86f3cbc1f45f0e3312c82ea3e9379b97110",
+        "adapted": false,
+        "sha256": "e1d25b42cd6f327e57e5f3b3abeba86f3cbc1f45f0e3312c82ea3e9379b97110"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/sticky-cta.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/sticky-cta.html",
+        "source_sha256": "46162a460e5a4d575b921c4f6b14a14803a1dd70e76f73f2cb00fcf88ae26a05",
+        "adapted": false,
+        "sha256": "46162a460e5a4d575b921c4f6b14a14803a1dd70e76f73f2cb00fcf88ae26a05"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/switch.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/switch.html",
+        "source_sha256": "fdbdb4e64d05232dbc2a585c42f8c8111f97b02905c83290f36745f691458180",
+        "adapted": false,
+        "sha256": "fdbdb4e64d05232dbc2a585c42f8c8111f97b02905c83290f36745f691458180"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/tab-bar.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/tab-bar.html",
+        "source_sha256": "f4c79dc033eab799ac8d2e4bdaabf2d1f2b8be9909eef65dacdcc4ad0f37d988",
+        "adapted": false,
+        "sha256": "f4c79dc033eab799ac8d2e4bdaabf2d1f2b8be9909eef65dacdcc4ad0f37d988"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/tabs.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/tabs.html",
+        "source_sha256": "98bf0cb359ddfca6ab841573f78e86f4c280a0364a88b5a448aa69c18ddafd63",
+        "adapted": false,
+        "sha256": "98bf0cb359ddfca6ab841573f78e86f4c280a0364a88b5a448aa69c18ddafd63"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/toast.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/toast.html",
+        "source_sha256": "5065b37e4e2a2c3c6e7a93d04d4a20a4f67071fbb635f2cb3d69dee6aa7a32c4",
+        "adapted": false,
+        "sha256": "5065b37e4e2a2c3c6e7a93d04d4a20a4f67071fbb635f2cb3d69dee6aa7a32c4"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/tooltip.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/tooltip.html",
+        "source_sha256": "550fdc55f6aa9f1c1e858e5f25773e939c99a3d85080d008b93e4f96b13bf276",
+        "adapted": false,
+        "sha256": "550fdc55f6aa9f1c1e858e5f25773e939c99a3d85080d008b93e4f96b13bf276"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/component-recipes/recipes/trip-summary-bar.html",
+        "destination": "skills/fusion-design-core/component-recipes/recipes/trip-summary-bar.html",
+        "source_sha256": "eb0e28ac6bbbb07fc9e1cd08f90d2b6343877a1726d0061a593127c146b51776",
+        "adapted": false,
+        "sha256": "eb0e28ac6bbbb07fc9e1cd08f90d2b6343877a1726d0061a593127c146b51776"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-01-cn-workbench.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-01-cn-workbench.json",
+        "source_sha256": "df50a6595f35e45f29bb41c0f1f608416d06113224cb4372060bd37a1b6f4dd9",
+        "adapted": false,
+        "sha256": "df50a6595f35e45f29bb41c0f1f608416d06113224cb4372060bd37a1b6f4dd9"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-02-cn-lifestyle.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-02-cn-lifestyle.json",
+        "source_sha256": "f7a2ac2f825bd6e264a1572c97e7cc5fb71dccdca03ef18c60a2ffd8e841f65b",
+        "adapted": false,
+        "sha256": "f7a2ac2f825bd6e264a1572c97e7cc5fb71dccdca03ef18c60a2ffd8e841f65b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-03-cn-wealth.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-03-cn-wealth.json",
+        "source_sha256": "2f3b1ce37f310eb856d61edefa078979dfe459be023f6c4279ad5a336fb6011f",
+        "adapted": false,
+        "sha256": "2f3b1ce37f310eb856d61edefa078979dfe459be023f6c4279ad5a336fb6011f"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-04-cn-miniprogram.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-04-cn-miniprogram.json",
+        "source_sha256": "5188b92b295dfa92a868ccad8a8af3b1c72edd6e32a48f676e26b69981aef3e1",
+        "adapted": false,
+        "sha256": "5188b92b295dfa92a868ccad8a8af3b1c72edd6e32a48f676e26b69981aef3e1"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-05-cn-ecommerce.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-05-cn-ecommerce.json",
+        "source_sha256": "dbdd189f9cae940446637c449af1eb7660d2732d3746b5e31ecc24cac0cb3902",
+        "adapted": false,
+        "sha256": "dbdd189f9cae940446637c449af1eb7660d2732d3746b5e31ecc24cac0cb3902"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-06-cn-oriental.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-06-cn-oriental.json",
+        "source_sha256": "6ae1e3a5fc6616c58e5224a3522b35120486e5c549ed0cf6e652a74a64681376",
+        "adapted": false,
+        "sha256": "6ae1e3a5fc6616c58e5224a3522b35120486e5c549ed0cf6e652a74a64681376"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-07-cn-acid-dark.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-07-cn-acid-dark.json",
+        "source_sha256": "46a0a6055a387a9740dc9b31998602a0481de430f9bc3b731e126b240522f2ae",
+        "adapted": false,
+        "sha256": "46a0a6055a387a9740dc9b31998602a0481de430f9bc3b731e126b240522f2ae"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/cn-08-cn-accessible.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/cn-08-cn-accessible.json",
+        "source_sha256": "78465bf79e40a401659fc4a645d753c7c9c43f6de22a4da236a7b0f4a11d4bd6",
+        "adapted": false,
+        "sha256": "78465bf79e40a401659fc4a645d753c7c9c43f6de22a4da236a7b0f4a11d4bd6"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-01-game-dark-fantasy.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-01-game-dark-fantasy.json",
+        "source_sha256": "9804eada8db3d109f28bee16fa19d20426a22fffeb384b4ce9b66dfbecd61130",
+        "adapted": false,
+        "sha256": "9804eada8db3d109f28bee16fa19d20426a22fffeb384b4ce9b66dfbecd61130"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-02-game-cartoon.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-02-game-cartoon.json",
+        "source_sha256": "067d56366b801cf071381567db1744fe28bb0ad5c9e6babd7e49be95636a4c5e",
+        "adapted": false,
+        "sha256": "067d56366b801cf071381567db1744fe28bb0ad5c9e6babd7e49be95636a4c5e"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-03-game-moba-gold.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-03-game-moba-gold.json",
+        "source_sha256": "e7ce07458c206010ea3efe0047c1537ca9e42ac5ff945bb1a908887150a7e856",
+        "adapted": false,
+        "sha256": "e7ce07458c206010ea3efe0047c1537ca9e42ac5ff945bb1a908887150a7e856"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-04-game-gothic.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-04-game-gothic.json",
+        "source_sha256": "d838ba5bb2ba99369fe48a25e050969ccb5306fe8420adfe73b2253b4a7cdbd8",
+        "adapted": false,
+        "sha256": "d838ba5bb2ba99369fe48a25e050969ccb5306fe8420adfe73b2253b4a7cdbd8"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-05-game-pearl-rose.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-05-game-pearl-rose.json",
+        "source_sha256": "47281b902256a95e374fa6a177d7dc771829ee457c337e538e124435885dbac6",
+        "adapted": false,
+        "sha256": "47281b902256a95e374fa6a177d7dc771829ee457c337e538e124435885dbac6"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-06-game-xianxia.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-06-game-xianxia.json",
+        "source_sha256": "f37d0c8040da4b39e494580f4cf5aa241c8d006236c1810eda8e73dc38276833",
+        "adapted": false,
+        "sha256": "f37d0c8040da4b39e494580f4cf5aa241c8d006236c1810eda8e73dc38276833"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-07-game-tactical.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-07-game-tactical.json",
+        "source_sha256": "9fbf96c2680b6321e94175f3a912c0051ac8d255614b2f620bc32748cf6bd4ef",
+        "adapted": false,
+        "sha256": "9fbf96c2680b6321e94175f3a912c0051ac8d255614b2f620bc32748cf6bd4ef"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-08-game-pixel.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-08-game-pixel.json",
+        "source_sha256": "5f5d5fbb86d53a9702d30fe74471b312d541a657de7cb678cef872b64d948034",
+        "adapted": false,
+        "sha256": "5f5d5fbb86d53a9702d30fe74471b312d541a657de7cb678cef872b64d948034"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-09-game-card-table.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-09-game-card-table.json",
+        "source_sha256": "32f5181958c26452e50cafd8dc1ae1b6a08b44ae47a1980fb3169007bd15edb7",
+        "adapted": false,
+        "sha256": "32f5181958c26452e50cafd8dc1ae1b6a08b44ae47a1980fb3169007bd15edb7"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/game-10-game-board-party.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/game-10-game-board-party.json",
+        "source_sha256": "bf19d04900844688bb9f0e8fcf0c5ef3373b0547392e64281f4ef621de95824e",
+        "adapted": false,
+        "sha256": "bf19d04900844688bb9f0e8fcf0c5ef3373b0547392e64281f4ef621de95824e"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-01-glass.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-01-glass.json",
+        "source_sha256": "b931bf2b83f9215b34fc67a245caae741116783b6df29d5c07f3fab54aee87c1",
+        "adapted": false,
+        "sha256": "b931bf2b83f9215b34fc67a245caae741116783b6df29d5c07f3fab54aee87c1"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-02-swiss-minimal.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-02-swiss-minimal.json",
+        "source_sha256": "bd1ae471f14b2186c91476c748997350150eb7f57a3cdfa7361e08c45cbd683a",
+        "adapted": false,
+        "sha256": "bd1ae471f14b2186c91476c748997350150eb7f57a3cdfa7361e08c45cbd683a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-03-dark-bento.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-03-dark-bento.json",
+        "source_sha256": "05911529257b41b3fbfb58cdb6871a894b988e769dae72bba932ec44be786d8c",
+        "adapted": false,
+        "sha256": "05911529257b41b3fbfb58cdb6871a894b988e769dae72bba932ec44be786d8c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-04-fintech-fluid.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-04-fintech-fluid.json",
+        "source_sha256": "ddb48f10192fdb95c756bf422630b585022d3d00a75a0e081124882c6e4dbaff",
+        "adapted": false,
+        "sha256": "ddb48f10192fdb95c756bf422630b585022d3d00a75a0e081124882c6e4dbaff"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-05-warm-editorial.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-05-warm-editorial.json",
+        "source_sha256": "74a52ea12979d2dd1dc005d6db6ed44d81818ad42b0905a5159787740f503e92",
+        "adapted": false,
+        "sha256": "74a52ea12979d2dd1dc005d6db6ed44d81818ad42b0905a5159787740f503e92"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-06-tonal-soft.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-06-tonal-soft.json",
+        "source_sha256": "8ff33e28bdb20d6c7691fc4dbf09a3c6d76bf421f62cf95e57637fcb864c0900",
+        "adapted": false,
+        "sha256": "8ff33e28bdb20d6c7691fc4dbf09a3c6d76bf421f62cf95e57637fcb864c0900"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-07-candy-press.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-07-candy-press.json",
+        "source_sha256": "6ed709e2273030407d3258c5a13f7c2ab43b1f1b35f320d9eb971e7e2cee879f",
+        "adapted": false,
+        "sha256": "6ed709e2273030407d3258c5a13f7c2ab43b1f1b35f320d9eb971e7e2cee879f"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/dto/int-08-neo-brutal.json",
+        "destination": "skills/fusion-design-core/style-presets/dto/int-08-neo-brutal.json",
+        "source_sha256": "bb925768f2d282d3a9fc0d7197dc57b910a0313eb907db5d0f103c7f789067a8",
+        "adapted": false,
+        "sha256": "bb925768f2d282d3a9fc0d7197dc57b910a0313eb907db5d0f103c7f789067a8"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/systems/ant-design.json",
+        "destination": "skills/fusion-design-core/style-presets/systems/ant-design.json",
+        "source_sha256": "27d5283270e8d2141930cb4692e80677ff0065990aea3435f23f243c9ef246ba",
+        "adapted": false,
+        "sha256": "27d5283270e8d2141930cb4692e80677ff0065990aea3435f23f243c9ef246ba"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/systems/apple-native.json",
+        "destination": "skills/fusion-design-core/style-presets/systems/apple-native.json",
+        "source_sha256": "c5577085761736ba56b3ca96843db7239e0eb99d131db1219e71208aebb461a0",
+        "adapted": false,
+        "sha256": "c5577085761736ba56b3ca96843db7239e0eb99d131db1219e71208aebb461a0"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/systems/material-3.json",
+        "destination": "skills/fusion-design-core/style-presets/systems/material-3.json",
+        "source_sha256": "92ffee87e3d0682c60cc1c22d743af07397b2692a7e9ee1d7ab1b48b1a6141f1",
+        "adapted": false,
+        "sha256": "92ffee87e3d0682c60cc1c22d743af07397b2692a7e9ee1d7ab1b48b1a6141f1"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/LICENSE",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/LICENSE",
+        "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "adapted": false,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/amber-minimal.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/amber-minimal.json",
+        "source_sha256": "b2b3381480a1ffb021d814a41cc8bc76bb9a4de4d8915663309a09221f93d39a",
+        "adapted": false,
+        "sha256": "b2b3381480a1ffb021d814a41cc8bc76bb9a4de4d8915663309a09221f93d39a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/amethyst-haze.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/amethyst-haze.json",
+        "source_sha256": "01e3d89eb5ab4e37fe648c84142f1f9f216fdf4a91baf0ee28cddaeae087e505",
+        "adapted": false,
+        "sha256": "01e3d89eb5ab4e37fe648c84142f1f9f216fdf4a91baf0ee28cddaeae087e505"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/bold-tech.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/bold-tech.json",
+        "source_sha256": "d102d95cde0159fcf5c0ffb4e6c88afa7147dba8e58c09046f9fd13a679a6646",
+        "adapted": false,
+        "sha256": "d102d95cde0159fcf5c0ffb4e6c88afa7147dba8e58c09046f9fd13a679a6646"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/bubblegum.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/bubblegum.json",
+        "source_sha256": "5dfe52860e06f2618750b240144f6ce1a206779bc980f4aef0deb79426df3086",
+        "adapted": false,
+        "sha256": "5dfe52860e06f2618750b240144f6ce1a206779bc980f4aef0deb79426df3086"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/caffeine.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/caffeine.json",
+        "source_sha256": "db534054a01386c17f3bcc8ed247047d5ad15172894268fab5419544c21b9958",
+        "adapted": false,
+        "sha256": "db534054a01386c17f3bcc8ed247047d5ad15172894268fab5419544c21b9958"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/candyland.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/candyland.json",
+        "source_sha256": "d5f0a180ddea99227b270197f40855558eec6de399e9cace730b3da85565ee20",
+        "adapted": false,
+        "sha256": "d5f0a180ddea99227b270197f40855558eec6de399e9cace730b3da85565ee20"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/catppuccin.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/catppuccin.json",
+        "source_sha256": "27d1da357085e2a2b9fca0cdb506d9cd46760255958541394aa7d37e70f25721",
+        "adapted": false,
+        "sha256": "27d1da357085e2a2b9fca0cdb506d9cd46760255958541394aa7d37e70f25721"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/claude.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/claude.json",
+        "source_sha256": "8140e8caf6f467c8f85b7c5a97b9c6aa42ed42e9c93f8e863a95bc4cdfec297c",
+        "adapted": false,
+        "sha256": "8140e8caf6f467c8f85b7c5a97b9c6aa42ed42e9c93f8e863a95bc4cdfec297c"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/claymorphism.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/claymorphism.json",
+        "source_sha256": "46e429411136dc2b51259fe24176f731d47312be07b8e637d3a1a7f2d34a038a",
+        "adapted": false,
+        "sha256": "46e429411136dc2b51259fe24176f731d47312be07b8e637d3a1a7f2d34a038a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/clean-slate.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/clean-slate.json",
+        "source_sha256": "00a40c4f8e11ddc6638465aea643d6c323e1996982b9d820e6ec742265a1918a",
+        "adapted": false,
+        "sha256": "00a40c4f8e11ddc6638465aea643d6c323e1996982b9d820e6ec742265a1918a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/cosmic-night.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/cosmic-night.json",
+        "source_sha256": "50c4a7258733df40112ab3cab849ee76e7049066e1c18e9444f068380c841fed",
+        "adapted": false,
+        "sha256": "50c4a7258733df40112ab3cab849ee76e7049066e1c18e9444f068380c841fed"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/cyberpunk.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/cyberpunk.json",
+        "source_sha256": "ae9d26a26783123cbb9d0e3c25378b98516a48207dd658efa9751f0818d97ad8",
+        "adapted": false,
+        "sha256": "ae9d26a26783123cbb9d0e3c25378b98516a48207dd658efa9751f0818d97ad8"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/darkmatter.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/darkmatter.json",
+        "source_sha256": "7de7b4988b1959536b5c4fdb5133aea4a36bf4579582f2b31fcb05d9cca824ed",
+        "adapted": false,
+        "sha256": "7de7b4988b1959536b5c4fdb5133aea4a36bf4579582f2b31fcb05d9cca824ed"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/doom-64.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/doom-64.json",
+        "source_sha256": "8990a0e01c205b4cc4f2c6afd3748252710e1b838ced753a6ddcff8fc44f9b7d",
+        "adapted": false,
+        "sha256": "8990a0e01c205b4cc4f2c6afd3748252710e1b838ced753a6ddcff8fc44f9b7d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/elegant-luxury.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/elegant-luxury.json",
+        "source_sha256": "8b32c8fc6d55758c0cd777e3bba1855f7a14dc91a12feb37cc9f3c9d96f843a0",
+        "adapted": false,
+        "sha256": "8b32c8fc6d55758c0cd777e3bba1855f7a14dc91a12feb37cc9f3c9d96f843a0"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/graphite.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/graphite.json",
+        "source_sha256": "db2f4da41cf43ea29f2068084644deaed516db8b456f2d3b03f9d87adc22196f",
+        "adapted": false,
+        "sha256": "db2f4da41cf43ea29f2068084644deaed516db8b456f2d3b03f9d87adc22196f"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/kodama-grove.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/kodama-grove.json",
+        "source_sha256": "18376c9820341f89361911a907373e347feee0690fd923b613e9b3c6a8408836",
+        "adapted": false,
+        "sha256": "18376c9820341f89361911a907373e347feee0690fd923b613e9b3c6a8408836"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/midnight-bloom.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/midnight-bloom.json",
+        "source_sha256": "0192c5c6c0c9785bc275042bbcef4c8f01172170c4f69ba1b4f4e90e8725d3fe",
+        "adapted": false,
+        "sha256": "0192c5c6c0c9785bc275042bbcef4c8f01172170c4f69ba1b4f4e90e8725d3fe"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/mocha-mousse.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/mocha-mousse.json",
+        "source_sha256": "1bc7d133117c0462d985ca4f3cf7bc7de784609974d8a753cc1724498130c883",
+        "adapted": false,
+        "sha256": "1bc7d133117c0462d985ca4f3cf7bc7de784609974d8a753cc1724498130c883"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/modern-minimal.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/modern-minimal.json",
+        "source_sha256": "99d34e03231743aee076add2dc40302194651f04eede2dc3177094bd5981313a",
+        "adapted": false,
+        "sha256": "99d34e03231743aee076add2dc40302194651f04eede2dc3177094bd5981313a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/mono.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/mono.json",
+        "source_sha256": "f4c33f7efa4fb76daf94e151a3460a4b168aad11ee9dcb0322867bea6b086f22",
+        "adapted": false,
+        "sha256": "f4c33f7efa4fb76daf94e151a3460a4b168aad11ee9dcb0322867bea6b086f22"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/nature.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/nature.json",
+        "source_sha256": "9adc048b4dc4ad81de22a2de654eb07b2c80664501ba8e1c2fed56e58da60fec",
+        "adapted": false,
+        "sha256": "9adc048b4dc4ad81de22a2de654eb07b2c80664501ba8e1c2fed56e58da60fec"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/neo-brutalism.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/neo-brutalism.json",
+        "source_sha256": "f43ede9dd270c8168daa96b9130970032f60f950de90a4a6b92e58e76287cb60",
+        "adapted": false,
+        "sha256": "f43ede9dd270c8168daa96b9130970032f60f950de90a4a6b92e58e76287cb60"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/northern-lights.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/northern-lights.json",
+        "source_sha256": "2f3d95028c7ea64b15ca0d484013bacc6ce9ef091ff8aa2b662abf126ccb853d",
+        "adapted": false,
+        "sha256": "2f3d95028c7ea64b15ca0d484013bacc6ce9ef091ff8aa2b662abf126ccb853d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/notebook.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/notebook.json",
+        "source_sha256": "7f1db5bb6a0ada8013c494a127168607dacc01a218ec5e6dfb29b7d214b7e91d",
+        "adapted": false,
+        "sha256": "7f1db5bb6a0ada8013c494a127168607dacc01a218ec5e6dfb29b7d214b7e91d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/ocean-breeze.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/ocean-breeze.json",
+        "source_sha256": "1013d0a94d6a12d77be21e4f89c64459d6b536758a28abc2a1c3799a2255661b",
+        "adapted": false,
+        "sha256": "1013d0a94d6a12d77be21e4f89c64459d6b536758a28abc2a1c3799a2255661b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/pastel-dreams.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/pastel-dreams.json",
+        "source_sha256": "5797b1f8071708d6888ab9210e9b6005bdea366c090c123751830b244c52197b",
+        "adapted": false,
+        "sha256": "5797b1f8071708d6888ab9210e9b6005bdea366c090c123751830b244c52197b"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/perpetuity.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/perpetuity.json",
+        "source_sha256": "a0b7dd057174330dc6ee7f43d68bc22ae980b0042f1383c1db30d201f21bb6a2",
+        "adapted": false,
+        "sha256": "a0b7dd057174330dc6ee7f43d68bc22ae980b0042f1383c1db30d201f21bb6a2"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/quantum-rose.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/quantum-rose.json",
+        "source_sha256": "726c77f9607430bc626fcc50f3eb15cfa6453e7ec583b3b8c905acc0196ccb14",
+        "adapted": false,
+        "sha256": "726c77f9607430bc626fcc50f3eb15cfa6453e7ec583b3b8c905acc0196ccb14"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/retro-arcade.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/retro-arcade.json",
+        "source_sha256": "e646497fc50b27a3c505bfd50c8fd8be9b96b35a63774bd24a4402ec85d2a001",
+        "adapted": false,
+        "sha256": "e646497fc50b27a3c505bfd50c8fd8be9b96b35a63774bd24a4402ec85d2a001"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/sage-garden.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/sage-garden.json",
+        "source_sha256": "a1b433ee7e29126143b29d28def59de328dc34a8bbfd5512c1376535409ad3cf",
+        "adapted": false,
+        "sha256": "a1b433ee7e29126143b29d28def59de328dc34a8bbfd5512c1376535409ad3cf"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/soft-pop.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/soft-pop.json",
+        "source_sha256": "d7307c3a49a2a3d0dc08f96bd72d0e0336cb03ff3421cf69f0dfba3d4fe53ef7",
+        "adapted": false,
+        "sha256": "d7307c3a49a2a3d0dc08f96bd72d0e0336cb03ff3421cf69f0dfba3d4fe53ef7"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/solar-dusk.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/solar-dusk.json",
+        "source_sha256": "5914a6b3ff1bad9ea2ccbdc4def334f0ff0353f7494844e0bcd67431b4a30052",
+        "adapted": false,
+        "sha256": "5914a6b3ff1bad9ea2ccbdc4def334f0ff0353f7494844e0bcd67431b4a30052"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/starry-night.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/starry-night.json",
+        "source_sha256": "c21234398f72c31834495635571d80a262c0bb714c0cd7a5f18b977a5c9d762d",
+        "adapted": false,
+        "sha256": "c21234398f72c31834495635571d80a262c0bb714c0cd7a5f18b977a5c9d762d"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/sunset-horizon.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/sunset-horizon.json",
+        "source_sha256": "7aca5140f88d7325879e086bc4e16eaf8c8ae2f28a9f6d2a1239f6a49e15231a",
+        "adapted": false,
+        "sha256": "7aca5140f88d7325879e086bc4e16eaf8c8ae2f28a9f6d2a1239f6a49e15231a"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/supabase.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/supabase.json",
+        "source_sha256": "d0fd46b6563aba41f6eb54f81820ed8395caff7016eb0085ca3286a81263ebfb",
+        "adapted": false,
+        "sha256": "d0fd46b6563aba41f6eb54f81820ed8395caff7016eb0085ca3286a81263ebfb"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/t3-chat.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/t3-chat.json",
+        "source_sha256": "fdc7e0507d6944638210ca11190134d2030cb6fd37ddf518eacb1f263e6ed88e",
+        "adapted": false,
+        "sha256": "fdc7e0507d6944638210ca11190134d2030cb6fd37ddf518eacb1f263e6ed88e"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/tangerine.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/tangerine.json",
+        "source_sha256": "b09640e8f60ec99025eba13b11a9ad70d1cc949164f12889ec09c38ce3fb92e2",
+        "adapted": false,
+        "sha256": "b09640e8f60ec99025eba13b11a9ad70d1cc949164f12889ec09c38ce3fb92e2"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/twitter.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/twitter.json",
+        "source_sha256": "b858fe5f14d4adcb52c40b79c36ea82431a81c996380fe1a74d4f17ba487c388",
+        "adapted": false,
+        "sha256": "b858fe5f14d4adcb52c40b79c36ea82431a81c996380fe1a74d4f17ba487c388"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/vercel.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/vercel.json",
+        "source_sha256": "4dbb2a4738e0ae4026c71bc9aca1a986a896432314e40a75d83bf9c2150912f9",
+        "adapted": false,
+        "sha256": "4dbb2a4738e0ae4026c71bc9aca1a986a896432314e40a75d83bf9c2150912f9"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/vintage-paper.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/vintage-paper.json",
+        "source_sha256": "a5df5a9bd951177fc995ccf63f7cd94976f6ec3545c75aa975b8a4f9abe04acb",
+        "adapted": false,
+        "sha256": "a5df5a9bd951177fc995ccf63f7cd94976f6ec3545c75aa975b8a4f9abe04acb"
+      },
+      {
+        "source": "plugins/tc-product-agent/skills/design-thinking-os/style-presets/themes/tweakcn/violet-bloom.json",
+        "destination": "skills/fusion-design-core/style-presets/themes/tweakcn/violet-bloom.json",
+        "source_sha256": "4d7bcfd73733b607f5df58228b030801d15f61609af3ffbcd7e3a352b87ce4f0",
+        "adapted": false,
+        "sha256": "4d7bcfd73733b607f5df58228b030801d15f61609af3ffbcd7e3a352b87ce4f0"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-1823290881.webp",
+        "source_sha256": null,
+        "sha256": "e604f09278d3f8148917197a59a03c8d153c24c1884bf5dcbfeaa91942a29d07",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-2820998435.webp",
+        "source_sha256": null,
+        "sha256": "e8b4d9beb05bd35b9489f0f29e9ee8c437f6fecb70fe0424d5daae8b75232389",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-3112476067.webp",
+        "source_sha256": null,
+        "sha256": "2b1298ee2712f4b8006e6f11e5f36a54ac2e00ec6305a28230d09c3d10f132e4",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-3328081118.webp",
+        "source_sha256": null,
+        "sha256": "24e41e4e93fe8f160297a7cdcbb7a34704e6b9e40ae169f595ed73a49b2bfd1a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4205575926.webp",
+        "source_sha256": null,
+        "sha256": "6f222fd5a88bf536fc9225b3effe2d992d07cc993dd67e2208be811d8736326a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4337806704.webp",
+        "source_sha256": null,
+        "sha256": "ef7c31b572d427b5873564de7b4566658bbb690ffeafa9026afef83475d4c9c1",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4611134562.webp",
+        "source_sha256": null,
+        "sha256": "a1ddda2a421ce113707cc5eb16c261bb937cb9cd0740e3890aeaa8a8dd67dde0",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4731383746.webp",
+        "source_sha256": null,
+        "sha256": "741cc4d1543881908541885380658e030832e218fc2ea87f229c4100c3677462",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-4795352360.webp",
+        "source_sha256": null,
+        "sha256": "8aaf981dcbfdae21d90123bd8dfc25e1ee23177823d9b04e8f2c8f164155dbda",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5268319110.webp",
+        "source_sha256": null,
+        "sha256": "1de14bf9826f17fb82a4c8969d420190545eadd55ea7ac42f79961ca961b0288",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5466620194.webp",
+        "source_sha256": null,
+        "sha256": "646f0d6d34faa66f2d70d4891e698110596b201135b2d62c60a19edac2b8dd00",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5518977081.webp",
+        "source_sha256": null,
+        "sha256": "128f3707cf11f96d023619ebd86b5842936c986387b62e56c8d4484070cd532a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-5700158752.webp",
+        "source_sha256": null,
+        "sha256": "195f1f8396fb308a4a86db10038a3f530d1d10aad7eae43a0631c9f241ada0de",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6195921187.webp",
+        "source_sha256": null,
+        "sha256": "b559a01b4c2baa5dc043fb53511239de5cb0653b87f58b6bd6400f860c7f1a2a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6251374503.webp",
+        "source_sha256": null,
+        "sha256": "e6bfa1ab7e3f84c2f344aaef65f85d31acef0288ac1b0c633a6e207bf6592510",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6273630538.webp",
+        "source_sha256": null,
+        "sha256": "cacf03b14ad7081abdf782b4b171f30e3e7c5f1f86803a9115826a6c16692af6",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6334376273.webp",
+        "source_sha256": null,
+        "sha256": "3ae66a4d6ea5e96419cec1ef976e297b880c8632d74b3c1d72056e7e1b686d9d",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6341987389.webp",
+        "source_sha256": null,
+        "sha256": "69e3c45b3b5c36a28d1befee9038bbf04a01f4cdc9f947e09d59f6d2461d9b68",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6342935204.webp",
+        "source_sha256": null,
+        "sha256": "545eaf42cec50033c8ec7fddd457604ab2c83aefcbab9e5ee8f29dfcb06322ea",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6344502040.webp",
+        "source_sha256": null,
+        "sha256": "32aaac7220ab023d13568a6570df58ba3023b0f740653fdac9fb58dae9f508c9",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6381967588.webp",
+        "source_sha256": null,
+        "sha256": "487585e0daed25fc42390cf002eaba384922d67f7adef5416847163bac558a78",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6393753116.webp",
+        "source_sha256": null,
+        "sha256": "e707cffb788f7f7908b4f2085702badc1c0d317af2deee1ef110e170c6813c11",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6423881967.webp",
+        "source_sha256": null,
+        "sha256": "a7fea11976e19a1d91fcc873104f3ee4e974e1c187a62d2590b4cdaa668c793d",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6445147669.webp",
+        "source_sha256": null,
+        "sha256": "5ee4eb8d97c8cd846f847a5d129edcda6e5503ad096364826775f406e08f28b0",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6449886676.webp",
+        "source_sha256": null,
+        "sha256": "9eebd24be089cb4885f2c9ca55827cce39a1ae1eeaa3df809de850ec639a2f65",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6450396633.webp",
+        "source_sha256": null,
+        "sha256": "a982a880f4911fa37e9bae26e3cc9f3fdb91ae31180914f0dff553dc5e20c519",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6450600202.webp",
+        "source_sha256": null,
+        "sha256": "22b37f6fc9ba1f76ffe70c8ca3c9485c044178e056b08b0e04924224b0d727ec",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6450755324.webp",
+        "source_sha256": null,
+        "sha256": "a6adb61dee40da90b430b9cddb836c5354d9d644394c57028f713ca41534d888",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6465057410.webp",
+        "source_sha256": null,
+        "sha256": "5ded75005c92a7b2d4c1e40cdc397c2ec106238a801ac98fa78cb04467610a3e",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6466282002.webp",
+        "source_sha256": null,
+        "sha256": "bab6f0fc3ec2450cc6d9583b0bab198531d69a334a151f55c75190aecf8ba0a7",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6466316855.webp",
+        "source_sha256": null,
+        "sha256": "4a10ef030f9a82d37cd80b1994ca70dc7efbe44a0a4dbedae96080fb2ac4cbad",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6479591168.webp",
+        "source_sha256": null,
+        "sha256": "0c76485772ecee51e7568ffb42f29dccf922d3c9e96184f9520deb98af831daf",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6480059609.webp",
+        "source_sha256": null,
+        "sha256": "1f3c6144d56772c7e5e15228c438d876a4bb8477dd72c530dfa4093f12dacf10",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6487490072.webp",
+        "source_sha256": null,
+        "sha256": "cb713f565e62768be74f1a11810bde320f6c0b1eba1c62aa64ea4f37033cfcc2",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6490934892.webp",
+        "source_sha256": null,
+        "sha256": "f549fd5ea273baa4c88a026006335ec38ae8ec171ec1448f0a23c368e7469dc7",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6524273685.webp",
+        "source_sha256": null,
+        "sha256": "96f49b2ae3ad9770d2eed4b46a81698951456232c3331cf20a1a100f1d397e67",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6546724065.webp",
+        "source_sha256": null,
+        "sha256": "1e7fd9b0b0a745ceafca58b7affbde6ef00b9ef1eaddca0f1fe43df2ad04b3a5",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6610638651.webp",
+        "source_sha256": null,
+        "sha256": "9018987966b9d78cff20d77146641aacec2ff6b7d67a766985b9efd24ab212e9",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6643581984.webp",
+        "source_sha256": null,
+        "sha256": "d39e62144b2a18fe7bc0cf32ef2f10e68dff96d4d0fcf71e047b498b5c349ab4",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6655662110.webp",
+        "source_sha256": null,
+        "sha256": "52ce6f04e69558cae7feb49ae273b33ec6e3e21298a41480d6c3cccf84100b37",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6658516749.webp",
+        "source_sha256": null,
+        "sha256": "c047bf716a3ff058cc9d0a4f8835a8174582b0f8353fa1beff6926e6c45c376a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6695023218.webp",
+        "source_sha256": null,
+        "sha256": "fd2d1e329c288480a02224e9115687878345534c6284606b630e57b6ff1a33b7",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6714599886.webp",
+        "source_sha256": null,
+        "sha256": "a8bea4612ea2f261f1ee87048561fdd73a7a3994dc44e6fdf99452891ac0090e",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6752022443.webp",
+        "source_sha256": null,
+        "sha256": "5dcaf3177924d958d4eb680a4b76944f2ff4fc1d384515b2aa1923a16f2bbb84",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6752081445.webp",
+        "source_sha256": null,
+        "sha256": "a92c3a76e3288e85d2eeb8345f10e084a4508349e5cb82c0fe5df906e05b71fa",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6778792408.webp",
+        "source_sha256": null,
+        "sha256": "ae6f568ded73d5c6ef5da5646863e835899870e407640b34b914e055632eafde",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6812406561.webp",
+        "source_sha256": null,
+        "sha256": "df493442c57fad9097e1132435c3f258833a793fae61a1674efd16ecf75df1e9",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6815488045.webp",
+        "source_sha256": null,
+        "sha256": "efb0fafa4c516c17299777c507cd8c2a9793dee6dd87abbac1b13e647f52889e",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6834007421.webp",
+        "source_sha256": null,
+        "sha256": "d2d6f1597d48676000dd75f0a7e90cdfe76d0388a03a22b2932ab0706a80a575",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6835884913.webp",
+        "source_sha256": null,
+        "sha256": "71c26fa3983157ddf5f1d2d9e844d5f99e2a271792443911e4d5a3ca40800a0a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6857332288.webp",
+        "source_sha256": null,
+        "sha256": "1cde490386a8cc417da79e8c740af3414ca5703778310ace15ec5804675230e3",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6864573678.webp",
+        "source_sha256": null,
+        "sha256": "163d65e2b6458544e527cd00dddde996cbd3efd303c6ed9dd151050cb38c0075",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6867022747.webp",
+        "source_sha256": null,
+        "sha256": "fd1119bc179c8a4dff4445c4bc24412c74071ce1ac9e60167a9a92c31f7ea17a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6940568082.webp",
+        "source_sha256": null,
+        "sha256": "9838f04d941569e491c10cefe55a3875b86c430eed86ae9a73f52b28ca5c17ab",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6963464193.webp",
+        "source_sha256": null,
+        "sha256": "b08054e4c39da27bf60e96a19370329242dc7d5f7ec5586be42a4bfab73d6a60",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-6967543797.webp",
+        "source_sha256": null,
+        "sha256": "fcc4373b95bc90a25d140e23d2aaa69ad536031cb95dd1847d0b836163e264a8",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7038726724.webp",
+        "source_sha256": null,
+        "sha256": "08371df7b190188964516deb010595cb1c731984d83f20891ad264716b112450",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7042521321.webp",
+        "source_sha256": null,
+        "sha256": "a9944885b3bccc88f692014b450e9f7a00cd7471031823cb943b06a4d8690a8b",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7050855078.webp",
+        "source_sha256": null,
+        "sha256": "2fb47dbbc50c735fd0d17f43407143ff5a7f0f9ff989fdcfda793884874e3455",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7068025553.webp",
+        "source_sha256": null,
+        "sha256": "cfc5e6b4f33e08bf93f17eef94a099bb6e768a4af236e2e2933b07295f5ad27f",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7079800295.webp",
+        "source_sha256": null,
+        "sha256": "bc19bba1277aa272b440c317fde2548c8998975f93501d1464598c82fe7304b1",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7094966228.webp",
+        "source_sha256": null,
+        "sha256": "7f01af0930279cd17df4e1efaad0776f46f4234c8e801f6a16e2cde5e5c67ee5",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7096285981.webp",
+        "source_sha256": null,
+        "sha256": "35b26767e1fb2cd0b487c0df5de2025711aabb3ef1d5ecf3e4c1da8c36db194a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7132722144.webp",
+        "source_sha256": null,
+        "sha256": "e76eee8e9c43be3a36eb7f602a1271f7133788e68786383f52614b3620e515b3",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7134057826.webp",
+        "source_sha256": null,
+        "sha256": "36ed71e839e91488e6950cca92a291386e56bc2edab61f00ca974682a6605772",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7134689547.webp",
+        "source_sha256": null,
+        "sha256": "e5b446ec35f3e93226f4ccf532b6ff175e77806fe8a1e23ce388adc34fb6c0dc",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7137059688.webp",
+        "source_sha256": null,
+        "sha256": "d6357a6edab9b2e5777edc20acab1f481c6cd8c906d947227e24414be22fdcbf",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7147593333.webp",
+        "source_sha256": null,
+        "sha256": "1892b44afda724b0853ff22b009162ebf78012d739b032c54b8483bea9690e43",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7194422034.webp",
+        "source_sha256": null,
+        "sha256": "5e0555f3863d0b577dc0c7354efe35a1356363b378973981472f80bc166d1734",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7195217572.webp",
+        "source_sha256": null,
+        "sha256": "cac3d66bdd95cb7d9df06caf6a812c56fca67a7b2bd2747a6c29c9af9c28ca0a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7205997205.webp",
+        "source_sha256": null,
+        "sha256": "f8c84324c16eafe651dc31f1c5bc0f6191ba763798f51856662f54201bd7620a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7214963695.webp",
+        "source_sha256": null,
+        "sha256": "2e83acac51bc508e78eb5527fd73eb5e75e30e3cbeac4f569971770469bda273",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7220577848.webp",
+        "source_sha256": null,
+        "sha256": "54a25d1a0ed804f4b29a58809beaf3b17cc79a46c48dfae9258ad97b77c6e2a8",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7220853258.webp",
+        "source_sha256": null,
+        "sha256": "a6f28471d69d99f06bd615cce5c9484f069c8ad2a55e21c6d02ea12e13c0dab1",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7224375607.webp",
+        "source_sha256": null,
+        "sha256": "dc2a4c8819f4f86aa39816abd471bab32e189b0f2422d69f80bc01d9e5af6904",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7225238192.webp",
+        "source_sha256": null,
+        "sha256": "9a0b6844114a2c7aecf400db1a6ce22fa195f1a90e2248bde988f45e69acf910",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7225470622.webp",
+        "source_sha256": null,
+        "sha256": "eb8cc593a4446749a478feb010c045e979aa6559b7bd20f948bb2e6a804b9056",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7226589212.webp",
+        "source_sha256": null,
+        "sha256": "063eb6cf7f797af9fcac3d20a60706a4158484bb952d5ed4f459a9e2281eb4a4",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7237754112.webp",
+        "source_sha256": null,
+        "sha256": "a6ef3c8114479298bb612465b4df27572affe50a87275950ce49a7344c02feff",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7242962071.webp",
+        "source_sha256": null,
+        "sha256": "ae5de64a111166a7132c4dc03d5313e0c04e92d98f39bf787de56f3a3f3e0c4b",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7252857052.webp",
+        "source_sha256": null,
+        "sha256": "eef4c930c462a5a41774835355d9c16f6a94259eb1cd273a5093970bc917356a",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7252866738.webp",
+        "source_sha256": null,
+        "sha256": "fd0366dc8f8d381f935c3ea36ba126599488eda1eecdd39a295d58af6ab5cf6c",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7267946651.webp",
+        "source_sha256": null,
+        "sha256": "0a054b4d277bb4f913cf01c5e2a6cf0aeb25e50c05b3400b73e508716c767d06",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7274800587.webp",
+        "source_sha256": null,
+        "sha256": "6ec8814679520b82e4e289a23fff8e56cc37763c8a1d5a40fa80870e5f9ee911",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7277650270.webp",
+        "source_sha256": null,
+        "sha256": "8371018ab75888bd9c79e075335d86e6e8fbe79d5e0563c3ca3cc83e05a311ea",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7287077264.webp",
+        "source_sha256": null,
+        "sha256": "427972fc1000a1cb1cd21916af86e8f5ea26a6b5cde152493b08b997ec3ea168",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7293812312.webp",
+        "source_sha256": null,
+        "sha256": "e3bce2fda7f800fce58c13102b4983a9aa7a63e8c0a8d50e6c2ce4b517ee2bf2",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7296221682.webp",
+        "source_sha256": null,
+        "sha256": "62863e294b5df2cad48692cb6073469801f19a5c47b4e1502375591604974b4f",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7306980950.webp",
+        "source_sha256": null,
+        "sha256": "2f218ef7f527fc6e5292062e5d5a580208e1f2fa6f40456cfc07497ae462c237",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311749733.webp",
+        "source_sha256": null,
+        "sha256": "381dfb83c7801bb8fb6ad7b7a1805862e170a691787cfde4c0e937c71bc785c0",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311838111.webp",
+        "source_sha256": null,
+        "sha256": "9cd105cb556d1e2244677dd50b38bf78059f4f37ecfb1442f8b3cecff00f81f7",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311965246.webp",
+        "source_sha256": null,
+        "sha256": "9260e318b1ac72510e004d71bc99a7ecd82487243638a4606040d644b37d3743",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311991923.webp",
+        "source_sha256": null,
+        "sha256": "2fe00b37b1d6950b2986ffe1c7a1dd627d0d5bba4eb7ac8b0a8f086469a55dc9",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311994112.webp",
+        "source_sha256": null,
+        "sha256": "fad3d4d2afa5ba20d6b9c35dae930d0c4ae56b2e410b076d273b9fe239a6d920",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7311995877.webp",
+        "source_sha256": null,
+        "sha256": "a75f6e9af77779737d001c743d6a82c95c7427241fbff270c0be8f35c329a902",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312007926.webp",
+        "source_sha256": null,
+        "sha256": "c71a1790bd396f0f485593f75c8901deb18cf7246610a0b712932d7e87f726bd",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312047376.webp",
+        "source_sha256": null,
+        "sha256": "34a78569875b9391cfe90e0f8f00d5b0c8497c07ee699b2d9568bb736153295c",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312061247.webp",
+        "source_sha256": null,
+        "sha256": "b639c9a01e82a5216f59b94ef55d67eaf3311bf154e42aa3422893b56e6f1a2f",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7312557399.webp",
+        "source_sha256": null,
+        "sha256": "8cabf4394359b33299de6cd14abd7fc7eb93a742e198e0de5121695cfb87ec0b",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315484384.webp",
+        "source_sha256": null,
+        "sha256": "487197b1cae629fd805f838b41caa9128b44deb10e4c808a69f7392aee69c7bb",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315552828.webp",
+        "source_sha256": null,
+        "sha256": "3e124f6ccbc9c33fe81c06874923137ee248aeb21792032ca8347e07c22ebb92",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315929260.webp",
+        "source_sha256": null,
+        "sha256": "a2d7ea98a2a3477c69abe9d1c741c96949967a2d2657b6e958530099ad3757c4",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7315938812.webp",
+        "source_sha256": null,
+        "sha256": "916abf84f1227c2eb41d980abc448cff7e2ff14d038fedc4486a0f0dfa05df85",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7316095034.webp",
+        "source_sha256": null,
+        "sha256": "2085c33cb5c71b104f89958768924a7291c21e388495715a32d0e49084cd256c",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7317362029.webp",
+        "source_sha256": null,
+        "sha256": "d7e48b6c75802e7127bf73c6156343b7384885b852faa6ee6719390ef57f50f8",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      },
+      {
+        "source": null,
+        "destination": "skills/fusion-design-core/visual-reference-library/images/huaban-7317477345.webp",
+        "source_sha256": null,
+        "sha256": "c6ee42cf0f0a395e357a0ba3e780cc6ab61d90e94fb6bd631444bd48aba80476",
+        "adapted": false,
+        "origin": "bundled-visual-reference"
+      }
+    ]
+  }
 }

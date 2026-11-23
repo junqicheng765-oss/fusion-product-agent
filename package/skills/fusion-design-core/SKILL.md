@@ -61,3 +61,8 @@ description: >-
 跨 Skill 使用“技能名 + 内部路径”，从本会话宿主选中项取得实际安装目录；不能假定同级目录或固定作者路径。技能内相对链接按当前文档解析；执行脚本使用所属 Skill 实际绝对路径，工作目录保持用户项目。缺依赖如实界定受影响范围，独立工作继续。
 
 按需资源：[方法全景](workflow-design-methods.md)、[资源路由](methods-resource-routing.md)、[界面流程](workflow-product-interface.md)、[成果路由](methods-deliverable-routing.md)、[全局视觉参考](visual-reference-library/README.md)、[图表与检查边界](references/design-support.md)。它们都不是接单时一次性加载的清单；Impeccable 与 UI UX Pro Max 已无独立运行入口。
+
+
+## 设计资源按需读取
+
+主包保留方法、核心执行工具和小型索引；图片与标签保存在 GitLab 资源分支。预设、配色、组件源码及预览由现有脚本按锁定提交逐文件读取，校验后缓存；列目录不下载整库。查询参考图先 `visual_reference.py search`，实际需要查看所选图片时用 `show <id>`；不能把尚未获取的路径当成已经看过的图片。私有仓库的访问及离线镜像配置见 `visual-reference-library/README.md`。

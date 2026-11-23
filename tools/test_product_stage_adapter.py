@@ -62,7 +62,12 @@ class ProductStageAdapterTests(unittest.TestCase):
                 with self.subTest(path=relative):
                     baseline = (adapt_product_stage(raw.decode(), path.name).encode()
                                 if path.suffix in ('.md', '.yaml', '.yml') else raw)
-                    self.assertEqual(refine(baseline, relative), (ROOT / 'package' / relative).read_bytes())
+                    external = {record['destination']: record for record in inventory()['external_resources']['files']}
+                    if relative in external:
+                        self.assertFalse((ROOT / 'package' / relative).exists())
+                        self.assertEqual(hashlib.sha256(refine(baseline, relative)).hexdigest(), external[relative]['sha256'])
+                    else:
+                        self.assertEqual(refine(baseline, relative), (ROOT / 'package' / relative).read_bytes())
 
     def test_refinements_reject_unknown_input_and_extensions_are_explicit(self):
         meta = inventory()
@@ -102,8 +107,9 @@ class ProductStageAdapterTests(unittest.TestCase):
         source = json.loads((ROOT / 'package/design-source.json').read_text())
         records = {entry['destination']: entry for entry in source['files']
                    if entry.get('origin') == 'bundled-visual-reference'}
-        self.assertEqual(len(resources), 109)
-        self.assertEqual(len([name for name, _, _ in resources if name.endswith('.webp')]), 106)
+        self.assertEqual(len(resources), 3)
+        self.assertFalse(any(name.endswith('.webp') for name, _, _ in resources))
+        self.assertEqual(len(source['external_resources']['files']), 295)
         self.assertEqual({name for name, _, _ in resources}, set(records))
         for name, data, record in resources:
             self.assertEqual(record, records[name])
