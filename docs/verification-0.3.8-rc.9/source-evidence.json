@@ -1,0 +1,39 @@
+{
+  "source_thread": "01a20813-a5d7-7822-9df3-d805b4ab1d94",
+  "read_only_project": "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123",
+  "files": {
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/design/方向B2-纸上牌友.png": {
+      "copy": "Q1.png",
+      "sha256": "b9a473936405a7817418842c7840a064af473a7e69f31ff8aa51f62a8b358d2a"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/design/方向A-暖木牌桌.png": {
+      "copy": "Q2.png",
+      "sha256": "d150bf8554bb8f8e2bae0cd0219d5f293c025f54c608538b30659588f434a0e6"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/design/方向A2-松间牌局.png": {
+      "copy": "Q3.png",
+      "sha256": "abc93f0e8c0a2b26d4112f0522edab36e0fe292d2cac0681300110cc6821543b"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/design/方向B-清晰竞技.png": {
+      "copy": "Q4.png",
+      "sha256": "79ec14c07db2c203ac9236bbec92bc3b6d499a065439e0687699a86504f8988e"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/product/视觉方向-v01-已否决.md": {
+      "sha256": "5b18135a7fa81e28e409674ecb8a3454d38c31c4f49ce0ca7ecbb8149713b9f3"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/product/视觉方向.md": {
+      "sha256": "b0e2642ef833c9e67b1f0f60aafb3d11235e8a2fead20eef5086cf9d5f30eda1"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/product/检查记录.md": {
+      "sha256": "e11bb7c4ca910b95b4782bfd07b381488ec0c7f4c1a8b81f37af1caee3bde0b5"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/product/Figma视觉重做提交-v02.txt": {
+      "sha256": "273cd412ed3f846d6a2ba6658c386eb4448e5530f415d376288760760438fc4d"
+    },
+    "/Users/junqicheng/Documents/ChatGPT/俊琦锤子测评一下/guandan-new-20261123/product/Figma视觉重做任务-v02.txt": {
+      "sha256": "d5759f6c9275d83702ff94ea9f5fac6722aa11681368d09c855a2065f29c4de0"
+    }
+  },
+  "actual_submission_characters": 1553,
+  "draft_characters": 2700
+}

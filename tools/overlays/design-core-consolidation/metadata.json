@@ -1,5 +1,5 @@
 {
-  "version": "0.3.8-rc.6",
+  "version": "0.3.8-rc.10",
   "baseline_commit": "4abcaad489a5cd951950930cb777cbeec4fdd356",
   "removed_skills": [
     "fusion-design-impeccable",
@@ -8,9 +8,9 @@
   "files": {
     "skills/fusion-design-core/SKILL.md": {
       "baseline_sha256": "72020495cd5fb40f98ec2feae6165ae7878d7df05aca735f19ec7cf3c62568c5",
-      "sha256": "f557318af0a1b89eeffd55a1ed021b8059df6d7665eaf09c43c75d5a42e865a5",
+      "sha256": "efd943c889e1f6486996a8aae9908d22c52b9d9d20d844ebdf72023e8bb0f58f",
       "patch": "patches/skills/fusion-design-core/SKILL.md.patch",
-      "patch_sha256": "387faae58de1512cf0a6e663d3c130702dd823a336a332a8cd45cdcfad9fba63"
+      "patch_sha256": "b8eeff21af2990b45bd0022e4894824f3a56ad6d7357cc259cc5ecf3c45752f1"
     },
     "skills/fusion-design-core/methods-resource-routing.md": {
       "baseline_sha256": "ecba9dfb6bfb30e159527c83038f8b64bf7fdf8c839e8ab55f67dad14d1522fc",
@@ -32,9 +32,9 @@
     },
     "skills/fusion-design-core/methods-close.md": {
       "baseline_sha256": "6a0cfda7aeb2c1a08d0a57b8a697993af91eef9e7852a95246d687f4867ad5e9",
-      "sha256": "8d9f25f5afd30f35d93a059626b201e4801196d29268423277604fa89141c68d",
+      "sha256": "8f17975567492f857b115eab1e3d8972019cac8d089e0267191dcf50f0ca05e5",
       "patch": "patches/skills/fusion-design-core/methods-close.md.patch",
-      "patch_sha256": "487c072bd173a63abeefb070e01e5019299f506140cdd69cc342cf779f5ec303"
+      "patch_sha256": "3267a330c9a36bd33add246f311d54c3d8669e9fd1216d6f948cfcef20a2311e"
     },
     "skills/fusion-design-core/methods-ui.md": {
       "baseline_sha256": "672698dffecb343a5b86179b8fd6540450fddcbcc81937565cc0d56b08a79d3b",
@@ -50,33 +50,33 @@
     },
     "skills/fusion-figma-workflow/SKILL.md": {
       "baseline_sha256": "944117173b1f3e995cb6568c33439c5c81e46c0af63588d80547aee4b246a2e6",
-      "sha256": "d02d3e1c7e8f9d36abc0927dc207ea77568d2760680dc7a7783a525fe8199a14",
+      "sha256": "8bca58ca2c8172250ddd2cea6619cbe4009ed515cd3f81806dfbc29d80503014",
       "patch": "patches/skills/fusion-figma-workflow/SKILL.md.patch",
-      "patch_sha256": "32dac13e80e3ac0cb38e126b9d8ff91a2fac4a5cea01fc1708b555762c00a88e"
+      "patch_sha256": "c6fc4b3d3e92d8e713f45117bfd917f973c3089c9e41729b743863ff0cbc54f0"
     },
     "skills/fusion-figma-workflow/references/design-to-demo.md": {
       "baseline_sha256": "a79a02c835eb93c79c959af48d29c95e7fb35ee27d85d89cfbced757af7cb6b5",
       "sha256": "d871772fce970c1b247b3d7a682983fb1daa8bb88f9f0468a314e0965bf4073c",
       "patch": "patches/skills/fusion-figma-workflow/references/design-to-demo.md.patch",
-      "patch_sha256": "6545ef9b83ebad5103ca01a932c7c8fe83892a7bd45271ad322d690089a8c7b0"
+      "patch_sha256": "f2299aa62de4d5a03fabf42bd14957359cbce89197923c861d8081636a8bb235"
     },
     "skills/fusion-figma-workflow/references/figma-execution.md": {
       "baseline_sha256": "ec96624fb16137943099c6f7e1f28a5c4fea0a6c95a15360960a50ee3b4077c6",
-      "sha256": "fca7cf325347233b668fdf8e8f60398c8da3347c638628c2a517773c035bc3c8",
+      "sha256": "3fc058255721f385e25fdcd12cb7c0cb77fe81ab2e70a23c7687a3bd8825411d",
       "patch": "patches/skills/fusion-figma-workflow/references/figma-execution.md.patch",
-      "patch_sha256": "6a80fec6c250ae7b2997d006b5711f867af5c2870019b8d7fd9eee78109c5cb1"
+      "patch_sha256": "d8915c7e6f4c599709ce4ab34ec3b1047bff5fe8f56f1674fe16c9a896156a0c"
     },
     "skills/fusion-figma-workflow/references/task-package.md": {
       "baseline_sha256": "a4aa939e91dc61f1db6ac40cb21708a96bcf681dc480f4c917652b2f6a70f9cf",
-      "sha256": "4a9e63d4d95e1671fc04ab782977e71492468fea5f8613e73402a2aa893522fa",
+      "sha256": "9c506ba2e6168812e54649c4e7bc83c9b120b1a290e12536d4e83fd93709aba1",
       "patch": "patches/skills/fusion-figma-workflow/references/task-package.md.patch",
-      "patch_sha256": "696b897df677885521550a9b014b165f500aa62792cdc706b6d5eb9c4a3a44e7"
+      "patch_sha256": "2bc24081d0ae2c1f9a3c0171edf4e8849e67b409e43b2506a3fca5145c7752a0"
     },
     "skills/fusion-design-core/methods-style-engine.md": {
       "baseline_sha256": "d4086c3f8b1333b34f9d730e4be50696b22af66440f13377b4831fdae21e3a83",
-      "sha256": "819e5c01838948ac7c5cbe6565e84c080def8b5b761656fc04d25c4b04fae3bb",
+      "sha256": "bed279a6a3eb31af5617be34017e8cfa3a4c350833772e308740864f63969a2c",
       "patch": "patches/skills/fusion-design-core/methods-style-engine.md.patch",
-      "patch_sha256": "6f2e0d03b13b12c735d30c99445f03933f7dc31fe8e945b5efac8eac55a36653"
+      "patch_sha256": "6cc3f1bfd6d5052f18ce5d88d2c90820bc2bf8deed8fe324b374e6cb81483457"
     },
     "skills/fusion-design-core/component-recipes/registry.json": {
       "baseline_sha256": "dd362de99d6046f2f474086d0dba6b4d2800a833d64b9bd5723541e79ffe9101",
@@ -191,9 +191,16 @@
       "source": null,
       "source_sha256": null,
       "origin": "local-resource-runtime"
+    },
+    "skills/fusion-design-core/references/visual-first-draft.md": {
+      "file": "additions/visual-first-draft.md",
+      "sha256": "eeaebbe23d451bf225f1a49940e0f9d1ac320e5cf4e4c3b571840a85dba1506d",
+      "source": null,
+      "source_sha256": null,
+      "origin": "local-core-support"
     }
   },
-  "date": "2026-11-23",
+  "date": "2026-11-24",
   "external_resources": {
     "repository": "https://git.17usoft.com/matrix-expert/product",
     "branch": "codex/design-resources",

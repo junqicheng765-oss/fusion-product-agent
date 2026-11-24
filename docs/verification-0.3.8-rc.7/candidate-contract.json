@@ -1,0 +1,14 @@
+{
+  "candidate_version": "0.3.8-rc.7",
+  "candidate_zip": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc7-20261123/packages/fusion-product-agent-v0.3.8-rc.7.zip",
+  "sha256": "766105414c7b844bcb51e07cc919e1c88ddc5f05dc31fbea3edd4bf6640c420c",
+  "development_source": "/Users/junqicheng/.codex/worktrees/product-release-036/product",
+  "previous_evaluation": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123",
+  "scope": "复杂系统全流程定向复评；功能迭代共用规则代表回归，每案两轮实际生成与双评",
+  "input_sha256": {
+    "inputs/02-新建复杂系统/需求输入.md": "81f8351c41beab03a27503ce7d4373f4056b49b2312097c3633e532043044a15",
+    "inputs/01-功能迭代/需求输入.md": "e1077f099430e09c9e6a708517e78f784bc7d6b1c5454794610645818629b893"
+  },
+  "time_policy": "每生成轮1800秒安全上限，非质量阈值，无240秒门槛",
+  "publication": "local_only"
+}

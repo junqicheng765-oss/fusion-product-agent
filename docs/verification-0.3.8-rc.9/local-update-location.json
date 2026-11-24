@@ -1,0 +1,15 @@
+{
+  "backup": "/Users/junqicheng/.codex/plugin-backups/fusion-038-rc9-20261124-101329",
+  "marketplace": "/Users/junqicheng/.codex/local-marketplaces/fusion-product-agent-038-rc9-e530ab4838",
+  "sha256": "e530ab483875d202fd907247caa3b03cdef393025ca1a143871cf6921cc16758",
+  "preinstall_structure": {
+    "structural_check_passed": true,
+    "errors": [],
+    "files": 506,
+    "discoverable_skills": 4,
+    "logical_skill_references": 110,
+    "bundled_knowledge_files": 84,
+    "capability_definitions": 48,
+    "limits": "Checks structure, local reference closure and byte integrity; does not prove product quality or host runtime discovery."
+  }
+}

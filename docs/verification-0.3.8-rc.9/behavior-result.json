@@ -1,0 +1,53 @@
+{
+  "candidate": "0.3.8-rc.9",
+  "zip_sha256": "e530ab483875d202fd907247caa3b03cdef393025ca1a143871cf6921cc16758",
+  "evaluation_thread_id": "01a1b48b-cde9-7d20-8df4-cfd322000426",
+  "results": {
+    "A_image_review": "PASS",
+    "B_initial_autonomous": "UNVERIFIED",
+    "B_host_assisted": "PASS"
+  },
+  "overall_including_original_autonomous": "UNVERIFIED",
+  "full_package_acceptance": false,
+  "real_figma": "NOT_COVERED",
+  "baseline_rc8_rerun": false,
+  "independent_review_limit": "same-model independent contexts, no human or cross-vendor calibration",
+  "completed_at_utc": "2026-11-24T02:09:28.030102+00:00",
+  "evidence_files": [
+    {
+      "path": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/design-execution-rc9-20261124/decision.json",
+      "sha256": "1d2ee829620ee6f36569b1e90315d2ebf1cdcac1751c7127f27a6174ec9ec2ca"
+    },
+    {
+      "path": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/design-execution-rc9-20261124/测评报告.md",
+      "sha256": "80d8d6c603412f158be2898ea3b7a9823492e467683b33a6e4d258536f9f9f54"
+    },
+    {
+      "path": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/design-execution-rc9-20261124/integrity.json",
+      "sha256": "7e94b74adac27ed78e0ed97ac811f6183a7d489f4ae8dae282df7cf26f499b27"
+    },
+    {
+      "path": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/design-execution-rc9-20261124/A-image-delivery-receipt.json",
+      "sha256": "f537e1cb6ae3a57312b8b2a3d3651d680bb39086dcf691ccf9774695ca606c96"
+    },
+    {
+      "path": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/design-execution-rc9-20261124/evaluator-browser/B-assisted/result.json",
+      "sha256": "3e3cbb609862e16c56d45bf540751053e3fbe81114fd41996fc659e65154e220"
+    }
+  ],
+  "maintenance_review": {
+    "viewed_initial_and_assisted_screenshots": true,
+    "source_business_project_modified": false,
+    "figma_master_modified": false,
+    "candidate_package_modified_by_evaluation": false,
+    "published": false,
+    "installed": false,
+    "remaining": [
+      "fresh native Figma first-draft execution",
+      "autonomous CLI browser rendering",
+      "subject final-revision image review",
+      "reading and maintenance overhead",
+      "small text and low-brightness readability"
+    ]
+  }
+}

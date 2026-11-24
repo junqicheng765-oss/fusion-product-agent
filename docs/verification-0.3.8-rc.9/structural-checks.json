@@ -1,0 +1,43 @@
+{
+  "structure": {
+    "chunk_id": "e9ece5",
+    "wall_time_seconds": 0.421014166,
+    "exit_code": 0,
+    "original_token_count": 84,
+    "output": "{\n  \"structural_check_passed\": true,\n  \"errors\": [],\n  \"files\": 506,\n  \"discoverable_skills\": 4,\n  \"logical_skill_references\": 110,\n  \"bundled_knowledge_files\": 84,\n  \"capability_definitions\": 48,\n  \"limits\": \"Checks structure, local reference closure and byte integrity; does not prove product quality or host runtime discovery.\"\n}\n"
+  },
+  "imports": {
+    "chunk_id": "b9a1bb",
+    "wall_time_seconds": 0.745735791,
+    "exit_code": 0,
+    "original_token_count": 299,
+    "output": "test_additions_digest_enforced (test_design_core_consolidation.ConsolidationTests.test_additions_digest_enforced) ... ok\ntest_entries_fit_default_reader_and_hash_change_requires_body (test_design_core_consolidation.ConsolidationTests.test_entries_fit_default_reader_and_hash_change_requires_body) ... ok\ntest_figma_model_and_unmodified_core_resources_preserved (test_design_core_consolidation.ConsolidationTests.test_figma_model_and_unmodified_core_resources_preserved) ... ok\ntest_import_entry_prunes_retired_skills_and_registers_support (test_design_core_consolidation.ConsolidationTests.test_import_entry_prunes_retired_skills_and_registers_support) ... ok\ntest_patches_digest_enforced (test_design_core_consolidation.ConsolidationTests.test_patches_digest_enforced) ... ok\ntest_rc2_to_current_patches_and_idempotence (test_design_core_consolidation.ConsolidationTests.test_rc2_to_current_patches_and_idempotence) ... ok\ntest_retained_chart_matches_original_and_is_relocatable (test_design_core_consolidation.ConsolidationTests.test_retained_chart_matches_original_and_is_relocatable) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.306s\n\nOK\n"
+  },
+  "references": {
+    "chunk_id": "f6ccb5",
+    "wall_time_seconds": 0.612987042,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.210s\n\nOK\n"
+  },
+  "whitespace": {
+    "chunk_id": "de9772",
+    "wall_time_seconds": 7.875e-06,
+    "exit_code": 0,
+    "original_token_count": 0,
+    "output": ""
+  },
+  "installation": {
+    "exit_code": 0,
+    "checks": 28,
+    "result": "passed",
+    "scope": "installer, rollback and delivery integrity; not visual quality"
+  },
+  "skill_format": {
+    "result": "passed",
+    "skills": [
+      "fusion-design-core",
+      "fusion-figma-workflow"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "user_authorized": true,
+  "target_title": "【评测】融合产品锤子评测",
+  "thread_id": "01a1b48b-cde9-7d20-8df4-cfd322000426",
+  "host_id": "local",
+  "candidate_version": "0.3.8-rc.8",
+  "candidate_sha256": "75ef6d606993673e6ac86521e33035391a70d62b2eb521c3ec47e06ef366bfeb",
+  "comparison_version": "0.3.8-rc.7",
+  "request_delivered": true,
+  "evaluation_result": "not_yet_received",
+  "release_or_push": false
+}

@@ -1,0 +1,39 @@
+{
+  "candidate_version": "0.3.8-rc.7",
+  "zip_sha256": "766105414c7b844bcb51e07cc919e1c88ddc5f05dc31fbea3edd4bf6640c420c",
+  "structure": "passed",
+  "installation_checks": {
+    "passed": 28,
+    "failed": 0
+  },
+  "logical_reference_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "skill_format": "passed_using_default_python_with_pyyaml",
+  "source_rules": {
+    "package/skills/fusion-product-agent/assets/interface-copy.md": "9b0f69e2eb051c3f9033103fb95a46011744319c182e52737708796d8ef92d6b",
+    "package/skills/fusion-product-agent/references/product-copy.md": "f5c35330ad31f33ad140b391897fcff96cdecef22fffc3699f54c31ece52fea2",
+    "package/skills/fusion-product-agent/references/copy-quality.md": "ee4c70c8c8b8aed3f415b30ec90c47c44e1bfc2415da64de0da83bd82f4d1836",
+    "package/skills/fusion-product-agent/references/prd-delivery.md": "9b9ddf4a0f462943823d1802809691144ebd10e1c302964a0aef06be72cde06c"
+  },
+  "behavior_evaluation": {
+    "status": "passed",
+    "scope": "02新建复杂系统定向复评 + 01功能迭代共用规则代表回归；03/04仅rc6历史证据",
+    "case_verdicts": {
+      "02-新建复杂系统": "PASS",
+      "01-功能迭代": "PASS"
+    },
+    "production_calls": 4,
+    "natural_completed_turns": 4,
+    "production_timeouts": 0,
+    "production_retries": 0,
+    "report": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc7-20261123/测评报告.md",
+    "not_full_package_acceptance": true,
+    "remaining": "nonblocking expression refinement findings retained in original scores"
+  },
+  "publication": "not_performed",
+  "installed_cache": "updated_after_evaluation_to_0.3.8-rc.7_by_user_request",
+  "fixed_zip_matches_current_package_files": 506,
+  "installation_record": "local-plugin-update.json"
+}

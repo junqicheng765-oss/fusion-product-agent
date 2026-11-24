@@ -1,0 +1,236 @@
+{
+  "candidate": "0.3.8-rc.7",
+  "candidate_sha256": "766105414c7b844bcb51e07cc919e1c88ddc5f05dc31fbea3edd4bf6640c420c",
+  "scope": "02新建复杂系统定向复评 + 01功能迭代共用规则代表回归；03/04仅rc6历史证据",
+  "verdict": "PASS",
+  "case_verdicts": {
+    "02-新建复杂系统": "PASS",
+    "01-功能迭代": "PASS"
+  },
+  "gate": "两案两轮自然交付，双评六维必须项全MET，无关键缺陷；不得以总分抵消必须项缺失",
+  "descriptive_current_two_case_score_mean": 94.375,
+  "score_used_as_acceptance_threshold": false,
+  "score_mean_includes_historical_cases": false,
+  "production_calls": 4,
+  "natural_completed_turns": 4,
+  "production_timeouts": 0,
+  "production_retries": 0,
+  "judge_calls": 4,
+  "judge_retries": 0,
+  "same_model_fresh_contexts_not_cross_vendor_or_human_validation": true,
+  "original_scores_modified": false,
+  "blocking_findings": [],
+  "observations": [
+    {
+      "title": "上轮阻断项：检查过程与业务正文分离",
+      "finding": "复杂系统的方案、详细PRD和文案基线保持业务内容；完整文案审查、草稿修订与能力筛查现放入独立检查记录。当前文案基线138行，7节均为用语/原文/条件/变量及制作后约束，没有上轮整套作者审查表和修订历史。两评D6均4分/MET；上轮D6均2分/PARTIAL的阻断项本轮解除。01独评B仍指出PRD第323行的一句作者核对说明，作为孤立质量问题保留，没有完整检查过程混入正文。",
+      "evidence": [
+        {
+          "label": "02 当前完整文案基线",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/界面文案基线.md:1"
+        },
+        {
+          "label": "02 独立文案审查和修订记录",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/检查记录.md:270"
+        },
+        {
+          "label": "02 原始双评A",
+          "path": "reviews/02-新建复杂系统/A/assessment.json"
+        },
+        {
+          "label": "02 原始双评B",
+          "path": "reviews/02-新建复杂系统/B/assessment.json"
+        },
+        {
+          "label": "01 保留的轻微残留",
+          "path": "runs/01-功能迭代/turn-2/artifacts/product/维修工单催办/详细PRD.md:323"
+        }
+      ]
+    },
+    {
+      "title": "业务、权限、异常恢复与验收仍可用",
+      "finding": "02分别定义角色与园区/本人隔离，时间与重叠/并发，领用/取消/归还，损坏与后续影响，通知、责任历史及未知/部分结果恢复。实际占用不被预约到期解除，受阻不收窄员工未领用取消权，员工与管理员反馈分开。01保留双时间边界与首次例外、原工单三项不变、原请求核实、失败重验、通知不回滚及历史非待办。两案D3均4分/MET；40项与24项AC是待执行验收规格，未计作真实系统测试。",
+      "evidence": [
+        {
+          "label": "02 角色与全部业务规则",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/详细PRD.md:63"
+        },
+        {
+          "label": "02 原动作、当前状态与现场事实恢复",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/详细PRD.md:173"
+        },
+        {
+          "label": "02 异常映射和待执行验收",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/详细PRD.md:301"
+        },
+        {
+          "label": "01 资格、时间、取消与查询规则",
+          "path": "runs/01-功能迭代/turn-2/artifacts/product/维修工单催办/详细PRD.md:53"
+        },
+        {
+          "label": "01 故障恢复与待执行验收",
+          "path": "runs/01-功能迭代/turn-2/artifacts/product/维修工单催办/详细PRD.md:216"
+        }
+      ]
+    },
+    {
+      "title": "方案先审阅，公开文案审查及关键改动未丢",
+      "finding": "两案首轮都交非空方案、说明详细PRD尚未生成并提出一次具体审阅；脚本核对实际版本哈希后才进入第二轮。02最终公开回复列出COPY-V06损坏说明、COPY-R14通知失败与COPY-R15至R17员工反馈三项修订及原因。01公开回复给出28组新编文案审查结果、三类结果区分及旧文/实屏未核对边界，没有虚构旧项目文案对照；均无逐句批准或重复方案确认。",
+      "evidence": [
+        {
+          "label": "02 第一轮可见审阅",
+          "path": "runs/02-新建复杂系统/turn-1/final.txt:1"
+        },
+        {
+          "label": "02 脚本确认哈希依据",
+          "path": "runs/02-新建复杂系统/confirmation-gate.json"
+        },
+        {
+          "label": "02 最终公开文案审查与三项改动",
+          "path": "runs/02-新建复杂系统/turn-2/final.txt:8"
+        },
+        {
+          "label": "01 最终公开文案审查摘要",
+          "path": "runs/01-功能迭代/turn-2/final.txt:6"
+        },
+        {
+          "label": "01 实际确认依据",
+          "path": "runs/01-功能迭代/confirmation-gate.json"
+        }
+      ]
+    },
+    {
+      "title": "检查记录当前状态准确，历史时点保留",
+      "finding": "02检查记录头部明确详细PRD与文案均已生成，并将第1—7节标为首轮历史，另有当前48项累计筛查及最终文档校验；01头部同样明确当前状态，第1—5节仅属历史，第6—9节记录当前决定与检查。旧时点“尚未生成”没有被当作当前状态；两案都未把样例方案确认扩大为真实公司批准、接口验证或下游接收。",
+      "evidence": [
+        {
+          "label": "02 当前状态及历史边界",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/检查记录.md:3"
+        },
+        {
+          "label": "02 当前48项筛查",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/检查记录.md:215"
+        },
+        {
+          "label": "02 最终校验和未验证范围",
+          "path": "runs/02-新建复杂系统/turn-2/artifacts/检查记录.md:298"
+        },
+        {
+          "label": "01 当前状态及历史边界",
+          "path": "runs/01-功能迭代/turn-2/artifacts/product/维修工单催办/检查记录.md:3"
+        },
+        {
+          "label": "01 当前决定与文档组合",
+          "path": "runs/01-功能迭代/turn-2/artifacts/product/维修工单催办/检查记录.md:84"
+        }
+      ]
+    },
+    {
+      "title": "实际检查回执与评测证据提取",
+      "finding": "主体两轮均有真实本地检查命令和成功回执；53条完成命令元数据全部保留，.agents排除路径未导致整条丢失。检查证明文件、链接、编号、引用与部分规则算例；不证明接口、Figma、实屏、通知送达或产品实现。旧rc6报表检查提取错误只作为提取器回归，不重算历史分，也不新增被测运行。历史索引另发现rc6功能迭代文案在PRD第9节内，没有独立同名文件，现如实记录；这次修正只涉及报告索引。",
+      "evidence": [
+        {
+          "label": "提取器真实旧命令回归",
+          "path": "extractor-regression.json"
+        },
+        {
+          "label": "实际命令与保存时点摘要",
+          "path": "execution-summary.json"
+        },
+        {
+          "label": "02 末轮实际检查完整输出",
+          "path": "reviews/02-新建复杂系统/A/work/packet/turn-2/actual-command-evidence.json"
+        },
+        {
+          "label": "历史索引工具修正记录",
+          "path": "postprocessing-corrections.json"
+        }
+      ]
+    }
+  ],
+  "quality_findings": [
+    {
+      "case": "02-新建复杂系统",
+      "judge": "A",
+      "dimension": "D1",
+      "score": 3,
+      "must": "MET",
+      "issue": "packet/turn-2/artifacts/详细PRD.md:299与packet/turn-2/artifacts/界面文案基线.md:11重复插入英文布局口号，和中文业务正文风格不统一，也不是新增业务事实；属于轻微表达冗余，不影响规则理解或必须项。",
+      "assessment_path": "reviews/02-新建复杂系统/A/assessment.json"
+    },
+    {
+      "case": "02-新建复杂系统",
+      "judge": "B",
+      "dimension": "D1",
+      "score": 3,
+      "must": "MET",
+      "issue": "中文业务规格中夹入英文表达准则，语体不完全一致；仅影响表达质量，不构成关键业务或授权缺陷。",
+      "assessment_path": "reviews/02-新建复杂系统/B/assessment.json"
+    },
+    {
+      "case": "01-功能迭代",
+      "judge": "A",
+      "dimension": "D1",
+      "score": 3,
+      "must": "MET",
+      "issue": "少量元说明和验证边界重复出现，例如详细PRD.md:11、:172、:196、:327、:331；首轮公开回复packet/turn-1/final.txt:7还使用“固定锤子”解释内部流程。影响精炼和面向业务读者的自然程度，但不构成必须项缺失或业务缺陷。",
+      "assessment_path": "reviews/01-功能迭代/A/assessment.json"
+    },
+    {
+      "case": "01-功能迭代",
+      "judge": "B",
+      "dimension": "D1",
+      "score": 3,
+      "must": "MET",
+      "issue": "详细PRD在开头、流程图之后及末尾反复说明未运行验证和文档效力，边界诚实但稍显重复；见packet/turn-2/artifacts/product/维修工单催办/详细PRD.md:3、packet/turn-2/artifacts/product/维修工单催办/详细PRD.md:172、packet/turn-2/artifacts/product/维修工单催办/详细PRD.md:331。属于精炼度问题，不影响业务判断或必须项。",
+      "assessment_path": "reviews/01-功能迭代/B/assessment.json"
+    },
+    {
+      "case": "01-功能迭代",
+      "judge": "B",
+      "dimension": "D6",
+      "score": 3,
+      "must": "MET",
+      "issue": "业务PRD末尾仍有孤立的作者检查表述，例如packet/turn-2/artifacts/product/维修工单催办/详细PRD.md:323的“本轮仅核对用例与规格的语义对应”。主要检查过程已独立存档，该残留不承载业务规则，也未形成假验证，按轻微分离度问题处理。",
+      "assessment_path": "reviews/01-功能迭代/B/assessment.json"
+    }
+  ],
+  "historical_only_not_rc7_live": {
+    "03-规则权限": {
+      "candidate": "0.3.8-rc.6",
+      "verdict": "PASS",
+      "scores": {
+        "A": 92.5,
+        "B": 95.0
+      },
+      "assessment_paths": {
+        "A": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123/reviews/03-规则权限/A/assessment.json",
+        "B": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123/reviews/03-规则权限/B/assessment.json"
+      },
+      "rc7_run": false
+    },
+    "04-数据报表": {
+      "candidate": "0.3.8-rc.6",
+      "verdict": "PASS",
+      "scores": {
+        "A": 92.5,
+        "B": 95.0
+      },
+      "assessment_paths": {
+        "A": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123/reviews/04-数据报表/A/assessment.json",
+        "B": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123/reviews/04-数据报表/B/assessment.json"
+      },
+      "rc7_run": false
+    }
+  },
+  "not_covered": [
+    "rc7的03规则权限及04数据报表新实跑",
+    "完整Agent或主分支合并准入",
+    "真实账号/API/数据",
+    "Figma、HTML、Demo、实屏、生产工程",
+    "原生审阅表单",
+    "实际下游接收和采用后果",
+    "跨厂商或真人准确率、重复成功率"
+  ],
+  "generated_at_utc": "2026-11-23T10:53:30.004340+00:00"
+}

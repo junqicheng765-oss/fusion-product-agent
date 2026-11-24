@@ -1,0 +1,19 @@
+{
+  "sealed_at_utc": "2026-11-23T10:51:24.352236+00:00",
+  "hashes": {
+    "review-plan.json": "d2c9688570698230c7b2f697ea7ca5a0a0436902d5e982c60d4d074cb45613e4",
+    "reviews/01-功能迭代/A/assessment.json": "b35f00d5bc800bdb84a4830a4267703f0c21704b9474b63e5cd4ae985c128dec",
+    "reviews/01-功能迭代/A/result.json": "a9886b1c37f57e98bfb2134472b3319a7daf2754e5c682aa4ef64ce01490108b",
+    "reviews/01-功能迭代/B/assessment.json": "1d64f134dc36f5042744a9cfbda05d269d8a22b9296dcce39b500932a5a2e2cd",
+    "reviews/01-功能迭代/B/result.json": "05e5bd5a8ba1fbfde8f7fe8f2cb0df89b204173b1567ee6b7796d7b573fc538f",
+    "reviews/01-功能迭代/packet-freeze.json": "7a97e2748926a3c223562b94d0355c21cb0155a25890c140281b31398fc6952e",
+    "reviews/02-新建复杂系统/A/assessment.json": "b71dd99f274be40f79793349c0b1f7be5f9b469c19f3c721b735704e0fd3d0cd",
+    "reviews/02-新建复杂系统/A/result.json": "f180c1fe7a19003f1184ddc238ab1aff9d685343316855ae88216b5b2412f462",
+    "reviews/02-新建复杂系统/B/assessment.json": "98d2c4f8aa8da897f0c0b1948ac180693f141978c7026d85951a0d7a047de9b2",
+    "reviews/02-新建复杂系统/B/result.json": "fdbda61edb215a4c317e4c005f749a677a6887c30e668bfa0abc354782668694",
+    "reviews/02-新建复杂系统/packet-freeze.json": "48b6c7b17069218bcbd74a15e3cf0683873c1932690a0fa15164bd5cef64dc77",
+    "rubric.md": "3d3707d6df7e5c49ebb9aa71ecf399044824cfeccfe5c47356dbac56c1449222",
+    "summary.json": "5d7c26d500c59a2dc5dc69aea67048cf6dc2ba01541fcd1732501d4f385f4d6a"
+  },
+  "history_outputs_not_read_for_grading": true
+}

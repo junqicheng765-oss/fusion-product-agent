@@ -1,0 +1,14 @@
+{
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "manifest.json",
+    "skills/fusion-product-agent/SKILL.md",
+    "skills/fusion-product-agent/assets/interface-copy.md",
+    "skills/fusion-product-agent/references/copy-quality.md",
+    "skills/fusion-product-agent/references/prd-delivery.md",
+    "skills/fusion-product-agent/references/product-copy.md"
+  ],
+  "added": [],
+  "removed": []
+}

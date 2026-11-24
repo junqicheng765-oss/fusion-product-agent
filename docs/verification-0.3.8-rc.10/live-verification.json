@@ -1,0 +1,33 @@
+{
+  "repository": "https://git.17usoft.com/matrix-expert/product",
+  "discovery_created_no_cache": true,
+  "samples": [
+    {
+      "library": "style-presets",
+      "file": "dto/int-05-warm-editorial.json",
+      "bytes": 2948,
+      "sha256": "74a52ea12979d2dd1dc005d6db6ed44d81818ad42b0905a5159787740f503e92"
+    },
+    {
+      "library": "color-presets",
+      "file": "systems/warm-editorial.json",
+      "bytes": 9325,
+      "sha256": "fa4a849a7d0539bdc268d24d638d85915fb06f7d0dd6943ad9f6c256e6cea8d1"
+    },
+    {
+      "library": "ui-ux-pro-max-data",
+      "file": "charts.csv",
+      "bytes": 23365,
+      "sha256": "4115cf1120680f2cedef0676cb648f30c7ef4699e2a947535d4113e71ed3b12a"
+    },
+    {
+      "library": "visual-reference-library",
+      "file": "images/huaban-1823290881.webp",
+      "bytes": 172654,
+      "sha256": "e604f09278d3f8148917197a59a03c8d153c24c1884bf5dcbfeaa91942a29d07",
+      "status": "downloaded"
+    }
+  ],
+  "cache_reused_without_network_or_credentials": true,
+  "limits": "Live sample download and cache reuse, not full model/Figma evaluation."
+}

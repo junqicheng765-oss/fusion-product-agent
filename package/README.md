@@ -1,8 +1,16 @@
+# v0.3.8-rc.10 · 本地流程修复与 GitLab 资源优化合并
+
+2026-11-24。本候选合并本地 rc.9 的产品方案/详细 PRD 分工、执行导航和新视觉首稿闭环，以及 GitLab main 的资源按需读取。参考图、预设、组件和检索数据继续按固定提交从 GitLab 下载，校验后缓存。
+
+程序检查与既有行为测评分开记录：rc.9 的全新 Figma 首稿尚未覆盖；本次合并不将它记作通过。
+
 # v0.3.8-rc.6 · 设计资源由 GitLab 按需读取
 
 保留本地 rc.5 修复；参考图片、预设、组件和检索数据迁入独立资源分支，主包保留方法、核心工具及小型索引。目录检索离线完成，使用所选资源时才下载、校验并缓存。私有 GitLab 自动复用现有 HTTPS 凭据。
 
 > 本地候选 v0.3.8-rc.5：局部编辑同一路径使用一次文件操作，避免无效补丁返工；检查、状态及交付要求沿用。
+
+> 本地候选 v0.3.8-rc.9：新视觉首稿串联参考观察、视觉转译、实发任务与实屏自审，质量成立后再交人选择。
 
 # v0.3.8-rc.4 · 已有界面的局部修改与检查交付
 
@@ -47,7 +55,9 @@
 
 每次成果、修订或提问的最终回复首行按[流程位置展示](skills/fusion-product-agent/references/progress-navigation.md)显示产品六阶段位置，设计中附设计四步骤位置及真实状态；结尾说明下一项产物、责任方或用户动作。导航不增加审批，位置从当前项目状态恢复。
 
-想法与目标 → 产品目标/范围校准 → 领域需求、规则/边界/场景与方案 → [设计交接](skills/fusion-product-agent/references/design-and-demo.md) → 设计研究/交互推导 → [独立文案步骤](skills/fusion-product-agent/references/product-copy.md)与[界面文案基线](skills/fusion-product-agent/assets/interface-copy.md) → 专业设计制作与QA0 → 产品核对业务/版本 → PRD、验收与下游交接。
+想法与目标 → 产品目标/范围校准 → 领域需求、规则/边界/场景 → 产品方案稿 → 人审阅与调整 → [设计交接](skills/fusion-product-agent/references/design-and-demo.md) → 设计研究/交互推导 → [独立文案步骤](skills/fusion-product-agent/references/product-copy.md)与[界面文案基线](skills/fusion-product-agent/assets/interface-copy.md) → 专业设计制作与QA0 → 产品核对业务/版本 → 独立详细PRD、验收与下游交接。
+
+仅文档任务按“产品方案稿→人审阅与调整→详细PRD”推进。两份材料分别服务人的方案判断和下游的规格使用；最终回复显式展示实际状态、审阅动作及后续产出。只做方案则按约定终点结束，并说明详细PRD尚未生成；已有有效决定直接复用。详见[方案审阅与详细PRD](skills/fusion-product-agent/references/prd-delivery.md)。
 
 产品启动条件成立后，0到1设计按同事入口先完成并汇报研究、竞品、流程和具体交互，再原生提问确认风格等事项，随后调组件、主题、字体与真实素材制作；风格问答不能替代产品意图校准。存量延展和按正式稿还原走设计模块对应分流。不是所有任务都重新走0到1。
 
