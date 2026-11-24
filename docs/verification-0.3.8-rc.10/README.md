@@ -34,4 +34,4 @@ ZIP **1,310,816 字节（约 1.31 MB）**；216 个文件，解压文件内容�
 
 [候选包](../../downloads/fusion-product-agent-v0.3.8-rc.10.zip) · [SHA-256](../../downloads/fusion-product-agent-v0.3.8-rc.10.zip.sha256) · [程序检查](repository-tests.txt) · [安装回执](local-plugin-update.json) · [下载验证](live-verification.json) · [合并比对](merge-verification.json)
 
-本机使用原“融合产品锤”入口；新建聊天后使用，当前运行中聊天热加载未验证。当前提交仅在本地分支，尚未向 GitLab/GitHub 推送或正式发布。
+本机使用原“融合产品锤”入口；新建聊天后使用，当前运行中聊天热加载未验证。本记录中的安装与程序检查于推送前完成；候选分支推送不代表已合并 main 或正式发布。修复清单见[rc.10 更新说明](../updates-0.3.8-rc.10.md)。
