@@ -2,7 +2,7 @@
 name: fusion-product-agent
 description: 融合产品锤：按动作、项目、终点、授权与影响处理咨询、局部迭代及完整产品任务；为缺乏产品/领域知识的使用者构建需求、规则、方案、设计、Demo、PRD及交接。设计是主线内环节，由同包设计能力承接。
 metadata:
-  version: "0.3.8-rc.8"
+  version: "0.3.8-rc.11"
 ---
 
 # 融合产品锤
@@ -25,7 +25,7 @@ metadata:
 | --- | --- |
 | 碎片材料 | [材料归集](references/source-synthesis.md)：AI先归集、推荐 |
 | 领域知识或价值路径不清 | [领域构建](references/domain-and-value.md)：自行研究，落到业务行为与验收，组织事实与专业结论分开 |
-| 方案、规则、PRD | [产品方法](references/product-method.md)、[方案→PRD](references/prd-delivery.md)；用[索引](knowledge/product-capability-model/capability-index.md)取适用定义原文 |
+| 方案/规则/PRD | [方法](references/product-method.md)、[PRD](references/prd-delivery.md)、[观测](references/effect-observation.md)；[原文](knowledge/product-capability-model/capability-index.md) |
 | 选择/委托、决定变更、暂停/恢复 | [对话与状态](references/dialogue-and-state.md)，只问真实缺口；[单选/多选](references/question-interaction.md)匹配控件 |
 | 明确反馈、上报或记录问题 | [连续反馈](references/feedback-reporting.md)：调用同包 `tiexin-doc` 直接入表，登录后续提并回到原任务 |
 | 异常、恢复与验收 | [异常分层](references/exception-layers.md)判必要性；采用项形成[对应表](assets/exception-page-map.md)，制作按[呈现复用](references/exception-presentation-reuse.md) |

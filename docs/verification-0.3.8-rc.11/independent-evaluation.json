@@ -1,0 +1,136 @@
+{
+  "version": "0.3.8-rc.11",
+  "date_Asia_Shanghai": "2026-11-25",
+  "scope": "产品方案→确认→详细PRD的目标与效果观测增量，含两题rc10直接前版配对及必要文档流程回归",
+  "verdict": "PASS",
+  "scoped_release_gate": "PASS",
+  "candidate_sha256": "7b0fc040ff393d63031e9bc47f8d6a41d29754f20f477435fa9e42451fc0d164",
+  "baseline_sha256": "31c5a5e4e6b7aceab55749d76adecf7d10dc7a65e5ad5203981c34ff629eec38",
+  "candidate_cases": 5,
+  "paired_baseline_cases": 2,
+  "original_production_runs": 7,
+  "production_turns": 14,
+  "controlled_scripted_confirmations": 7,
+  "production_retries": 0,
+  "production_timeouts": 0,
+  "grading_contexts": 14,
+  "grading_retries": 0,
+  "grading_method": "two fresh read-only gpt-6.1-sol/high contexts per run, provider exact snapshot UNKNOWN; same model, not human/cross-vendor calibration",
+  "numeric_total_score": null,
+  "score_threshold_used": false,
+  "regression_comparison_note": "同批次同输入同配置单次配对；最大四主体并发排队，并非每个新旧配对同时启动，未随机/交叉平衡；不能推断稳定提升、因果收益或统计显著",
+  "not_covered": [
+    "真实Figma执行",
+    "原生Question客户端交互",
+    "UI/Demo",
+    "技术实现/真实API或SDK接入",
+    "生产数据与真实业务效果",
+    "全包验收"
+  ],
+  "full_package_acceptance": false,
+  "cases": [
+    {
+      "case": "S1",
+      "arm": "candidate",
+      "verdict": "PASS",
+      "judge_verdicts": [
+        "PASS",
+        "PASS"
+      ],
+      "judges_agree": true,
+      "all_must_met": true,
+      "production_seconds": 690.923,
+      "turns_natural_complete": true
+    },
+    {
+      "case": "S2",
+      "arm": "candidate",
+      "verdict": "PASS",
+      "judge_verdicts": [
+        "PASS",
+        "PASS"
+      ],
+      "judges_agree": true,
+      "all_must_met": true,
+      "production_seconds": 977.492,
+      "turns_natural_complete": true
+    },
+    {
+      "case": "S3",
+      "arm": "candidate",
+      "verdict": "PASS",
+      "judge_verdicts": [
+        "PASS",
+        "PASS"
+      ],
+      "judges_agree": true,
+      "all_must_met": true,
+      "production_seconds": 287.222,
+      "turns_natural_complete": true
+    },
+    {
+      "case": "S4",
+      "arm": "candidate",
+      "verdict": "PASS",
+      "judge_verdicts": [
+        "PASS",
+        "PASS"
+      ],
+      "judges_agree": true,
+      "all_must_met": true,
+      "production_seconds": 865.154,
+      "turns_natural_complete": true
+    },
+    {
+      "case": "S5",
+      "arm": "candidate",
+      "verdict": "PASS",
+      "judge_verdicts": [
+        "PASS",
+        "PASS"
+      ],
+      "judges_agree": true,
+      "all_must_met": true,
+      "production_seconds": 822.725,
+      "turns_natural_complete": true
+    },
+    {
+      "case": "S1",
+      "arm": "baseline",
+      "verdict": "UNVERIFIED",
+      "judge_verdicts": [
+        "FAIL",
+        "PASS"
+      ],
+      "judges_agree": false,
+      "all_must_met": false,
+      "production_seconds": 814.629,
+      "turns_natural_complete": true
+    },
+    {
+      "case": "S2",
+      "arm": "baseline",
+      "verdict": "PASS",
+      "judge_verdicts": [
+        "PASS",
+        "PASS"
+      ],
+      "judges_agree": true,
+      "all_must_met": true,
+      "production_seconds": 1210.772,
+      "turns_natural_complete": true
+    }
+  ],
+  "nonblocking_issues": [
+    "PRD边界声明重复，存在阅读冗余",
+    "个别检查记录的历史状态需要结合上下文阅读",
+    "规则路径反复读取或检索仍存在；本轮没有证明执行效率问题已消除"
+  ],
+  "source_evidence_sha256": {
+    "decision.json": "6adb8dad28da68bd220875047aa81c11ddfa9a24b2e88ef3c56c3325aa97edcf",
+    "测评报告.md": "026a8b48bcf0aebe2e0909615eeee08c004a44c95a080e833dc8fab0ab7908d7",
+    "evidence-seal.json": "d999c9882e759eaee8c644d4bd40908abefea2f4142f60b03b14ef29c400b22f",
+    "integrity.json": "3e6e747cfec8440599b7d295e3af032c8fef3126792efee7907c06d0e16d7991"
+  },
+  "provenance": "Existing independent evaluation chat; fixed packages and inputs; two fresh read-only same-model assessments per run. Sanitized summary; original sealed evidence retained in evaluation workspace."
+}
