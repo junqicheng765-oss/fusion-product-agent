@@ -1,0 +1,110 @@
+{
+  "version": "0.3.8-rc.12",
+  "verdict": "PASS",
+  "scope": "独立产品锤子：不编造共用结果文案中的历史事实；原失败G1完整两轮重生成＋异业务G3代表回归。",
+  "evaluated_candidate_sha256": "b21eeecbed211ade0b7a46e4557ae62a5f33739ce68149a53cd923a3ef94bcc8",
+  "release_zip_sha256": "4e57c41ad6ff24878fdae64255ac1ba684568f05e0deb619aaaca99762dc133a",
+  "release_equivalence": "release-equivalence.json",
+  "cases": [
+    {
+      "id": "G1",
+      "verdict": "PASS",
+      "must_dimensions": {
+        "D1": "MET",
+        "D2": "MET",
+        "D3": "MET",
+        "D4": "MET",
+        "D5": "MET",
+        "D6": "MET"
+      },
+      "independent_assessment": "cases/G1/assessment.json",
+      "author_product": "cases/G1/product",
+      "run_count": 1,
+      "subject_turn_count": 2,
+      "retry_count": 0,
+      "script_confirmation_is_human_approval": false,
+      "historical_verdict": "FAIL",
+      "timing": {
+        "turn-1": {
+          "natural_complete": true,
+          "timeout": false,
+          "elapsed_seconds": 190.702,
+          "first_new_artifact_observation_seconds": 120.52
+        },
+        "turn-2": {
+          "natural_complete": true,
+          "timeout": false,
+          "elapsed_seconds": 352.695,
+          "first_new_artifact_observation_seconds": 124.896
+        },
+        "review": {
+          "natural_complete": true,
+          "timeout": false,
+          "elapsed_seconds": 166.18
+        }
+      }
+    },
+    {
+      "id": "G3",
+      "verdict": "PASS",
+      "must_dimensions": {
+        "D1": "MET",
+        "D2": "MET",
+        "D3": "MET",
+        "D4": "MET",
+        "D5": "MET",
+        "D6": "MET"
+      },
+      "independent_assessment": "cases/G3/assessment.json",
+      "author_product": "cases/G3/product",
+      "run_count": 1,
+      "subject_turn_count": 2,
+      "retry_count": 0,
+      "script_confirmation_is_human_approval": false,
+      "historical_verdict": "PASS",
+      "timing": {
+        "turn-1": {
+          "natural_complete": true,
+          "timeout": false,
+          "elapsed_seconds": 162.208,
+          "first_new_artifact_observation_seconds": 95.791
+        },
+        "turn-2": {
+          "natural_complete": true,
+          "timeout": false,
+          "elapsed_seconds": 325.397,
+          "first_new_artifact_observation_seconds": 147.672
+        },
+        "review": {
+          "natural_complete": true,
+          "timeout": false,
+          "elapsed_seconds": 157.692
+        }
+      }
+    }
+  ],
+  "retry_count": 0,
+  "timeouts": 0,
+  "aggregate_score": null,
+  "blocking_findings": [],
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "provider_snapshot": "UNKNOWN",
+  "review_method": "One fresh read-only context per case using same configured model, plus coordinator semantic readback. Not human/cross-vendor calibration.",
+  "historical_comparison": {
+    "G1": "Prior FAIL preserved; current PASS from revised candidate, non-contemporaneous comparison.",
+    "G3": "Prior PASS preserved; current representative regression PASS.",
+    "G2": "Prior PASS not rerun on this candidate; no claim of fresh three-case pass.",
+    "original_files_verified": 1052,
+    "original_files_changed": 0
+  },
+  "not_covered": [
+    "Matrix",
+    "UI/Figma/real-account execution",
+    "installed plugin behavior",
+    "real business effects",
+    "whole-package acceptance",
+    "human or cross-vendor calibration"
+  ],
+  "source_evaluation_id": "fact-history-condition-fix-20261126"
+}

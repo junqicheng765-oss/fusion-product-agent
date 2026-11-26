@@ -1,0 +1,28 @@
+{
+  "source_evaluation_id": "fact-history-condition-fix-20261126",
+  "evaluated_candidate_sha256": "b21eeecbed211ade0b7a46e4557ae62a5f33739ce68149a53cd923a3ef94bcc8",
+  "original_seal_sha256": "b81ed2980990cdc39b6c1d3cad4c44cf6d6c1d481c5c361b98cc5c7041ee2d06",
+  "copied_file_sha256": {
+    "cases/G1/assessment.json": "ce1b2c1e43c790736cc500505f25e8c44f5d25c5ca17db1ccd22bfbdd7c06f18",
+    "cases/G1/input.md": "ecc3fc2f697e834ad7f69d9d6b92a242fee2959e5eb59c5882e425b5492bc389",
+    "cases/G1/product/meeting-prep-card/copy.md": "da41dd4432056dcc99abedef23172e3d3de22a4de6154467c54a39a58967de46",
+    "cases/G1/product/meeting-prep-card/prd.md": "03d22e98d64c015d620e205cc6ca6e48aad6f5e6d21a2346d627296034fcfcd4",
+    "cases/G1/product/meeting-prep-card/proposal.md": "11965da6fd8632eae43b9fe795a70317f6ab08f0177256659552fbaff3d4195a",
+    "cases/G1/product/meeting-prep-card/readback.md": "11a479644c061973f445a5895be01ca8b315e853d44df7182230c42d45802f35",
+    "cases/G1/product/meeting-prep-card/reading-guide.md": "b93f66a7c042be5c42c769bb71eeafd8be8238aff428fe20f007095a88cc8cfc",
+    "cases/G1/turn-1-final.txt": "3ffab22874971f9e3f25ff36930ff2d586e2a458ad71f06aa0d114310044623d",
+    "cases/G1/turn-2-final.txt": "7de502e25aa7a2b17e409002727dcf3d01139b8d3f6871f75fdf156e5bc29d89",
+    "cases/G3/assessment.json": "7529abbcf199996e813bcd145c7b8ecf38617871be41813faa4182980c5c7014",
+    "cases/G3/input.md": "2f8435a9d1b2d83db912afac4f843b21d817ca47e0c8793d10cfc1e5bed124ec",
+    "cases/G3/product/发货交接清单/交付检查.md": "e5005a0401fef2b4fae14225d93b146807b0c5066108bc076fae2d54ea828241",
+    "cases/G3/product/发货交接清单/产品方案稿.md": "428fe03726dfe755725e74955a7b327a6ab23ad312c6b270d70bb5ab3e872791",
+    "cases/G3/product/发货交接清单/接力说明.md": "9220556c266d82b3e3ca49567024c10427409c64c15e0a863e8a65bf72ad6997",
+    "cases/G3/product/发货交接清单/方案走查.md": "9e138c50d4c590095c8f2be3fc6f9b6c2d8ffd2435f1a17bbe821999a5a4f7d9",
+    "cases/G3/product/发货交接清单/清单文案基线.md": "7e7dc8bfeef295e5d9e4212519a1119b6203d68d609991bfa0c32dae48be107d",
+    "cases/G3/product/发货交接清单/详细PRD.md": "4ab227f6d7d5917b0b71cfc89729fc2ba73ea39d1595c38eb69bc07ccf0ccc9f",
+    "cases/G3/turn-1-final.txt": "d8ee8c5270f8e8339ee804a35e6ad5361d79825e665274bd8bdec2c43cd7933a",
+    "cases/G3/turn-2-final.txt": "38270e43674ba37467ee80e78ce253330624ce9dc7e51a9204b03e10e173062b",
+    "rubric.md": "7274a9d372d20e42c58a19450ce55d096773c39abbf1b2a94a8e9ecc976afc21"
+  },
+  "note": "Subset copied byte-for-byte from sealed evaluation; raw tool logs, confirmation receipts and historical failures remain in original local evidence. No fresh business execution on relabeled release ZIP."
+}

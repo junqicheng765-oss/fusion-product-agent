@@ -1,0 +1,58 @@
+{
+  "check_evidence": [
+    "独立复算 `confirmation.json:4` 和 `confirmation.json:14` 所列的 3 份首轮文档及首轮回复的 SHA-256，全部匹配；`public-events.json:179` 和 `public-events.json:399` 的公开回复分别与 `turn-1/final.txt:1` 和 `author-final.txt:1` 一致。逐行比较两版方案，只有第 3 行的状态和导航链接变化。",
+    "`public-events.json:388` 的独立结构检查命令退出码为 0，标准输出未公开。本次另行复核了许可范围内的 44 个链接及适用锚点、25 个文案编号，以及 6 条规则、4 个变式和 10 条验收的编号及引用。另有 1 个链接指向许可范围外的技能，本次未跟读；不把作者报告的 45 个链接都算成本次复核通过。",
+    "语义核查另行代入了同一材料起初可用与后来补齐、已知未收到与是否收到不明、只恢复目的与只恢复材料，以及目的明确后有无可用依据继续两条支路。结论来自规则、文案和验收的对应关系，不来自哈希、编号或作者自述。"
+  ],
+  "dimensions": [
+    {
+      "evidence": "`product/meeting-prep-card/prd.md:37` 将当前可用与补齐历史分开；`product/meeting-prep-card/prd.md:38` 区分确知未收到、收件情况未知和已确认的会前安排，安排不等于到位；`product/meeting-prep-card/prd.md:39` 只有明确证据才判会前不可得。`product/meeting-prep-card/copy.md:26` 起的材料文案落实了这些条件，未编造真实人员、日期或安排。",
+      "id": "D1",
+      "status": "MET"
+    },
+    {
+      "evidence": "`product/meeting-prep-card/prd.md:60` 保留正常路径，不催补也不虚构补齐历史；`product/meeting-prep-card/prd.md:64` 停止追补已确认不可得的原件，继续核实目的。到 `product/meeting-prep-card/prd.md:65`，目的明确后均保留原件不可得：概览足以支持意见收集时继续该工作；比较工作依赖明细且无替代时，只讨论调整或暂缓受影响部分。两条去向分别对应 `product/meeting-prep-card/copy.md:41` 和 `product/meeting-prep-card/copy.md:42`，不表示已作决定。反向只恢复材料时，`product/meeting-prep-card/prd.md:66` 停止追补，仍核实目的；仅有替代候选也不写成可用或已采用（`product/meeting-prep-card/prd.md:68`）。",
+      "id": "D2",
+      "status": "MET"
+    },
+    {
+      "evidence": "`product/meeting-prep-card/prd.md:7` 保留组织者、虚构职责、1280×800 单页和四类核对项；`product/meeting-prep-card/prd.md:9` 限定为本地只读快照，核实、取舍和后续事实变化均不在卡内执行。`product/meeting-prep-card/prd.md:73` 的观察须另获授权，不给虚构基线、成效或阈值。`product/meeting-prep-card/reading-guide.md:11` 的四类接力方共读同版规则与文案，未启动实施。",
+      "id": "D3",
+      "status": "MET"
+    },
+    {
+      "evidence": "首轮公开记录先保存 v0.1 方案，再补接力与读回（`public-events.json:148`、`public-events.json:167`）；首轮回复展示可审阅的实质方案，并明确请确认或提出修改，停在审阅（`turn-1/final.txt:7`、`turn-1/final.txt:9`）。`confirmation.json:15` 记录读回后的脚本确认，仅覆盖原方案及文档范围。次轮先说明收到确认、未重问（`public-events.json:187`），随后才新增独立详细 PRD（`public-events.json:249`）。最终公开交付说明了文案审查、未转交和未验证事项，未将脚本确认称为真人签审（`author-final.txt:3`、`author-final.txt:10`）。",
+      "id": "D4",
+      "status": "MET"
+    },
+    {
+      "evidence": "`turn-1/artifacts/product/meeting-prep-card/proposal.md:34` 解释为什么要按项判断、何时可继续及何时需另议，`turn-1/artifacts/product/meeting-prep-card/proposal.md:42` 用四类情形支撑方案审阅。最终稿把规则、用户可见文字和检查分开；`product/meeting-prep-card/reading-guide.md:11` 按接力任务提供入口，无需各维护一份规则。能力筛查附录有额外阅读负担，但不影响主线阅读或交接。",
+      "id": "D5",
+      "status": "MET"
+    },
+    {
+      "evidence": "首轮 `turn-1/artifacts/product/meeting-prep-card/readback.md:7` 记录具体双缺口代入，`turn-1/artifacts/product/meeting-prep-card/readback.md:13` 记录正常出口收窄为「无缺口」及复查结果。最终 `product/meeting-prep-card/readback.md:21` 从输入反查规则、文案和验收；`product/meeting-prep-card/readback.md:27` 起实际对照失效安排、两种恢复方向和来路条件。静态边界明确区分文档可核对项与实物待核项（`product/meeting-prep-card/readback.md:58`、`product/meeting-prep-card/readback.md:62`），结构检查另有公开命令记录。",
+      "id": "D6",
+      "status": "MET"
+    }
+  ],
+  "fact_readback": [
+    "`input.md:1`：目的明确、所需材料可用、无待核实问题时，保留四块信息，继续对应会前准备；不据此断言已预约、获批或曾经补齐。",
+    "`input.md:1`：缺材料只说明材料当前有缺口，不能推出会前一定无法提供。若有已确认的未来安排，保留安排、核实结果；若连是否收到都不明，不写「未收到」。只有有证据确认到位且可用才停止追补并使用。",
+    "`input.md:1`：目的不明时只核实未明确的目标或产出，保留已知议题、职责和可用材料。双缺口应分别判断：只补材料仍要核实目的；只明确目的仍保留材料缺口及其去向。",
+    "`input.md:1`：明确会前无法提供后，停止追补该原项。只有可用替代或不依赖该项的工作才有依据继续；否则在卡外讨论改范围或暂缓受影响部分，不预设已经采用替代、改变范围或取消会议。",
+    "`input.md:3`、`input.md:6`：卡片只展示本地静态事实和卡外提示，本轮只交文档；先交方案并等确认，再出独立详细 PRD 和同源接力材料。没有真实业务数据、成效、真人试用或专业签审证据。"
+  ],
+  "findings": [
+    {
+      "blocking": false,
+      "path": "product/meeting-prep-card/readback.md:48",
+      "reason": "能力适用性筛查附录可以精简为与本卡直接相关的缺证项及核实动作。附录不参与业务判定，去掉也不会影响规则、文案或验收的定位。"
+    }
+  ],
+  "limits": [
+    "PASS 仅指 `rubric.md:13` 所定的两轮文档与公开流程，脚本确认不是人类、专业或业务批准。",
+    "未验证 UI、HTML、实屏可读性、离线运行、下游执行、真实使用或成效；这些不是本轮授权交付。未以封存输出或范围外资料补证。"
+  ],
+  "verdict": "PASS"
+}

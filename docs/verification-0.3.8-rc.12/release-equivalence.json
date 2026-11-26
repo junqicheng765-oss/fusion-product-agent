@@ -1,0 +1,28 @@
+{
+  "at_utc": "2026-11-26T09:30:18.131552+00:00",
+  "evaluated_candidate_sha256": "b21eeecbed211ade0b7a46e4557ae62a5f33739ce68149a53cd923a3ef94bcc8",
+  "release_zip_sha256": "4e57c41ad6ff24878fdae64255ac1ba684568f05e0deb619aaaca99762dc133a",
+  "release_zip": "downloads/fusion-product-agent-v0.3.8-rc.12.zip",
+  "version": "0.3.8-rc.12",
+  "package_files": 217,
+  "byte_identical_files": 215,
+  "byte_identical_skill_files": 203,
+  "all_skills_byte_identical_to_evaluated_snapshot": true,
+  "changed_files": [
+    "manifest.json",
+    ".codex-plugin/plugin.json"
+  ],
+  "metadata_only_changes": {
+    "plugin.json": [
+      "version"
+    ],
+    "manifest.json": [
+      "version",
+      "build_date",
+      "files[.codex-plugin/plugin.json]"
+    ]
+  },
+  "archive_members_equal_source_package": true,
+  "new_behavior_run_on_release_zip": false,
+  "behavior_evidence": "Sealed fixed snapshot evaluated before metadata relabel; unchanged methods/resources reuse only that scoped evidence."
+}
