@@ -39,10 +39,10 @@ def validate():
     if not entry.startswith('---\nname: fusion-product-agent\n'):
         errors.append('main Skill frontmatter/name invalid')
     skills = list((ROOT / 'skills').glob('*/SKILL.md'))
-    design_skills = {'fusion-design-core', 'fusion-design-impeccable', 'fusion-design-ui-ux-pro-max'}
-    expected_skills = design_skills | {'fusion-product-agent', 'fusion-figma-workflow'}
+    design_skills = {'fusion-design-core'}
+    expected_skills = design_skills | {'fusion-product-agent', 'fusion-figma-workflow', 'tiexin-doc'}
     if {p.parent.name for p in skills} != expected_skills:
-        errors.append('expected product entry, three design Skills and bundled Figma execution Skill')
+        errors.append('expected product entry, unified design core, bundled Figma execution and tiexin-doc Skills')
     for p in skills:
         if not p.read_text(encoding='utf-8').startswith('---\nname: ' + p.parent.name + '\n'):
             errors.append('Skill frontmatter/name invalid: ' + p.parent.name)
@@ -59,6 +59,8 @@ def validate():
         if '/Users/' in text or re.search(r'\[TODO\]|TODO:|TBD', text):
             errors.append(str(p.relative_to(ROOT)) + ': author path or scaffold marker')
         for raw in re.findall(r'\]\(([^\s)]+)\)', text):
+            if raw in {'url', 'attachment-download-url'}:
+                continue
             u = urlsplit(raw.strip('<>'))
             if u.scheme or u.netloc or not u.path:
                 continue
@@ -76,6 +78,16 @@ def validate():
     actual_figma = {k: v for k, v in actual.items() if k.startswith('skills/fusion-figma-workflow/')}
     if expected_figma != actual_figma:
         errors.append('Figma execution source adaptation inventory differs')
+    tiexin_source = json.loads((ROOT / 'tiexin-doc-source.json').read_text(encoding='utf-8'))
+    tiexin_root = ROOT / tiexin_source['destination']
+    if tiexin_source['name'] != 'tiexin-doc' or not tiexin_root.joinpath('SKILL.md').is_file():
+        errors.append('tiexin-doc source or destination invalid')
+    if not re.fullmatch(r'[0-9a-f]{64}', tiexin_source['artifact_sha256']):
+        errors.append('tiexin-doc artifact digest invalid')
+    expected_tiexin = tiexin_source['files']
+    actual_tiexin = {k: v for k, v in actual.items() if k.startswith('skills/tiexin-doc/')}
+    if expected_tiexin != actual_tiexin:
+        errors.append('tiexin-doc website package inventory differs')
     for rel, expected in provenance['bundled_knowledge']['files'].items():
         p = ROOT / rel
         if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != expected:

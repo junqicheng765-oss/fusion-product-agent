@@ -1,0 +1,11 @@
+{
+  "candidate_version": "0.3.8-rc.8",
+  "candidate_zip": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.8-rc.8.zip",
+  "sha256": "75ef6d606993673e6ac86521e33035391a70d62b2eb521c3ec47e06ef366bfeb",
+  "development_source": "/Users/junqicheng/.codex/worktrees/product-release-036/product",
+  "scope": "Navigation coverage and evidence-based stage transitions; entry wording deduplicated within existing reader bound",
+  "publication": "local_only",
+  "local_plugin": "unchanged_rc.7",
+  "behavior_evaluation": "not_run",
+  "old_package_preserved": true
+}

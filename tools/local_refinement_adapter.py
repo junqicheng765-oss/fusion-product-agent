@@ -5,6 +5,8 @@ from pathlib import Path
 import subprocess
 import tempfile
 
+import design_core_consolidation as consolidation
+
 ROOT = Path(__file__).resolve().parent / 'overlays' / 'pr2'
 
 
@@ -17,11 +19,13 @@ def inventory():
 
 
 def refine(data, relative):
+    if consolidation.is_current(data, relative):
+        return data
     record = inventory()['files'].get(relative)
     if record is None:
-        return data
+        return consolidation.consolidate(data, relative)
     if digest(data) == record['sha256']:
-        return data
+        return consolidation.consolidate(data, relative)
     if digest(data) != record['baseline_sha256']:
         raise ValueError('Unknown refinement input: ' + relative)
     patch = ROOT / record['patch']
@@ -36,7 +40,7 @@ def refine(data, relative):
         result = target.read_bytes()
     if digest(result) != record['sha256']:
         raise ValueError('Refinement output differs: ' + relative)
-    return result
+    return consolidation.consolidate(result, relative)
 
 
 def source_record(record, baseline):
@@ -44,6 +48,8 @@ def source_record(record, baseline):
     record['sha256'] = digest(refine(baseline, relative))
     if relative in inventory()['files']:
         record.update(integration_sha256=digest(baseline), local_refinement=True)
+    if relative in consolidation.inventory()['files']:
+        record['core_consolidation'] = True
     return record
 
 
@@ -55,7 +61,10 @@ def extensions(prefix):
         data = (ROOT / record['file']).read_bytes()
         if digest(data) != record['sha256']:
             raise ValueError('Local extension digest differs: ' + relative)
+        original_sha = digest(data)
+        data = consolidation.consolidate(data, relative)
         result.append((relative, data, dict(source=None, destination=relative,
+                      integration_sha256=original_sha,
                       source_sha256=None, sha256=digest(data), adapted=False,
                       origin='local-extension')))
     return result
@@ -85,10 +94,11 @@ def bundled_resources(prefix):
 
 def provenance(prefix):
     data = inventory()
-    return dict(date='2026-11-09', pr=data['pr'], pr_head=data['pr_head'],
+    return dict(date=consolidation.inventory().get('date', '2026-11-19'), consolidation_version=consolidation.inventory()['version'],
+                removed_runtime_skills=consolidation.inventory()['removed_skills'], pr=data['pr'], pr_head=data['pr_head'],
                 integrated_prs=data.get('integrated_prs', []),
                 integration_baseline='0.3.6-rc.6', local_updates=data.get('local_updates', []),
                 changed_imported_files=[p for p in data['files'] if p.startswith(prefix)],
                 added_files=[p for p in data['extensions'] if p.startswith(prefix)],
                 bundled_files=[p for p in data.get('bundled_resources', {}) if p.startswith(prefix)],
-                rebuild_note='Import adapters reconstruct the rc.6 baseline; hash-pinned PR2/PR4 patches and explicit local extensions are replayed automatically. Separately curated resources remain in their single Git-versioned package location and are hash-checked and registered again. Missing resources must be restored from Git; unknown inputs fail.')
+                rebuild_note='Import adapters reconstruct the rc.6 baseline; hash-pinned PR2/PR4 patches and explicit local extensions are replayed automatically. Separately curated small indexes remain in the package; payloads recorded in external_resources stay on their pinned GitLab branch. Reimport does not download or rebundle them; unknown inputs fail.')

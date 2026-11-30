@@ -1,0 +1,11 @@
+{
+  "version": "0.3.8-rc.9",
+  "artifact": "/Users/junqicheng/.codex/worktrees/product-release-036/product/downloads/fusion-product-agent-v0.3.8-rc.9.zip",
+  "sha256": "e530ab483875d202fd907247caa3b03cdef393025ca1a143871cf6921cc16758",
+  "files": 507,
+  "baseline": "0.3.8-rc.8",
+  "source": "/Users/junqicheng/.codex/worktrees/product-release-036/product",
+  "installed_version": "0.3.8-rc.8",
+  "publication": "not requested in this repair",
+  "behavioral_result": "pending independent verification; real Figma generation not performed by this candidate yet"
+}

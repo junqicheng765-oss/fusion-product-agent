@@ -1,0 +1,12 @@
+{
+  "version": "0.3.8-rc.3",
+  "repository_tests": 131,
+  "installation_checks": 28,
+  "package_structure_passed": true,
+  "package_files": 504,
+  "agent_install_passed": true,
+  "archive_sha256": "05fd487ccc0a0a2c4ba400f4f6a3245b49b99869f347da02108702b28de5982f",
+  "published": false,
+  "installed_local_plugin": false,
+  "limits": "Program and installation checks; no new independent model, Figma or rendered UI evaluation."
+}

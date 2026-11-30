@@ -1,0 +1,19 @@
+{
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "design-source.json",
+    "figma-source.json",
+    "manifest.json",
+    "skills/fusion-design-core/SKILL.md",
+    "skills/fusion-figma-workflow/SKILL.md",
+    "skills/fusion-product-agent/SKILL.md",
+    "skills/fusion-product-agent/assets/current-state.md",
+    "skills/fusion-product-agent/references/product-start.md",
+    "skills/fusion-product-agent/references/progress-navigation.md",
+    "skills/fusion-product-agent/references/resume-with-receipts.md"
+  ],
+  "added": [],
+  "deleted": [],
+  "protected_files_unchanged": 439
+}

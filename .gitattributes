@@ -1,3 +1,6 @@
 # Pinned patch context and adapter input bytes retain their original whitespace.
 tools/overlays/pr2/patches/** -whitespace
 tools/overlays/mr1/resource-rule.md -whitespace
+tools/overlays/design-core-consolidation/patches/** -whitespace
+# Historical verification snapshots also preserve their original bytes.
+docs/verification-*/before/** -whitespace

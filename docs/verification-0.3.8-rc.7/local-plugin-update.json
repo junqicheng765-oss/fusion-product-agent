@@ -1,0 +1,16 @@
+{
+  "version": "0.3.8-rc.7",
+  "enabled": true,
+  "installed": true,
+  "verified_files": 506,
+  "installedPath": "/Users/junqicheng/.codex/plugins/cache/fusion-product-agent/fusion-product-agent/0.3.8-rc.7",
+  "marketplaceSource": {
+    "sourceType": "local",
+    "source": "/Users/junqicheng/.codex/local-marketplaces/fusion-product-agent-038-rc7-766105414c"
+  },
+  "backup": "/Users/junqicheng/.codex/plugin-backups/fusion-038-rc7-20261123-185718",
+  "other_plugins_unchanged": true,
+  "other_config_unchanged": true,
+  "current_chat_hot_reload_verified": false,
+  "remote_publication_performed": false
+}

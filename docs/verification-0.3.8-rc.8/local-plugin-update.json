@@ -1,0 +1,26 @@
+{
+  "version": "0.3.8-rc.8",
+  "enabled": true,
+  "installed": true,
+  "verified_files": 506,
+  "installedPath": "/Users/junqicheng/.codex/plugins/cache/fusion-product-agent/fusion-product-agent/0.3.8-rc.8",
+  "marketplaceSource": {
+    "sourceType": "local",
+    "source": "/Users/junqicheng/.codex/local-marketplaces/fusion-product-agent-038-rc8-75ef6d6069"
+  },
+  "backup": "/Users/junqicheng/.codex/plugin-backups/fusion-038-rc8-20261123-201056",
+  "other_plugins_unchanged": true,
+  "other_config_unchanged": true,
+  "current_chat_hot_reload_verified": false,
+  "remote_publication_performed": false,
+  "structure": {
+    "structural_check_passed": true,
+    "errors": [],
+    "files": 505,
+    "discoverable_skills": 4,
+    "logical_skill_references": 107,
+    "bundled_knowledge_files": 84,
+    "capability_definitions": 48,
+    "limits": "Checks structure, local reference closure and byte integrity; does not prove product quality or host runtime discovery."
+  }
+}

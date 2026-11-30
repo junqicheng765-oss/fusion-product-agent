@@ -1,25 +1,39 @@
-# Codex 插件 v0.3.6-rc.12.pr4（整合候选）
+# Codex 插件安装与更新
 
-GitHub 主分支的 `package/` 提供这份整合候选，包含 PR #4 与本地 rc.8—rc.12 修复。维护者本机已安装相同版本，插件文件逐字节一致。整合来源与检查边界见[整合记录](rc12-pr4-integration.md)。
+本仓库提供融合产品锤的公司内网安装来源。插件包位于 `package/`，市场入口 `.agents/plugins/marketplace.json` 指向该目录。标识仍为 `fusion-product-agent@fusion-product-agent`。
 
-融合锤子独立GitHub仓库提供Codex市场，入口`.agents/plugins/marketplace.json`指向`package/`。插件标识`fusion-product-agent@fusion-product-agent`。
+## 安装与更新
+
+需要公司 GitLab 仓库读取权限及可用的 SSH 配置。
 
 ```sh
-codex plugin marketplace add https://github.com/junqicheng765-oss/fusion-product-agent.git
+codex plugin marketplace add git@git.17usoft.com:matrix-expert/product.git --ref main
 codex plugin add fusion-product-agent@fusion-product-agent
 ```
 
-已安装时刷新指定市场再安装：
+已安装且市场来源就是本仓库时：
 
 ```sh
 codex plugin marketplace upgrade fusion-product-agent
 codex plugin add fusion-product-agent@fusion-product-agent
 ```
 
-若当前同名市场指向本地候选目录，需要切回GitHub来源时，先移除 `fusion-product-agent` 市场，再执行上方 `marketplace add` 和 `plugin add`；市场来源为本地时，`marketplace upgrade` 不会获取GitHub代码。
+若已有同名市场指向 GitHub 或本地候选目录，先确认需要切换，再移除旧市场来源并重新添加：
 
-本版提供产品主入口、三项设计Skill及一项Figma执行Skill；插件声明IconScout MCP，仍需实际账号及授权。安装不代表Figma、浏览器、Computer Use、生图服务或付费素材权限已具备。宿主发现、实际调用和设计效果分别验证。
+```sh
+codex plugin marketplace remove fusion-product-agent
+codex plugin marketplace add git@git.17usoft.com:matrix-expert/product.git --ref main
+codex plugin add fusion-product-agent@fusion-product-agent
+```
 
-更新后新建聊天。运行中的旧会话不保证切到新版本；菜单未刷新时重新打开Codex。与JQ正式版和设计试用版并存，不替换它们。
+同名市场只能使用一个来源，`marketplace upgrade` 不会将来源自动改为本仓库。本次仓库初始化未执行维护者本机插件安装或切换。
 
-不使用插件时可按[项目级安装](../package/README.md)复制全部依赖，选择Skill或Subagent一种方式；已装插件无需重复建立同名入口。
+更新后新建聊天；运行中的旧会话不保证加载新版本，菜单未刷新时重新打开 Codex。
+
+## 能力与验证边界
+
+本版包含产品主入口、统一设计核心及 Figma 执行工作流三项 Skill。插件声明 IconScout MCP，仍需实际账号及授权；安装不代表 Figma、浏览器、Computer Use、生图或付费素材权限已具备。宿主发现、实际调用和设计效果分别验证。
+
+不使用插件时，可按[项目级安装](../package/README.md)选择 Skill 或 Subagent 方式；已装插件无需重复建立同名入口。
+
+来源与完整性校验见[首次初始化记录](gitlab-initial-import.md)。完整 Figma、多轮生成稳定性及整包正式评估仍未完成。

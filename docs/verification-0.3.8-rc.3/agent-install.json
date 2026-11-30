@@ -1,0 +1,23 @@
+{
+  "version": "0.3.8-rc.3",
+  "preset_constraint_present": true,
+  "entries": {
+    "fusion-design-core": {
+      "entry_bytes": 8541,
+      "sha256": "22db94940e0ca04f0f6df9f4ea589ff51495ffe39e2c87b3cba76b43b66426aa",
+      "constraint_present": true
+    },
+    "fusion-figma-workflow": {
+      "entry_bytes": 16338,
+      "sha256": "d02d3e1c7e8f9d36abc0927dc207ea77568d2760680dc7a7783a525fe8199a14",
+      "constraint_present": true
+    },
+    "fusion-product-agent": {
+      "entry_bytes": 11991,
+      "sha256": "e98f7290507ec2f34b9fe594725f8f5e93606ed628ce065d74271c39c5ce0947",
+      "constraint_present": true
+    }
+  },
+  "global_changes": false,
+  "limits": "Temporary installation only, not model execution."
+}

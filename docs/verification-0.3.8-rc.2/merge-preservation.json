@@ -1,0 +1,15 @@
+{
+  "source_gitlab": "28d7e7509bc5d7eb7ab588683282349da18eda1a",
+  "local_snapshot": "939bc6f56ac44ccef662445470b4b7eb12196812",
+  "protected_remote_package_files": 494,
+  "protected_remote_drift": [],
+  "local_rule_files_exact": 4,
+  "local_rule_drift": [],
+  "prior_artifacts_exact": 10,
+  "prior_artifact_drift": [],
+  "context_feedback_and_flow_links_present": true,
+  "conflict_markers": [],
+  "entry_bytes": 11991,
+  "entry_budget": 12000,
+  "semantic_model_reevaluation": false
+}

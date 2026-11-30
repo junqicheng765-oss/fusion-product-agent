@@ -1,0 +1,27 @@
+{
+  "version": "0.3.7",
+  "date": "2026-11-19",
+  "source_candidate": "0.3.7-rc.4",
+  "candidate_sha256": "a7388c52b6b7595dab169fa9b80895ddebdf230a573d5b2434f6346a6572f95a",
+  "promotion_changed_paths": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "SOURCE-MAP.md",
+    "VALIDATION.md",
+    "manifest.json",
+    "provenance.json",
+    "skills/fusion-product-agent/SKILL.md"
+  ],
+  "runtime_rules_unchanged_except_entry_version": true,
+  "files": 491,
+  "unpacked_bytes": 20818320,
+  "archive_bytes": 18510559,
+  "sha256": "9bd50525d3f8b6d3f2b75826c5f8547471142ed6331cdf0967b69a88cd72aeaf",
+  "remote_baseline_commit": "a73214025c728c47488cd6402231815bc2ccb4d0",
+  "remote_baseline_version": "0.3.6",
+  "repository_tests": 131,
+  "installation_delivery_checks": 26,
+  "skill_format": true,
+  "published_at_record_creation": false,
+  "installed_at_record_creation": false
+}

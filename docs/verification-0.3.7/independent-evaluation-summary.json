@@ -1,0 +1,17 @@
+{
+  "version": "0.3.7-rc.4",
+  "package_sha256": "a7388c52b6b7595dab169fa9b80895ddebdf230a573d5b2434f6346a6572f95a",
+  "scope": "Design preparation G only",
+  "candidate_executions": 1,
+  "score": 100,
+  "scope_gate": "PASS",
+  "must_met_by_both_reviewers": "4/4",
+  "natural_complete": true,
+  "elapsed_seconds": 140.975,
+  "first_artifact_observed_seconds": 51.5,
+  "E_F_rerun": false,
+  "full_suite_acceptance": null,
+  "real_figma_integration": "NOT_RUN",
+  "historical_D2_reacceptance": "NOT_RUN",
+  "evidence_report_sha256": "6e4101f6a286dba83b6bfdf1e159f04ecdde67c2a18f6d4533a3311f3261be5c"
+}

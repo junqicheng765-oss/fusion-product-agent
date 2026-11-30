@@ -1,0 +1,32 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "e8b096",
+      "wall_time_seconds": 0.000027416,
+      "exit_code": 0,
+      "original_token_count": 84,
+      "output": "{\n  \"structural_check_passed\": true,\n  \"errors\": [],\n  \"files\": 216,\n  \"discoverable_skills\": 4,\n  \"logical_skill_references\": 110,\n  \"bundled_knowledge_files\": 84,\n  \"capability_definitions\": 48,\n  \"limits\": \"Checks structure, local reference closure and byte integrity; does not prove product quality or host runtime discovery.\"\n}\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "2b0e8c",
+      "wall_time_seconds": 0.377793666,
+      "exit_code": 0,
+      "original_token_count": 529,
+      "output": "{\n  \"test_check_passed\": true,\n  \"checks\": [\n    \"selected Figma Agent route cannot be replaced by HTML and requires editable-node evidence before Demo reconstruction\",\n    \"request intent, explicit tool choice, unavailable Figma capabilities, and HTML design scope remain distinct\",\n    \"skill: dry run makes no files\",\n    \"skill: design, Figma and tiexin-doc feedback dependencies installed with sibling paths intact\",\n    \"skill: copied complete independent rule tree; only selected registration mode\",\n    \"skill: repeat install refused without changing files\",\n    \"agent: dry run makes no files\",\n    \"agent: design, Figma and tiexin-doc feedback dependencies installed with sibling paths intact\",\n    \"agent: copied complete independent rule tree; only selected registration mode\",\n    \"agent: repeat install refused without changing files\",\n    \"existing project config preserved byte-for-byte\",\n    \"symlink destination escape refused\",\n    \"skill: dependency collision refuses entire install without partial writes\",\n    \"agent: dependency collision refuses entire install without partial writes\",\n    \"failure during multi-Skill installation rolls back copied resources\",\n    \"skill: Figma dependency collision refuses install without partial writes\",\n    \"agent: Figma dependency collision refuses install without partial writes\",\n    \"skill: tiexin-doc dependency collision refuses install without partial writes\",\n    \"agent: tiexin-doc dependency collision refuses install without partial writes\",\n    \"valid declared local references pass with explicit semantic limitation\",\n    \"rejects stale rule coverage\",\n    \"rejects missing delivered file\",\n    \"rejects delivery path escape\",\n    \"rejects required delivery using undecided rule\",\n    \"rejects required artifact silently marked not applicable\",\n    \"rejects missing declared decision evidence\",\n    \"rejects duplicate artifact id\",\n    \"source hash detects changed content despite unchanged declared version\"\n  ],\n  \"count\": 28,\n  \"limits\": \"Offline script behavior only. Fixtures are synthetic and do not prove semantic product quality.\"\n}\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "a1cf03",
+      "wall_time_seconds": 0.013251375,
+      "exit_code": 0,
+      "original_token_count": 175,
+      "output": "test_complete_package_with_non_sibling_host_selected_roots (__main__.SkillReferenceTests.test_complete_package_with_non_sibling_host_selected_roots) ... ok\ntest_escape_absolute_encoded_and_symlink_targets_rejected (__main__.SkillReferenceTests.test_escape_absolute_encoded_and_symlink_targets_rejected) ... ok\ntest_host_selected_version_used_instead_of_other_installed_version (__main__.SkillReferenceTests.test_host_selected_version_used_instead_of_other_installed_version) ... ok\ntest_missing_skill_and_resource_reported (__main__.SkillReferenceTests.test_missing_skill_and_resource_reported) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.072s\n\nOK\n"
+    }
+  }
+]

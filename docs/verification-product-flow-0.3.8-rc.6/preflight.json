@@ -1,0 +1,37 @@
+{
+  "candidate_version": "0.3.8-rc.6",
+  "zip_sha256": "6df3008c64a3ea6b1231e8f67728f576a24750aee77de45ea4c815998a9eec9f",
+  "skill_format": "passed",
+  "logical_reference_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "installation_checks": {
+    "passed": 28,
+    "failed": 0
+  },
+  "source_rules": {
+    "package/skills/fusion-product-agent/SKILL.md": "7f9be94b8d486a3cfa9dc61ca134ebbfd27ade0b891ab560cc3ba578fb0ec5a8",
+    "package/skills/fusion-product-agent/references/prd-delivery.md": "490e522d4b196ebd866511864b5e69ac2549c2de9772ab362046f82218f93cd9",
+    "package/skills/fusion-product-agent/assets/product-proposal.md": "be8d35a6a02fe103f264f0283c6238475daf00019a2d17a478144e6f4cbb6989",
+    "package/skills/fusion-product-agent/assets/product-definition.md": "8ec212d8ffb94db68b56789c3bbd7d65b500c6f8dc88e399ccc087dedab33496"
+  },
+  "behavior_evaluation": {
+    "status": "completed_not_passed",
+    "cases": 4,
+    "generation_turns": 8,
+    "passed_cases": [
+      "01-功能迭代",
+      "03-规则权限",
+      "04-数据报表"
+    ],
+    "failed_cases": [
+      "02-新建复杂系统"
+    ],
+    "report": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123/测评报告.md",
+    "blocking_issue": "F01: interface-copy baseline retains full author review and revision process despite separate check record",
+    "scope": "product document generation; not full-package acceptance"
+  },
+  "publication": "not_performed",
+  "installed_cache": "not_changed"
+}

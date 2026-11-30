@@ -1,0 +1,21 @@
+{
+  "version": "0.3.8-rc.1",
+  "enabled": true,
+  "verified_files": 491,
+  "installedPath": "/Users/junqicheng/.codex/plugins/cache/fusion-product-agent/fusion-product-agent/0.3.8-rc.1",
+  "marketplaceSource": {
+    "sourceType": "git",
+    "source": "git@git.17usoft.com:matrix-expert/product.git"
+  },
+  "validation": {
+    "structural_check_passed": true,
+    "errors": [],
+    "files": 490,
+    "discoverable_skills": 3,
+    "logical_skill_references": 101,
+    "bundled_knowledge_files": 84,
+    "capability_definitions": 48,
+    "limits": "Checks structure, local reference closure and byte integrity; does not prove product quality or host runtime discovery."
+  },
+  "current_chat_hot_reload_verified": false
+}

@@ -1,0 +1,24 @@
+{
+  "candidate_version": "0.3.8-rc.6",
+  "candidate_zip": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-declarative-rc6-20261123/packages/fusion-product-agent-v0.3.8-rc.6.zip",
+  "sha256": "6df3008c64a3ea6b1231e8f67728f576a24750aee77de45ea4c815998a9eec9f",
+  "development_source": "/Users/junqicheng/.codex/worktrees/product-release-036/product",
+  "baseline": "原四场景实际生成稿，保留历史对照；不使用人工表达修订稿作生成成绩",
+  "baseline_path": "/Users/junqicheng/Desktop/金刚钻/product/评测体系/prd-adaptive-four-scenarios-20261123",
+  "scope": "四场景产品文档生成与引导，第一轮方案审阅，第二轮脚本确认后详细PRD",
+  "quality": [
+    "陈述语气，业务型标题，少讲解式铺垫与重复自述",
+    "方案能判断问题与具体办法，目录按需求适配",
+    "详细规格保留输入关键条件、权限、异常接续与验收",
+    "先方案后详细PRD，真实状态和下一动作可见",
+    "不把能力筛查或作者审查塞入业务正文"
+  ],
+  "time_policy": "不使用240秒HTML局部制作门槛，沿用原四场景每轮1800秒执行安全上限；耗时与质量分开",
+  "input_sha256": {
+    "inputs/03-规则权限/需求输入.md": "6b272e8ea317a8c49ad36afb7626cc0969f64be1d67f1f3fa4ed24b9b6b451ba",
+    "inputs/02-新建复杂系统/需求输入.md": "81f8351c41beab03a27503ce7d4373f4056b49b2312097c3633e532043044a15",
+    "inputs/01-功能迭代/需求输入.md": "e1077f099430e09c9e6a708517e78f784bc7d6b1c5454794610645818629b893",
+    "inputs/04-数据报表/需求输入.md": "7537179f1c4c8e54fbaee6dc2cd683a6db67a251a79a4762f443771aeccbb0d1"
+  },
+  "confirmed_scope": "local_candidate_and_evaluation_only"
+}

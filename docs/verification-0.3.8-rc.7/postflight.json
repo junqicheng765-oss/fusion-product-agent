@@ -1,0 +1,25 @@
+{
+  "candidate_zip_sha256": "766105414c7b844bcb51e07cc919e1c88ddc5f05dc31fbea3edd4bf6640c420c",
+  "candidate_unchanged": true,
+  "frozen_skills_and_inputs_unchanged": true,
+  "previous_rc6_evidence_file_count": 2825,
+  "previous_rc6_all_sealed_files_unchanged": true,
+  "previous_rc6_seal_sha256": "d73a0f98095d71b7186d9f80c43375796033279c7d781b024a40710b3fb5bfa7",
+  "original_assessments_unchanged_after_seal": true,
+  "review_packets_unchanged": true,
+  "rubric_same_as_rc6": true,
+  "review_prompt_same_as_rc6": true,
+  "source_git_after": {
+    "head": "46deea3128b4a93003c180d02181d87727a05fb6\n",
+    "branch": "junqi/flow-scope-038-rc1\n",
+    "status": " M CHANGELOG.md\n M README.md\n M docs/workflow.md\n M package/.codex-plugin/plugin.json\n M package/README.md\n M package/design-source.json\n M package/figma-source.json\n M package/manifest.json\n M package/scripts/install.py\n M package/skills/fusion-design-core/SKILL.md\n M package/skills/fusion-design-core/methods-close.md\n M package/skills/fusion-design-core/methods-style-engine.md\n M package/skills/fusion-design-core/methods-ui.md\n M package/skills/fusion-design-core/templates.md\n M package/skills/fusion-design-core/workflow-product-interface.md\n M package/skills/fusion-figma-workflow/SKILL.md\n M package/skills/fusion-figma-workflow/references/design-to-demo.md\n M package/skills/fusion-figma-workflow/references/figma-execution.md\n M package/skills/fusion-figma-workflow/references/task-package.md\n M package/skills/fusion-product-agent/SKILL.md\n M package/skills/fusion-product-agent/assets/current-state.md\n M package/skills/fusion-product-agent/assets/design-task.md\n M package/skills/fusion-product-agent/assets/handoff.md\n M package/skills/fusion-product-agent/assets/interface-copy.md\n M package/skills/fusion-product-agent/assets/product-definition.md\n M package/skills/fusion-product-agent/references/copy-quality.md\n M package/skills/fusion-product-agent/references/design-and-demo.md\n M package/skills/fusion-product-agent/references/product-copy.md\n M package/skills/fusion-product-agent/references/product-method.md\n M package/skills/fusion-product-agent/references/progress-navigation.md\n M package/skills/fusion-product-agent/references/review-and-handoff.md\n M package/skills/fusion-product-agent/references/technical-handoff.md\n M package/skills/fusion-product-agent/references/work-contract.md\n M tools/local_refinement_adapter.py\n M tools/overlays/design-core-consolidation/metadata.json\n M tools/overlays/design-core-consolidation/patches/SKILL.md.patch\n M tools/overlays/design-core-consolidation/patches/workflow-product-interface.md.patch\n M tools/overlays/pr2/metadata.json\n M tools/test_design_core_consolidation.py\n?? docs/prd-review-flow-20261123.md\n?? docs/rc3-interface-copy-restraint-0.3.8.md\n?? docs/rc4-local-interface-closure-0.3.8.md\n?? docs/rc5-local-edit-operation-0.3.8.md\n?? docs/verification-0.3.8-rc.3/\n?? docs/verification-0.3.8-rc.4/\n?? docs/verification-0.3.8-rc.5/\n?? docs/verification-0.3.8-rc.6/\n?? docs/verification-0.3.8-rc.7/\n?? downloads/fusion-product-agent-v0.3.8-rc.3.zip\n?? downloads/fusion-product-agent-v0.3.8-rc.3.zip.sha256\n?? downloads/fusion-product-agent-v0.3.8-rc.4.zip\n?? downloads/fusion-product-agent-v0.3.8-rc.4.zip.sha256\n?? downloads/fusion-product-agent-v0.3.8-rc.5.zip\n?? downloads/fusion-product-agent-v0.3.8-rc.5.zip.sha256\n?? downloads/fusion-product-agent-v0.3.8-rc.6.zip\n?? downloads/fusion-product-agent-v0.3.8-rc.6.zip.sha256\n?? downloads/fusion-product-agent-v0.3.8-rc.7.zip\n?? downloads/fusion-product-agent-v0.3.8-rc.7.zip.sha256\n?? package/skills/fusion-product-agent/assets/product-proposal.md\n?? package/skills/fusion-product-agent/references/prd-delivery.md\n?? tools/overlays/design-core-consolidation/patches/skills/\n"
+  },
+  "source_git_metadata_equal_to_before": true,
+  "source_changes_made_by_evaluation": false,
+  "no_install_publish_git_write_or_external_notification_by_evaluation": true,
+  "production_calls": 4,
+  "review_calls": 4,
+  "production_retries": 0,
+  "judge_retries": 0,
+  "observation_does_not_modify_subject_files": true
+}

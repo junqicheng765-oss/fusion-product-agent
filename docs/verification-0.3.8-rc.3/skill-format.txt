@@ -1,0 +1,3 @@
+fusion-product-agent: Skill is valid!
+fusion-design-core: Skill is valid!
+fusion-figma-workflow: Skill is valid!

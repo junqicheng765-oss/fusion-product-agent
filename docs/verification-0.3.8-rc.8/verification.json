@@ -1,0 +1,39 @@
+{
+  "structure": {
+    "structural_check_passed": true,
+    "errors": [],
+    "files": 505,
+    "discoverable_skills": 4,
+    "logical_skill_references": 107,
+    "bundled_knowledge_files": 84,
+    "capability_definitions": 48,
+    "limits": "Checks structure, local reference closure and byte integrity; does not prove product quality or host runtime discovery."
+  },
+  "install_checks": {
+    "passed": true,
+    "count": 28,
+    "command": "/opt/homebrew/bin/python3.12 package/scripts/test_package.py"
+  },
+  "reproducible_import_checks": {
+    "passed": true,
+    "count": 7
+  },
+  "cross_skill_reference_tests": {
+    "passed": true,
+    "count": 4
+  },
+  "skill_format": {
+    "passed": true,
+    "skill": "fusion-product-agent"
+  },
+  "diff_whitespace": {
+    "passed": true
+  },
+  "entry_bytes": {
+    "fusion-product-agent": 11991,
+    "fusion-design-core": 11777
+  },
+  "reader_default_bytes": 12000,
+  "real_behavior_evaluation": "not_run",
+  "native_question_and_figma_runtime": "not_run"
+}

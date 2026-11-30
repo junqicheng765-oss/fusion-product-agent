@@ -1,22 +1,50 @@
-# 融合产品锤 0.3.6-rc.15 · 本地修复候选
+# v0.3.8-rc.11 · 产品目标与效果观测
 
-2026-11-10：以已发布 rc.12.pr4 为底座，保留 PR4 设计能力；修订请求发送/核对对象、当前业务状态与文案/动作/去向一致性，以及刷新返回焦点验证。关键语义变化原因可见，恢复通道从草稿起要求依据。当前为未发布、未安装的本地候选；检查性质与边界见 VALIDATION.md。以下保留各版沿革，按其对应日期和版本理解。
+2026-11-25。本地候选基于 rc.10，在产品方案中简写目标对应的观察项、来源与判断，详细PRD按需展开。B端优先复用业务记录，C端按目标补关键行为与适用漏斗，局部复用或说明不新增。产品负责业务语义，技术实现，QA核验；沿用既有阶段和确认。
 
-本机整合版 0.3.6-rc.11.pr4
+执行方法见[效果观测](skills/fusion-product-agent/references/effect-observation.md)，由产品方法、方案/PRD及交接入口承接。
 
-本机整合版 `0.3.6-rc.12.pr4`，2026-11-09：保留 rc.11 修复及 GitHub main `8d98954` 的 PR #4 更新，再三方合入本地 rc.12 的六份运行时文档修复（键盘/焦点验收、受阻时候选文案准备及真实工具证据边界）。本次已安装到本机；未提交 GitHub 或创建 Release。下方历史记录按原版本理解。
+# v0.3.8-rc.10 · 本地流程修复与 GitLab 资源优化合并
 
+2026-11-24。本候选合并本地 rc.9 的产品方案/详细 PRD 分工、执行导航和新视觉首稿闭环，以及 GitLab main 的资源按需读取。参考图、预设、组件和检索数据继续按固定提交从 GitLab 下载，校验后缓存。
 
-2026-11-09：本目录为 rc.7 基线叠加 GitHub PR #4 的源码增量，含 106 张可检索视觉参考；仓库历史 rc.7 ZIP 不含这次增量。当前来源与检查以本目录清单及 VALIDATION.md 为准，未创建新的正式 Release。
+程序检查与既有行为测评分开记录：rc.9 的全新 Figma 首稿尚未覆盖；本次合并不将它记作通过。
 
+# v0.3.8-rc.6 · 设计资源由 GitLab 按需读取
 
-rc.7 整合候选另含已批准的设计流程修订；设计目录按主成果、工作环节与专项子任务组织，方法和资源保留。产品界面与网站已细化各环节的方法、资源和自审，其他主流程及专项细则尚未全部补齐。本候选与已发布 0.3.4 安装包分开，具体范围与重新导入注意事项见 [来源说明](SOURCE-MAP.md)。
+保留本地 rc.5 修复；参考图片、预设、组件和检索数据迁入独立资源分支，主包保留方法、核心工具及小型索引。目录检索离线完成，使用所选资源时才下载、校验并缓存。私有 GitLab 自动复用现有 HTTPS 凭据。
 
-**Demo统一定义**：[正式产品的本地前端交付](skills/fusion-product-agent/references/formal-design-delivery.md)，约定范围内的界面、交互、文案与目标生产规格一致；本地数据/受控返回只替代服务接入，不能以Demo名义降低体验标准。
+> 本地候选 v0.3.8-rc.5：局部编辑同一路径使用一次文件操作，避免无效补丁返工；检查、状态及交付要求沿用。
 
-本轮修复第002项：[正式设计交付](skills/fusion-product-agent/references/formal-design-delivery.md)区分探索、主稿与按稿还原，正式页面面向实际用户；保留第001项文案审查可见性。
+> 本地候选 v0.3.8-rc.9：新视觉首稿串联参考观察、视觉转译、实发任务与实屏自审，质量成立后再交人选择。
 
-2026-11-07整合候选，基于正式v0.3.4；经GitHub主分支提供，并已在维护者本机安装试用，未并入独立的v0.3.5-rc.1一致性检查候选。产品领域研究、需求与规则、复杂状态、业务验收和交接沿用融合锤子；设计判断采用同事分支的专家模块；原有Figma执行流程独立随包提供，不再运行旧设计判断方法。GitHub主分支及候选ZIP提供rc.7；最新正式Release仍为v0.3.4。
+# v0.3.8-rc.4 · 已有界面的局部修改与检查交付
+
+明确现有主稿局部执行路径，复用有效准备，连续完成同版修改、实际检查、状态记录和成果交接；不放宽质量及权限要求。
+
+# v0.3.8-rc.3 · 界面表达约束贯穿生成与验收
+
+2026-11-21：在 rc.2 整合基础上，将布局优先表达写入产品、设计、Figma三个入口及子Agent配置；通过文案基线和设计/技术任务传递到生成、精修、Demo还原及实屏验收。保留必要信息与协作引导，沿用现有阶段和确认方式。本地候选，说明见仓库本轮调整记录。
+
+# v0.3.8-rc.2 · 上下文、连续反馈与流程范围整合候选
+
+2026-11-20：整合 GitLab MR !2 的上下文确认、问题决策授权与连续反馈，保留本地范围变更、跨阶段依赖和插入任务恢复修复。四项 Skill 同包交付。合并来源和验证边界见下述整合说明；上一轮独立测评只对应 GitLab 原版本，不转记为本整合版成绩。
+
+# v0.3.7-rc.3 · 本地整合候选
+
+2026-11-19：设计核心统一，移除两项辅助Skill独立入口；按当前动作加载规则、同任务已读复用、主体成果分段保存与及时交付。继承rc.2设计/Figma及阶段出口修改。尚未真实模型复测，不据包检查宣称设计质量或执行效率已通过；本轮不发布或安装。
+
+# 融合产品锤
+
+载体未定的设计准备先保存实际候选与必要问题，不提前宣称正式文案或设计就绪；该分支独立复评四项必须项全部达到。包含产品主线、产品领域能力校验、专业设计、界面文案和 Figma 执行工作流，帮助使用者从业务想法形成需求、边界、界面体验及研发交接材料。
+
+本版承接 rc.2 有效产品与设计/Figma规则。所有界面制作先执行[设计准备](skills/fusion-product-agent/references/design-preparation.md)，核对现状资产、正式主稿要求、路线、目标与执行条件；复用已有有效决定和配置。选定 Figma 后完成主稿，再按同版设计还原本地体验。
+
+文案、设计与实屏检查采用同一[布局优先表达标准](skills/fusion-product-agent/references/copy-quality.md#布局优先表达)：删除没有新增信息价值的辅助文字，允许说明位为空，保留必要状态、风险、恢复及无障碍信息，审查结果和关键修改可见。
+
+**Demo定义**：[正式产品的本地前端交付](skills/fusion-product-agent/references/formal-design-delivery.md)，约定范围内的界面、交互和文案与目标生产规格一致；本地数据或受控返回替代服务接入，不降低前端交付标准。
+
+安装与完整性、验证边界见[VALIDATION.md](VALIDATION.md)。历史版本形成状态保留在仓库更新日志及对应版本说明中，不作为本版当前安装或发布状态。
 
 ## 产品主线与设计环节
 
@@ -24,9 +52,8 @@ rc.7 整合候选另含已批准的设计流程修订；设计目录按主成果
 
 - [fusion-product-agent](skills/fusion-product-agent/SKILL.md)：产品主线，提供目标、领域依据、规则、范围与验收预期；接回设计结果，核对业务与版本。
 - [fusion-design-core](skills/fusion-design-core/SKILL.md)：设计主责，负责设计研究、竞品、信息架构、流程/交互、风格、组件/素材、提示词与QA0终审。
-- [fusion-design-ui-ux-pro-max](skills/fusion-design-ui-ux-pro-max/SKILL.md)：按设计任务检索UI/UX方法与实现建议。
 - [fusion-figma-workflow](skills/fusion-figma-workflow/SKILL.md)：初始化与复用、工具/文件权限、生成/精修、真实画布证据、Dev Mode到Demo还原及文案/交互复核。
-- [fusion-design-impeccable](skills/fusion-design-impeccable/SKILL.md)：按需制作、审视和精修；服务设计主流程，不另立产品规则或覆盖QA0。
+- [tiexin-doc](skills/tiexin-doc/SKILL.md)：Toca 文档、在线 Sheet 和登录恢复能力；在产品主线收到明确反馈指令时承接查重、写入及回读。
 
 旧设计判断方法已撤换；原有Figma配置、目标绑定、生成/精修、Dev Mode还原和专项复核由同包执行模块承接。产品能力模型保留原文，作为产品判断依据；它不与新设计模块争夺设计执行权。详见[替换范围与来源](SOURCE-MAP.md)。
 
@@ -34,7 +61,9 @@ rc.7 整合候选另含已批准的设计流程修订；设计目录按主成果
 
 每次成果、修订或提问的最终回复首行按[流程位置展示](skills/fusion-product-agent/references/progress-navigation.md)显示产品六阶段位置，设计中附设计四步骤位置及真实状态；结尾说明下一项产物、责任方或用户动作。导航不增加审批，位置从当前项目状态恢复。
 
-想法与目标 → 产品目标/范围校准 → 领域需求、规则/边界/场景与方案 → [设计交接](skills/fusion-product-agent/references/design-and-demo.md) → 设计研究/交互推导 → [独立文案步骤](skills/fusion-product-agent/references/product-copy.md)与[界面文案基线](skills/fusion-product-agent/assets/interface-copy.md) → 专业设计制作与QA0 → 产品核对业务/版本 → PRD、验收与下游交接。
+想法与目标 → 产品目标/范围校准 → 领域需求、规则/边界/场景 → 产品方案稿 → 人审阅与调整 → [设计交接](skills/fusion-product-agent/references/design-and-demo.md) → 设计研究/交互推导 → [独立文案步骤](skills/fusion-product-agent/references/product-copy.md)与[界面文案基线](skills/fusion-product-agent/assets/interface-copy.md) → 专业设计制作与QA0 → 产品核对业务/版本 → 独立详细PRD、验收与下游交接。
+
+仅文档任务按“产品方案稿→人审阅与调整→详细PRD”推进。两份材料分别服务人的方案判断和下游的规格使用；最终回复显式展示实际状态、审阅动作及后续产出。只做方案则按约定终点结束，并说明详细PRD尚未生成；已有有效决定直接复用。详见[方案审阅与详细PRD](skills/fusion-product-agent/references/prd-delivery.md)。
 
 产品启动条件成立后，0到1设计按同事入口先完成并汇报研究、竞品、流程和具体交互，再原生提问确认风格等事项，随后调组件、主题、字体与真实素材制作；风格问答不能替代产品意图校准。存量延展和按正式稿还原走设计模块对应分流。不是所有任务都重新走0到1。
 
@@ -51,7 +80,7 @@ python3 scripts/install.py --project /absolute/path/to/project --mode skill --dr
 python3 scripts/install.py --project /absolute/path/to/project --mode skill
 ```
 
-五项Skill完整复制到项目`.agents/skills/`，新会话使用`$fusion-product-agent`。
+四项Skill完整复制到项目`.agents/skills/`，新会话使用`$fusion-product-agent`。
 
 项目级Subagent：
 
@@ -60,17 +89,17 @@ python3 scripts/install.py --project /absolute/path/to/project --mode agent --dr
 python3 scripts/install.py --project /absolute/path/to/project --mode agent
 ```
 
-五份完整资源复制到项目`.codex/resources/`，注册一个产品主Subagent。子Agent按相邻路径读取设计模块，不注册第二套项目Skill，也不自动启动额外Agent。主任务统一向用户提问。
+四份完整资源复制到项目`.codex/resources/`，注册一个产品主Subagent。子Agent按相邻路径读取设计与文档模块，不注册第二套项目Skill，也不自动启动额外Agent。主任务统一向用户提问。
 
 两种安装方式互斥；任一同名资源已存在时拒绝整个安装，不覆盖本地定制；复制中途失败撤回本次资源。安装记录包含所有资源路径与摘要。既有项目配置保持原样，无配置时按原安装器规则写入最小Agent配置；不改全局设置。
 
-包内插件元数据同时指向五项Skill和IconScout MCP声明。项目安装器仅复制规则/资源，不修改宿主MCP配置。首次安装后新会话加载；文件存在不代表运行已验证。
+包内插件元数据同时指向四项Skill和IconScout MCP声明。项目安装器仅复制规则/资源，不修改宿主MCP配置。`tiexin-doc` 自带幂等 CLI 安装与认证恢复方法，但本反馈流程默认运行依赖可用，只在实际缺少 Toca 登录时发起一次登录。首次安装后新会话加载；文件存在不代表运行已验证。
 
 ## 工具条件
 
 自带方法、组件配方、主题/字体数据、真实素材处理和检查脚本，不提供Figma、Computer Use、浏览器、生图服务账号或付费素材权限。按[工具接入](skills/fusion-product-agent/references/figma-adapter.md)检查；已有有效配置复用，不乱建Figma文件。
 
-当前源码另随设计 Skill 收录 [全局视觉参考库](skills/fusion-design-core/visual-reference-library/README.md)：106 张非 UI 图片、跨成果多维标签与可移植检索 CLI，图片本身随安装分发。完整 UI 参考按任务在线搜索，不进入图包。目录用于筛选，AI 结合任务、设计质量及近期实际作品确定侧重，不逐类尝试全部风格；库图原作日期未知时不冒称流行或最新。该源码增量尚不属于历史 0.3.4 Release 附件。
+当前源码另随设计 Skill 收录 [全局视觉参考库](skills/fusion-design-core/visual-reference-library/README.md)：106 张非 UI 图片、跨成果多维标签与可移植检索 CLI，图片本身随安装分发。完整 UI 参考按任务在线搜索，不进入图包。目录用于筛选，AI 结合任务、设计质量及近期实际作品确定侧重，不逐类尝试全部风格；库图原作日期未知时不冒称流行或最新。本版安装包包含该参考库及其来源登记。
 
 安装/校验/交付引用辅助脚本使用Python 3.9+标准库；设计脚本依功能还可能依赖Node、Playwright、Pillow、网络或宿主工具，不应沿用旧包“所有脚本只需标准库”的描述。具体见各脚本帮助与实际环境。
 
@@ -83,6 +112,6 @@ python3 scripts/test_package.py
 
 校验范围见[验证说明](VALIDATION.md)。安装清单`.codex/fusion-product-agent-install.json`包含`resources`及每份资源的摘要；卸载或升级要检查这些资源是否被本地修改，保留项目产物与定制，不整体删除`.agents`或`.codex`。旧版本仍用旧记录处理。
 
-专业设计来源固定为同事分支`6dcc771`，见[设计来源清单](design-source.json)；原JQ 1.1.5的Figma执行层及本地适配见[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。脚本、组件和素材未删改。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
+专业设计来源固定为同事分支`6dcc771`，见[设计来源清单](design-source.json)；原JQ 1.1.5的Figma执行层及本地适配见[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。设计核心原有脚本、组件和素材保留；两个辅助包已移除，仅择要保留图表数据，详见来源清单。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
 
 文案编写、审查和实屏复核统一使用[界面文案质量标准](skills/fusion-product-agent/references/copy-quality.md)：四组标准与模型相关能力要求合并，文案基线记录适用性、依据和后续验证要求，不逐句重复全模型检查。

@@ -46,7 +46,7 @@ class ProductStageAdapterTests(unittest.TestCase):
                 current = (ROOT / 'package' / DESIGN / name).read_bytes()
                 self.assertEqual(refine(current, DESIGN + name), current)
 
-    def test_all_434_designer_resources_reproduce_current_bytes(self):
+    def test_pinned_snapshot_preserves_core_and_retires_auxiliary_runtime(self):
         prefixes = tuple(PREFIX + 'skills/' + name + '/' for name in
                          ('fusion-design-core', 'fusion-design-impeccable', 'fusion-design-ui-ux-pro-max'))
         with ZipFile(BASELINE) as archive:
@@ -56,18 +56,29 @@ class ProductStageAdapterTests(unittest.TestCase):
                 relative = name.removeprefix(PREFIX)
                 raw = archive.read(name)
                 path = Path(relative)
+                if not relative.startswith(DESIGN):
+                    self.assertFalse((ROOT / 'package' / relative).exists())
+                    continue
                 with self.subTest(path=relative):
                     baseline = (adapt_product_stage(raw.decode(), path.name).encode()
                                 if path.suffix in ('.md', '.yaml', '.yml') else raw)
-                    self.assertEqual(refine(baseline, relative), (ROOT / 'package' / relative).read_bytes())
+                    external = {record['destination']: record for record in inventory()['external_resources']['files']}
+                    if relative in external:
+                        self.assertFalse((ROOT / 'package' / relative).exists())
+                        self.assertEqual(hashlib.sha256(refine(baseline, relative)).hexdigest(), external[relative]['sha256'])
+                    else:
+                        self.assertEqual(refine(baseline, relative), (ROOT / 'package' / relative).read_bytes())
 
     def test_refinements_reject_unknown_input_and_extensions_are_explicit(self):
         meta = inventory()
         for relative in meta['files']:
+            if not (ROOT / 'package' / relative).exists():
+                self.assertTrue(relative.startswith(('skills/fusion-design-impeccable/', 'skills/fusion-design-ui-ux-pro-max/')))
+                continue
             with self.subTest(path=relative):
                 current = (ROOT / 'package' / relative).read_bytes()
                 self.assertEqual(refine(current, relative), current)
-                with self.assertRaisesRegex(ValueError, 'Unknown refinement input'):
+                with self.assertRaisesRegex(ValueError, 'Unknown (refinement|consolidation) input'):
                     refine(current + b'\nUnknown edit\n', relative)
         source = json.loads((ROOT / 'package/design-source.json').read_text())
         declared = {entry['destination'] for entry in source['files'] if entry.get('origin') == 'local-extension'}
@@ -81,11 +92,13 @@ class ProductStageAdapterTests(unittest.TestCase):
         for skill in ('fusion-design-impeccable', 'fusion-design-ui-ux-pro-max'):
             path = 'skills/' + skill + '/SKILL.md'
             old = self.old_bytes(path).decode('utf-8')
-            current = (ROOT / 'package' / path).read_text()
+            self.assertFalse((ROOT / 'package' / path).exists())
+            current_hash = inventory()['files'][path]['sha256']
             localized = adapt_resources(old, 'SKILL.md')
             self.assertEqual(adapt_resources(localized, 'SKILL.md'), localized)
-            self.assertEqual(refine(localized.encode(), path).decode(), current)
-            self.assertEqual(refine(current.encode(), path).decode(), current)
+            replay = refine(localized.encode(), path)
+            self.assertEqual(hashlib.sha256(replay).hexdigest(), current_hash)
+            self.assertEqual(refine(replay, path), replay)
             with self.assertRaisesRegex(ValueError, 'Unknown translation input'):
                 adapt_resources(old + '\nUpstream method changed.\n', 'SKILL.md')
 
@@ -94,8 +107,9 @@ class ProductStageAdapterTests(unittest.TestCase):
         source = json.loads((ROOT / 'package/design-source.json').read_text())
         records = {entry['destination']: entry for entry in source['files']
                    if entry.get('origin') == 'bundled-visual-reference'}
-        self.assertEqual(len(resources), 109)
-        self.assertEqual(len([name for name, _, _ in resources if name.endswith('.webp')]), 106)
+        self.assertEqual(len(resources), 3)
+        self.assertFalse(any(name.endswith('.webp') for name, _, _ in resources))
+        self.assertEqual(len(source['external_resources']['files']), 295)
         self.assertEqual({name for name, _, _ in resources}, set(records))
         for name, data, record in resources:
             self.assertEqual(record, records[name])

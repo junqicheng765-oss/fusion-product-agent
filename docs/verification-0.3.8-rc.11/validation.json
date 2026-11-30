@@ -1,0 +1,50 @@
+{
+  "version": "0.3.8-rc.11",
+  "base_commit": "6c7f5f24aac36a677c97c1cc245c0cf52099bba0",
+  "base_version": "0.3.8-rc.10",
+  "checks": {
+    "package_structure": "passed",
+    "skill_frontmatter": "passed",
+    "cross_skill_reference_tests": 4,
+    "context_reader_tests": 9,
+    "installation_and_failure_checks": 28,
+    "diff_whitespace": "passed"
+  },
+  "entry_read": {
+    "default_budget": 12000,
+    "bytes": 11994,
+    "status": "ok",
+    "complete_bytes_match": true
+  },
+  "protected_files_unchanged_from_rc10": 151,
+  "protected_prefixes": [
+    "skills/fusion-design-core/",
+    "skills/fusion-figma-workflow/",
+    "skills/fusion-product-agent/knowledge/"
+  ],
+  "changed_package_files": [
+    ".codex-plugin/plugin.json",
+    "README.md",
+    "manifest.json",
+    "skills/fusion-product-agent/SKILL.md",
+    "skills/fusion-product-agent/assets/handoff.md",
+    "skills/fusion-product-agent/assets/product-definition.md",
+    "skills/fusion-product-agent/assets/product-proposal.md",
+    "skills/fusion-product-agent/references/prd-delivery.md",
+    "skills/fusion-product-agent/references/product-method.md",
+    "skills/fusion-product-agent/references/review-and-handoff.md"
+  ],
+  "added_package_files": [
+    "skills/fusion-product-agent/references/effect-observation.md"
+  ],
+  "removed_package_files": [],
+  "archive": {
+    "name": "fusion-product-agent-v0.3.8-rc.11.zip",
+    "sha256": "7b0fc040ff393d63031e9bc47f8d6a41d29754f20f477435fa9e42451fc0d164",
+    "bytes": 1314971,
+    "files": 217,
+    "source_bytes_match": true
+  },
+  "examples": "Five authored synthetic examples; not independent model behavior or production instrumentation validation.",
+  "publication": "Local candidate only; not committed, pushed or installed in this iteration."
+}
