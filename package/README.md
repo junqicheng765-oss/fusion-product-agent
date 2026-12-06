@@ -1,3 +1,7 @@
+# v0.3.8-rc.14 · 入口与参考瘦身及预算版本校验
+
+2026-12-06。压缩主入口与设计入口满足 12KB 默认读取预算（`fusion-product-agent` 12,459→10,471 B，`fusion-design-core` 11,984→8,658 B，并同步更新 overlay 补丁链）；对 15 份核心参考文档按单一权威源去重瘦身（`references/` 总量 255,949→160,283 B，26/26 文件全部纳入 12KB 单次读取预算）；统一版本标识并在 `validate_package.py` 增加入口字节数与 frontmatter 版本一致性校验。
+
 # v0.3.8-rc.13 · 产品方案审阅与设计阶段衔接
 
 2026-11-29。明确必答异步问题的等待与续接，在产品第 3 阶段展示具体方案及取舍并衔接设计准备，视觉方向样张与正式页面制作按实际决定推进。详见[导航](skills/fusion-product-agent/references/progress-navigation.md)与[方案审阅](skills/fusion-product-agent/references/prd-delivery.md)。
