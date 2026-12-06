@@ -1,8 +1,14 @@
+# v0.3.8-rc.16 · 能力速查卡、设计层瘦身、overlay 退役与读回加固
+
+2026-12-06。新增 48 项能力速查卡实现单次读筛查，正式退役 3 层历史 overlay 重放链与最后 2 个基准 ZIP，压缩 Figma 入口至 12 KB 内并对 6 份超大设计文档瘦身 `-72.7%`，补强边界展开读回与文案叠加表达；隔离 G1 独立盲评全 `MET PASS`。
+
+[更新与安装](docs/release-0.3.8-rc.16.md) · [分发包](downloads/fusion-product-agent-v0.3.8-rc.16.zip) · [归档说明](downloads/README.md)
+
 # v0.3.8-rc.15 · 交付脚本硬校验与分发包瘦身
 
 2026-12-06。扩展 `check_delivery.py` 的两段式 PRD 门禁、`COPY-*` 基线覆盖与正式 Demo 演示词静态硬校验；清理主干历史 ZIP（仅保留最新包与回归基准包），历史版本改由标签/提交直链取回。
 
-[更新与安装](docs/release-0.3.8-rc.15.md) · [分发包](downloads/fusion-product-agent-v0.3.8-rc.15.zip) · [归档说明](downloads/README.md)
+[更新与安装](docs/release-0.3.8-rc.15.md) · [分发包](https://git.17usoft.com/matrix-expert/product/raw/v0.3.8-rc.15/downloads/fusion-product-agent-v0.3.8-rc.15.zip) · [归档说明](downloads/README.md)
 
 # v0.3.8-rc.14 · 入口与参考瘦身及预算版本校验
 
@@ -160,7 +166,7 @@ codex plugin add fusion-product-agent@fusion-product-agent
 
 ## 更新与使用条件
 
-当前公司仓库发布版本为 **v0.3.8-rc.15**。本版扩展交付检查脚本的确定性门禁（两段式 PRD 确认、`COPY-*` 基线覆盖与 Demo 演示词扫描）并清理仓库主干历史分发包。更新范围、安装包及验证边界见[本版发布说明](docs/release-0.3.8-rc.15.md)。
+当前公司仓库发布版本为 **v0.3.8-rc.16**。本版新增 48 项能力速查卡、退役历史 overlay 重放链、压缩 Figma 入口与 6 份设计大文档，并加固叠加表达与展开读回规则（G1 独立盲评全 `MET PASS`）。更新范围、安装包及验证边界见[本版发布说明](docs/release-0.3.8-rc.16.md)。
 
 市场来源已是本仓库时，执行：
 

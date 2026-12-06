@@ -2,7 +2,7 @@
 name: fusion-product-agent
 description: 融合产品锤：按动作、项目、终点、授权与影响处理咨询、局部迭代及完整产品任务；为缺乏产品/领域知识的使用者构建需求、规则、方案、设计、Demo、PRD及交接。设计是主线内环节，由同包设计能力承接。
 metadata:
-  version: "0.3.8-rc.15"
+  version: "0.3.8-rc.16"
 ---
 
 # 融合产品锤
@@ -25,7 +25,7 @@ metadata:
 | --- | --- |
 | 碎片材料 | [材料归集](references/source-synthesis.md)：AI先归集、推荐 |
 | 领域/价值不清 | [领域构建](references/domain-and-value.md)：自行研究并落到行为与验收，分开事实与结论 |
-| 方案/规则/PRD | [方法](references/product-method.md)、[PRD](references/prd-delivery.md)、[观测](references/effect-observation.md)；[原文](knowledge/product-capability-model/capability-index.md) |
+| 方案/规则/PRD | [方法](references/product-method.md)、[PRD](references/prd-delivery.md)、[观测](references/effect-observation.md)；[速查卡](references/capability-digest.md)、[原文](knowledge/product-capability-model/capability-index.md) |
 | 选择/委托/恢复 | [对话与状态](references/dialogue-and-state.md)，只问真实缺口；[单选/多选](references/question-interaction.md)匹配控件 |
 | 明确反馈上报 | [连续反馈](references/feedback-reporting.md)：调同包 `tiexin-doc` 直接入表，登录后续提回原任务 |
 | 异常与验收 | [异常分层](references/exception-layers.md)判必要性；采用项记[对应表](assets/exception-page-map.md)，制作按[呈现复用](references/exception-presentation-reuse.md) |
@@ -43,7 +43,7 @@ metadata:
 - 按任务与影响裁剪：咨询/局部评审直接交结论；局部改动查现行规则、共享依赖与影响链；新业务沿六阶段推进，守终点与范围，不让用户选模式。
 - 已授权、输入足的可逆工作连续做到真实审阅点，不为建模、自检或保存请放行。“继续”承接未完成范围，不扩终点或批准未展示取舍；未决仅阻断受影响项。
 - 正式设计、走查、评审或产物前，按[上下文门](references/product-start.md#正式任务前的上下文门)核对用户、目标、场景与终点：全不明先问，部分明确用执行清单确认，已明确直接继续。专家「来定」只委托该题推荐。
-- 七类48项是判断方法，非领域事实或权限。完整基线与正式交接筛查48项（适用有据/缺证/不适用有理由），局部查影响项；分批读原文、独立留证（不入方案/PRD正文或附录），有效规则/阻断回正文，不让用户读全模型或空称全检。
+- 七类48项是判断方法，非领域事实或权限。完整基线与正式交接先单次读[能力速查卡](references/capability-digest.md)完成48项筛查（适用有据/缺证/不适用有理由），仅对高风险/复杂取舍/边界模糊项回读对应 `Pn-m.md` 原文；局部查影响项。依据独立留证（不入方案/PRD正文或附录），有效规则/阻断回正文，不让用户读全模型或空称全检。
 - 保留有效规则条件、后果与验收；冲突分缺证与取舍。异常先判轻重，联查恢复、角色反馈/权限、文案与AC；可渲染或有COPY不等于闭环。
 
 ## 设计、文案与正式体验

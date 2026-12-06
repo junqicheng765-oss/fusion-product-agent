@@ -35,7 +35,7 @@
 
 ## 专业模型按问题取用
 
-唯一模型参考为[能力索引](../knowledge/product-capability-model/capability-index.md)（归属判别见[维度边界](../knowledge/product-capability-model/standards/dimension-boundaries.md)），七类视角按当前问题只读相关二级定义：
+先单次读[能力速查卡](capability-digest.md)做全览或适用性筛查，仅对高风险、复杂取舍或边界模糊项回查[能力索引](../knowledge/product-capability-model/capability-index.md)及对应 `Pn-m.md` 原文（归属判别见[维度边界](../knowledge/product-capability-model/standards/dimension-boundaries.md)），七类视角按当前问题定位相关二级定义：
 
 | 当前问题 | 主要回查 |
 | --- | --- |

@@ -1,3 +1,7 @@
+# v0.3.8-rc.16 · 能力速查卡、设计层瘦身、overlay 退役与读回加固
+
+2026-12-06。新增 48 项[能力速查卡](skills/fusion-product-agent/references/capability-digest.md)实现单次读筛查（不改 `knowledge/` 原文），正式退役历史 overlay 重放链转为本仓一手源码，将 `fusion-figma-workflow/SKILL.md` 压进 12KB 默认预算并精简 6 份超大设计方法文档（`-72.7%`），同时补强《检查记录》展开完整 `COPY` 句子读回与“主句+已知事实限定语”叠加表达。
+
 # v0.3.8-rc.15 · 交付脚本硬校验与分发包瘦身
 
 2026-12-06。扩展 `check_delivery.py` 的确定性静态门禁，向后兼容既有最小清单，新增两段式 PRD 确认门禁（`proposal` 未确认禁报 `prd` 完成）、`COPY-*` ID 基线孤儿/未覆盖检测，以及正式 Demo 演示词/占位符扫描（更新 [delivery.example.json](skills/fusion-product-agent/assets/delivery.example.json) 与包测试回归）；清理仓库主干历史 ZIP 并保留回归基准包。
@@ -128,6 +132,6 @@ python3 scripts/test_package.py
 
 校验范围见[验证说明](VALIDATION.md)。安装清单`.codex/fusion-product-agent-install.json`包含`resources`及每份资源的摘要；卸载或升级要检查这些资源是否被本地修改，保留项目产物与定制，不整体删除`.agents`或`.codex`。旧版本仍用旧记录处理。
 
-专业设计来源固定为同事分支`6dcc771`，见[设计来源清单](design-source.json)；原JQ 1.1.5的Figma执行层及本地适配见[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。设计核心原有脚本、组件和素材保留；两个辅助包已移除，仅择要保留图表数据，详见来源清单。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
+设计核心最初源自同事分支`6dcc771`，Figma 执行层源自原 JQ 1.1.5，现已作为本仓一手源码持续维护（包内完整度统一由`manifest.json`校验），上游出处与外置素材清单见[设计来源清单](design-source.json)和[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。设计核心原有脚本、组件和素材保留；两个辅助包已移除，仅择要保留图表数据。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
 
 文案编写、审查和实屏复核统一使用[界面文案质量标准](skills/fusion-product-agent/references/copy-quality.md)：四组标准与模型相关能力要求合并，文案基线记录适用性、依据和后续验证要求，不逐句重复全模型检查。
