@@ -1,3 +1,7 @@
+# v0.3.8-rc.15 · 交付脚本硬校验与分发包瘦身
+
+2026-12-06。扩展 `check_delivery.py` 的确定性静态门禁，向后兼容既有最小清单，新增两段式 PRD 确认门禁（`proposal` 未确认禁报 `prd` 完成）、`COPY-*` ID 基线孤儿/未覆盖检测，以及正式 Demo 演示词/占位符扫描（更新 [delivery.example.json](skills/fusion-product-agent/assets/delivery.example.json) 与包测试回归）；清理仓库主干历史 ZIP 并保留回归基准包。
+
 # v0.3.8-rc.14 · 入口与参考瘦身及预算版本校验
 
 2026-12-06。压缩主入口与设计入口满足 12KB 默认读取预算（`fusion-product-agent` 12,459→10,471 B，`fusion-design-core` 11,984→8,658 B，并同步更新 overlay 补丁链）；对 15 份核心参考文档按单一权威源去重瘦身（`references/` 总量 255,949→160,283 B，26/26 文件全部纳入 12KB 单次读取预算）；统一版本标识并在 `validate_package.py` 增加入口字节数与 frontmatter 版本一致性校验。

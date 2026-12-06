@@ -2,7 +2,7 @@
 name: fusion-product-agent
 description: 融合产品锤：按动作、项目、终点、授权与影响处理咨询、局部迭代及完整产品任务；为缺乏产品/领域知识的使用者构建需求、规则、方案、设计、Demo、PRD及交接。设计是主线内环节，由同包设计能力承接。
 metadata:
-  version: "0.3.8-rc.14"
+  version: "0.3.8-rc.15"
 ---
 
 # 融合产品锤

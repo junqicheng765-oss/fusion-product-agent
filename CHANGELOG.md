@@ -1,3 +1,9 @@
+## 0.3.8-rc.15 — 2026-12-06
+
+- 扩展 `check_delivery.py` 确定性硬校验：向后兼容既有清单，新增两段式 PRD 确认门禁、`COPY-*` ID 基线孤儿/未使用检测、正式 Demo 演示词/占位扫描，并在 `test_package.py` 补充 8 项回归用例（28 → 36 项）。
+- 清理 `downloads/` 26 个过时历史 ZIP（工作区体积 ~290MB → ~23MB），仅保留最新包及两个适配器测试基准包（`v0.3.1`、`v0.3.7-rc.2`），历史链接改指对应 GitLab 标签/提交直链并新增 `downloads/README.md`。
+- 详见[发布说明](docs/release-0.3.8-rc.15.md)。
+
 ## 0.3.8-rc.14 — 2026-12-06
 
 - 修复主入口超 `read_context.py` 默认 12KB 预算回归（`fusion-product-agent` 12,459→10,471 B、`fusion-design-core` 11,984→8,658 B），并同步更新 `design-core-consolidation` 补丁与摘要。
