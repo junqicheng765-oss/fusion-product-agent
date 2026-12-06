@@ -8,9 +8,9 @@
   "files": {
     "skills/fusion-design-core/SKILL.md": {
       "baseline_sha256": "72020495cd5fb40f98ec2feae6165ae7878d7df05aca735f19ec7cf3c62568c5",
-      "sha256": "efd943c889e1f6486996a8aae9908d22c52b9d9d20d844ebdf72023e8bb0f58f",
+      "sha256": "acb1c445272e3505b9ccbaaa2870f3966f3ceb5d641adf0b7855452faab21356",
       "patch": "patches/skills/fusion-design-core/SKILL.md.patch",
-      "patch_sha256": "b8eeff21af2990b45bd0022e4894824f3a56ad6d7357cc259cc5ecf3c45752f1"
+      "patch_sha256": "052bcab04e9c486d5695579a1ce59a74c163c767af75bfcdf97aabd13edd98df"
     },
     "skills/fusion-design-core/methods-resource-routing.md": {
       "baseline_sha256": "ecba9dfb6bfb30e159527c83038f8b64bf7fdf8c839e8ab55f67dad14d1522fc",

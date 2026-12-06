@@ -49,6 +49,15 @@ def validate():
     metadata = json.loads((ROOT / '.codex-plugin/plugin.json').read_text(encoding='utf-8'))
     if metadata['name'] != manifest['name'] or metadata['version'] != manifest['version']:
         errors.append('plugin and manifest identities differ')
+    frontmatter = re.match(r'^---\n(.*?)\n---\n', entry, re.DOTALL)
+    version_match = (re.search(r'^\s*version:\s*"?([^"\n]+)"?\s*$', frontmatter.group(1), re.MULTILINE)
+                     if frontmatter else None)
+    if not version_match or version_match.group(1).strip() != manifest['version']:
+        errors.append('main Skill frontmatter version differs from manifest')
+    for entry_name in ('fusion-product-agent', 'fusion-design-core'):
+        size = len((ROOT / 'skills' / entry_name / 'SKILL.md').read_bytes())
+        if size > 12000:
+            errors.append(f'Skill entry exceeds 12000-byte default reader budget: {entry_name} ({size} bytes)')
     locations = {p.parent.name: p.parent for p in skills}
     logical_references = 0
     for p in ROOT.rglob('*.md'):
