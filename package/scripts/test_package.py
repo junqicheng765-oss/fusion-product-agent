@@ -192,6 +192,55 @@ def run():
         (fixture / 'rules.md').write_text('Changed rule, same declared version\n')
         assert not checker.check(data, fixture)['reference_check_passed']
         checks.append('source hash detects changed content despite unchanged declared version')
+        gate_root = base / 'delivery-gates'
+        gate_root.mkdir()
+        (gate_root / 'rules.md').write_text('Rule R1 version 1\n')
+        (gate_root / 'decision.md').write_text('Approved proposal v1\n')
+        (gate_root / 'proposal.md').write_text('# Proposal\nR1\n')
+        (gate_root / 'copy.md').write_text('| COPY-01 | Submit |\n')
+        (gate_root / 'prd.md').write_text('# PRD\nUses COPY-01\n')
+        (gate_root / 'demo.html').write_text('<button>COPY-01 Submit</button>\n')
+        gate_data = {
+            'schema_version': 1,
+            'rules': [{'id': 'R1', 'version': '1', 'status': 'confirmed', 'source': 'rules.md',
+                       'source_sha256': hashlib.sha256((gate_root / 'rules.md').read_bytes()).hexdigest(),
+                       'decision_evidence': 'decision.md'}],
+            'artifacts': [
+                {'id': 'proposal', 'kind': 'proposal', 'required': True, 'status': 'done', 'confirmed': True,
+                 'path': 'proposal.md', 'covers': {'R1': '1'}},
+                {'id': 'copy', 'kind': 'copy_baseline', 'required': True, 'status': 'done', 'require_all_used': True,
+                 'path': 'copy.md', 'covers': {'R1': '1'}},
+                {'id': 'prd', 'kind': 'prd', 'required': True, 'status': 'done', 'proposal_confirmed': True,
+                 'proposal_decision_evidence': 'decision.md', 'path': 'prd.md', 'covers': {'R1': '1'}},
+                {'id': 'demo', 'kind': 'demo', 'required': True, 'status': 'done',
+                 'path': 'demo.html', 'covers': {'R1': '1'}},
+            ],
+        }
+        assert checker.check(gate_data, gate_root)['reference_check_passed']
+        checks.append('valid two-stage PRD, COPY baseline coverage and clean Demo pass')
+        g = copy.deepcopy(gate_data); g['artifacts'][0]['confirmed'] = False
+        assert not checker.check(g, gate_root)['reference_check_passed']
+        checks.append('rejects done PRD when proposal is unconfirmed')
+        g = copy.deepcopy(gate_data); g['artifacts'][2].pop('proposal_confirmed'); g['artifacts'][2].pop('proposal_decision_evidence')
+        assert not checker.check(g, gate_root)['reference_check_passed']
+        checks.append('rejects done PRD without proposal confirmation or evidence')
+        g = copy.deepcopy(gate_data); g['artifacts'][2]['proposal_decision_evidence'] = 'missing-decision.md'
+        assert not checker.check(g, gate_root)['reference_check_passed']
+        checks.append('rejects PRD with missing proposal decision evidence')
+        (gate_root / 'prd.md').write_text('# PRD\nUses COPY-01 and COPY-99\n')
+        assert not checker.check(gate_data, gate_root)['reference_check_passed']
+        checks.append('rejects orphan COPY id referenced outside copy_baseline')
+        (gate_root / 'prd.md').write_text('# PRD\nUses COPY-01\n')
+        g = copy.deepcopy(gate_data); g['artifacts'][2]['copy_ids'] = ['COPY-01', 'COPY-88']
+        assert not checker.check(g, gate_root)['reference_check_passed']
+        checks.append('rejects unknown declared copy_ids entry')
+        (gate_root / 'copy.md').write_text('| COPY-01 | Submit |\n| COPY-02 | Unused |\n')
+        assert not checker.check(gate_data, gate_root)['reference_check_passed']
+        checks.append('rejects unused COPY id when require_all_used is true')
+        (gate_root / 'copy.md').write_text('| COPY-01 | Submit |\n')
+        (gate_root / 'demo.html').write_text('<div>本Demo展示：仅供演示 COPY-01</div>\n')
+        assert not checker.check(gate_data, gate_root)['reference_check_passed']
+        checks.append('rejects formal Demo containing banned meta or placeholder copy')
     return {'test_check_passed': True, 'checks': checks, 'count': len(checks),
             'limits': 'Offline script behavior only. Fixtures are synthetic and do not prove semantic product quality.'}
 

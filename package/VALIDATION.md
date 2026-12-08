@@ -1,3 +1,17 @@
+# v0.3.8-rc.16 验证范围
+
+2026-12-06。离线验证覆盖：`validate_package.py`（217 文件、4 个可发现 Skill、93 处跨 Skill 逻辑引用、`fusion-product-agent`/`fusion-design-core`/`fusion-figma-workflow` 三入口及 `capability-digest.md` 均通过 12KB 默认预算硬校验、48 项能力覆盖与 `design-source.json`/`figma-source.json` 元数据校验）、`test_package.py`（36 项通过）、`tools/test_*.py`（161 项通过，含迁移后的 `test_design_core_contracts.py`；1 项预设全量契约测试因离线未下满按需图库跳过）。Codex 隔离环境 G1 两轮实测与独立只读盲评（`gpt-6.2-sol / high / --ignore-user-config`）结论为 `PASS`：D1–D6 全部 `MET`，0 阻断缺陷（Turn 1: `198.47s`、Turn 2: `593.85s`、盲评 `107.95s`，`too_large=0`）；G3、真实 Figma 与真机实屏未在本轮重跑。
+
+# v0.3.8-rc.15 验证范围
+
+2026-12-06。离线验证覆盖：`validate_package.py`（216 文件、109 处逻辑引用、版本与 12KB 预算校验全部通过）、`test_package.py`（36 项通过，含原 28 项及新增的 8 项两段式 PRD 门禁、`COPY-*` 孤儿/未使用检测与 Demo 演示词拦截回归）、`tools/test_*.py`（177 项通过，含依赖 `v0.3.1` 与 `v0.3.7-rc.2` 基准 ZIP 的适配器/补丁重放回归；1 项预设全量契约测试因离线未下满按需图库跳过）。`check_delivery.py` 新增门禁仍属确定性静态词法校验，不证明语义一致或人工批准。G1 隔离盲评结论沿用 `rc.14` 源码基线，本轮未另跑新模型会话。
+
+# v0.3.8-rc.14 验证范围
+
+2026-12-06。离线校验通过：`validate_package.py`（216 文件、109 处跨 Skill 逻辑引用、主入口版本及 12KB 预算门禁全过）、`test_package.py`（28/28）、`tools/test_*.py`（177 项通过，1 项预设全量契约测试因离线未下满按需图库跳过）、`references/` 全部 26 份文档通过 `read_context.py` 默认 12KB 单次读取、26 处跨文件锚点全部有效。
+
+隔离环境 G1（办公室会议准备卡）两轮生成与独立只读盲评（`codex-cli 0.172.0`、`gpt-6.2-sol / high`、`--ignore-user-config`）结论为 `PASS`：D1–D6 全部 `MET`，0 阻塞缺陷（2 条非阻断建议），两轮耗时分别为 `124.8s` 与 `410.1s`（盲评 `179.2s`），`too_large` 截断 0 次。G3 物流交接、设计/Figma 实操、UI/HTML 实屏与真实人工/生产验证未在本轮重跑，仍沿用各自历史边界。
+
 # v0.3.8-rc.6 验证范围
 
 核对两个原始资源提交在 GitLab 可达，检查按需文件下载、哈希校验、缓存离线复用和凭据/重定向边界。运行资源、现有流程回归及安装检查。主包目录检查不代表全部资源已下载；程序测试不等于真实模型设计质量或 Figma 实操通过。

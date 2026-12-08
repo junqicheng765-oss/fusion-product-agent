@@ -1,3 +1,23 @@
+## 0.3.8-rc.16 — 2026-12-06
+
+- 新增 48 项[能力速查卡](package/skills/fusion-product-agent/references/capability-digest.md)（11,085 B，<= 12 KB）并纳入 `validate_package.py` 硬校验，48 项全量筛查由分批读原文改为单次读速查卡 + 按需精准回读原文。
+- 正式退役 3 层 overlay 重放链与最后 2 个历史基准 ZIP（`v0.3.1`、`v0.3.7-rc.2`），`fusion-design-core` 与 `fusion-figma-workflow` 转为本仓一手源码维护，迁移非重放契约测试至 `tools/test_design_core_contracts.py`（`downloads/` 缩至约 1.2 MB）。
+- 将 `fusion-figma-workflow/SKILL.md` 压入 12 KB 预算（17,293 → 8,820 B）并加硬校验；对 `fusion-design-core/` 最大 6 份设计文档去重瘦身，7 份文档总体积由 408,269 B 降至 111,587 B（`-72.7%`）。
+- 加固 `prd-delivery.md` 与 `review-and-handoff.md`：要求《检查记录》代入样例必须展开完整 `COPY` 句子、允许“核心状态主句 + 已知事实限定语”叠加表达并实测前置前提补齐组合；隔离 Codex G1 两轮实测与独立盲评 `PASS`（D1–D6 全 `MET`，0 阻断项）；详见[发布说明](docs/release-0.3.8-rc.16.md)。
+
+## 0.3.8-rc.15 — 2026-12-06
+
+- 扩展 `check_delivery.py` 确定性硬校验：向后兼容既有清单，新增两段式 PRD 确认门禁、`COPY-*` ID 基线孤儿/未使用检测、正式 Demo 演示词/占位扫描，并在 `test_package.py` 补充 8 项回归用例（28 → 36 项）。
+- 清理 `downloads/` 26 个过时历史 ZIP（工作区体积 ~290MB → ~23MB），仅保留最新包及两个适配器测试基准包（`v0.3.1`、`v0.3.7-rc.2`），历史链接改指对应 GitLab 标签/提交直链并新增 `downloads/README.md`。
+- 详见[发布说明](docs/release-0.3.8-rc.15.md)。
+
+## 0.3.8-rc.14 — 2026-12-06
+
+- 修复主入口超 `read_context.py` 默认 12KB 预算回归（`fusion-product-agent` 12,459→10,471 B、`fusion-design-core` 11,984→8,658 B），并同步更新 `design-core-consolidation` 补丁与摘要。
+- 按“单一权威源 + 指针”精简 15 份产品参考文档，`references/` 总量 255,949→160,283 B（-37.4%），26 份参考全部 `< 11KB`（单次读取 0 截断）。
+- 对齐仓库与包内版本说明，并在 `validate_package.py` 增加主入口版本一致性及 12KB 预算硬校验。
+- 隔离环境 G1 两轮生成与独立只读盲评 `PASS`（D1–D6 全 `MET`，`too_large=0`）；详见[发布说明](docs/release-0.3.8-rc.14.md)。
+
 ## 0.3.8-rc.13 — 2026-11-29
 
 - 明确必答异步问题的等待、取消与续接，按实际答复范围推进。

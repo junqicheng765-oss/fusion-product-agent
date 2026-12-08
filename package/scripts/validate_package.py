@@ -49,6 +49,15 @@ def validate():
     metadata = json.loads((ROOT / '.codex-plugin/plugin.json').read_text(encoding='utf-8'))
     if metadata['name'] != manifest['name'] or metadata['version'] != manifest['version']:
         errors.append('plugin and manifest identities differ')
+    frontmatter = re.match(r'^---\n(.*?)\n---\n', entry, re.DOTALL)
+    version_match = (re.search(r'^\s*version:\s*"?([^"\n]+)"?\s*$', frontmatter.group(1), re.MULTILINE)
+                     if frontmatter else None)
+    if not version_match or version_match.group(1).strip() != manifest['version']:
+        errors.append('main Skill frontmatter version differs from manifest')
+    for entry_name in ('fusion-product-agent', 'fusion-design-core', 'fusion-figma-workflow'):
+        size = len((ROOT / 'skills' / entry_name / 'SKILL.md').read_bytes())
+        if size > 12000:
+            errors.append(f'Skill entry exceeds 12000-byte default reader budget: {entry_name} ({size} bytes)')
     locations = {p.parent.name: p.parent for p in skills}
     logical_references = 0
     for p in ROOT.rglob('*.md'):
@@ -69,15 +78,12 @@ def validate():
                 errors.append(str(p.relative_to(ROOT)) + ': invalid local link ' + raw)
     provenance = json.loads((ROOT / 'provenance.json').read_text(encoding='utf-8'))
     design = json.loads((ROOT / 'design-source.json').read_text(encoding='utf-8'))
-    expected_design = {f['destination']: f['sha256'] for f in design['files']}
-    actual_design = {k: v for k, v in actual.items() if any(k.startswith('skills/' + n + '/') for n in design_skills)}
-    if expected_design != actual_design:
-        errors.append('designer source adaptation inventory differs')
+    ext_files = design.get('external_resources', {}).get('files')
+    if not design.get('repository') or not design.get('commit') or not isinstance(ext_files, list) or not ext_files:
+        errors.append('designer source provenance metadata invalid')
     figma = json.loads((ROOT / 'figma-source.json').read_text(encoding='utf-8'))
-    expected_figma = {f['destination']: f['sha256'] for f in figma['files']}
-    actual_figma = {k: v for k, v in actual.items() if k.startswith('skills/fusion-figma-workflow/')}
-    if expected_figma != actual_figma:
-        errors.append('Figma execution source adaptation inventory differs')
+    if not figma.get('source') or not figma.get('repository'):
+        errors.append('Figma execution source provenance metadata invalid')
     tiexin_source = json.loads((ROOT / 'tiexin-doc-source.json').read_text(encoding='utf-8'))
     tiexin_root = ROOT / tiexin_source['destination']
     if tiexin_source['name'] != 'tiexin-doc' or not tiexin_root.joinpath('SKILL.md').is_file():
@@ -96,6 +102,17 @@ def validate():
     capabilities = [p for p in model.rglob('*.md') if re.fullmatch(r'P[1-7]-\d+\.md', p.name)]
     if len(capabilities) != 48:
         errors.append('expected 48 secondary capability definitions')
+    digest_path = runtime / 'references/capability-digest.md'
+    if not digest_path.is_file():
+        errors.append('missing capability digest: references/capability-digest.md')
+    else:
+        digest_bytes = digest_path.read_bytes()
+        if len(digest_bytes) > 12000:
+            errors.append(f'capability digest exceeds 12000-byte default reader budget ({len(digest_bytes)} bytes)')
+        digest_text = digest_bytes.decode('utf-8')
+        missing_caps = [p.stem for p in capabilities if not re.search(rf'\b{re.escape(p.stem)}\b', digest_text)]
+        if missing_caps:
+            errors.append('capability digest missing capability IDs: ' + ', '.join(sorted(missing_caps)))
     return {'structural_check_passed': not errors, 'errors': errors,
             'files': len(actual), 'discoverable_skills': len(skills),
             'logical_skill_references': logical_references,

@@ -1,3 +1,23 @@
+# v0.3.8-rc.16 · 能力速查卡、设计层瘦身、overlay 退役与读回加固
+
+2026-12-06。新增 48 项[能力速查卡](skills/fusion-product-agent/references/capability-digest.md)实现单次读筛查（不改 `knowledge/` 原文），正式退役历史 overlay 重放链转为本仓一手源码，将 `fusion-figma-workflow/SKILL.md` 压进 12KB 默认预算并精简 6 份超大设计方法文档（`-72.7%`），同时补强《检查记录》展开完整 `COPY` 句子读回与“主句+已知事实限定语”叠加表达。
+
+# v0.3.8-rc.15 · 交付脚本硬校验与分发包瘦身
+
+2026-12-06。扩展 `check_delivery.py` 的确定性静态门禁，向后兼容既有最小清单，新增两段式 PRD 确认门禁（`proposal` 未确认禁报 `prd` 完成）、`COPY-*` ID 基线孤儿/未覆盖检测，以及正式 Demo 演示词/占位符扫描（更新 [delivery.example.json](skills/fusion-product-agent/assets/delivery.example.json) 与包测试回归）；清理仓库主干历史 ZIP 并保留回归基准包。
+
+# v0.3.8-rc.14 · 入口与参考瘦身及预算版本校验
+
+2026-12-06。压缩主入口与设计入口满足 12KB 默认读取预算（`fusion-product-agent` 12,459→10,471 B，`fusion-design-core` 11,984→8,658 B，并同步更新 overlay 补丁链）；对 15 份核心参考文档按单一权威源去重瘦身（`references/` 总量 255,949→160,283 B，26/26 文件全部纳入 12KB 单次读取预算）；统一版本标识并在 `validate_package.py` 增加入口字节数与 frontmatter 版本一致性校验。
+
+# v0.3.8-rc.13 · 产品方案审阅与设计阶段衔接
+
+2026-11-29。明确必答异步问题的等待与续接，在产品第 3 阶段展示具体方案及取舍并衔接设计准备，视觉方向样张与正式页面制作按实际决定推进。详见[导航](skills/fusion-product-agent/references/progress-navigation.md)与[方案审阅](skills/fusion-product-agent/references/prd-delivery.md)。
+
+# v0.3.8-rc.12 · 产品事实保留与交付核对
+
+2026-11-26。在规则归类与共用文案中区分当前事实、后续安排和历史依据，避免只补一项清除其他缺口，或由结果补造历史承诺；从原始输入读回规则、文案、下一动作与验收。
+
 # v0.3.8-rc.11 · 产品目标与效果观测
 
 2026-11-25。本地候选基于 rc.10，在产品方案中简写目标对应的观察项、来源与判断，详细PRD按需展开。B端优先复用业务记录，C端按目标补关键行为与适用漏斗，局部复用或说明不新增。产品负责业务语义，技术实现，QA核验；沿用既有阶段和确认。
@@ -112,6 +132,6 @@ python3 scripts/test_package.py
 
 校验范围见[验证说明](VALIDATION.md)。安装清单`.codex/fusion-product-agent-install.json`包含`resources`及每份资源的摘要；卸载或升级要检查这些资源是否被本地修改，保留项目产物与定制，不整体删除`.agents`或`.codex`。旧版本仍用旧记录处理。
 
-专业设计来源固定为同事分支`6dcc771`，见[设计来源清单](design-source.json)；原JQ 1.1.5的Figma执行层及本地适配见[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。设计核心原有脚本、组件和素材保留；两个辅助包已移除，仅择要保留图表数据，详见来源清单。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
+设计核心最初源自同事分支`6dcc771`，Figma 执行层源自原 JQ 1.1.5，现已作为本仓一手源码持续维护（包内完整度统一由`manifest.json`校验），上游出处与外置素材清单见[设计来源清单](design-source.json)和[Figma来源清单](figma-source.json)。明确适配了HTML优先、Figma Agent禁令和仅适合本地CSS的门槛，专业方法与QA0继续保留。设计核心原有脚本、组件和素材保留；两个辅助包已移除，仅择要保留图表数据。来源的既有许可与权利说明继续适用，本版不添加未经确认的统一开放许可。
 
 文案编写、审查和实屏复核统一使用[界面文案质量标准](skills/fusion-product-agent/references/copy-quality.md)：四组标准与模型相关能力要求合并，文案基线记录适用性、依据和后续验证要求，不逐句重复全模型检查。

@@ -1,8 +1,26 @@
+# v0.3.8-rc.16 · 能力速查卡、设计层瘦身、overlay 退役与读回加固
+
+2026-12-06。新增 48 项能力速查卡实现单次读筛查，正式退役 3 层历史 overlay 重放链与最后 2 个基准 ZIP，压缩 Figma 入口至 12 KB 内并对 6 份超大设计文档瘦身 `-72.7%`，补强边界展开读回与文案叠加表达；隔离 G1 独立盲评全 `MET PASS`。
+
+[更新与安装](docs/release-0.3.8-rc.16.md) · [分发包](downloads/fusion-product-agent-v0.3.8-rc.16.zip) · [归档说明](downloads/README.md)
+
+# v0.3.8-rc.15 · 交付脚本硬校验与分发包瘦身
+
+2026-12-06。扩展 `check_delivery.py` 的两段式 PRD 门禁、`COPY-*` 基线覆盖与正式 Demo 演示词静态硬校验；清理主干历史 ZIP（仅保留最新包与回归基准包），历史版本改由标签/提交直链取回。
+
+[更新与安装](docs/release-0.3.8-rc.15.md) · [分发包](https://git.17usoft.com/matrix-expert/product/raw/v0.3.8-rc.15/downloads/fusion-product-agent-v0.3.8-rc.15.zip) · [归档说明](downloads/README.md)
+
+# v0.3.8-rc.14 · 入口与参考瘦身及预算版本校验
+
+2026-12-06。压缩主入口与设计入口满足 12KB 预算并同步补丁链，精简 15 份产品参考文档使全部 26 份参考纳入单次读取，统一版本号并加固包校验；隔离 G1 独立盲评 PASS。
+
+[更新与安装](docs/release-0.3.8-rc.14.md) · [分发包](https://git.17usoft.com/matrix-expert/product/raw/v0.3.8-rc.14/downloads/fusion-product-agent-v0.3.8-rc.14.zip)
+
 # v0.3.8-rc.13 · 产品方案审阅与设计阶段衔接
 
 2026-11-29。明确必答问题的等待与续接，补齐方案审阅，并按视觉方向的实际决定推进正式页面制作。
 
-[更新与安装](docs/release-0.3.8-rc.13.md) · [分发包](downloads/fusion-product-agent-v0.3.8-rc.13.zip)
+[更新与安装](docs/release-0.3.8-rc.13.md) · [分发包](https://git.17usoft.com/matrix-expert/product/raw/v0.3.8-rc.13/downloads/fusion-product-agent-v0.3.8-rc.13.zip)
 
 # v0.3.8-rc.12 · 产品事实保留与交付核对
 
@@ -10,13 +28,13 @@
 
 独立产品文档原失败案例和异业务代表回归均通过；结论限本次修复范围，Matrix、真实工具和全包验收另行验证。
 
-[更新与安装](docs/release-0.3.8-rc.12.md) · [独立专项测评](docs/verification-0.3.8-rc.12/independent-evaluation.md) · [分发包](downloads/fusion-product-agent-v0.3.8-rc.12.zip)
+[更新与安装](docs/release-0.3.8-rc.12.md) · [独立专项测评](docs/verification-0.3.8-rc.12/independent-evaluation.md) · [分发包](https://git.17usoft.com/matrix-expert/product/raw/v0.3.8-rc.12/downloads/fusion-product-agent-v0.3.8-rc.12.zip)
 
 # v0.3.8-rc.11 · 产品目标与效果观测
 
 2026-11-25。基于 rc.10 发布，产品方案简写目标对应的观察项、来源及判断，详细PRD按需展开。B端优先业务记录，C端按目标补关键行为与适用漏斗，局部改动复用或说明不新增；沿用既有阶段和确认。
 
-[更新与安装](docs/release-0.3.8-rc.11.md) · [独立专项测评](docs/verification-0.3.8-rc.11/independent-evaluation.md) · [分发包](downloads/fusion-product-agent-v0.3.8-rc.11.zip)
+[更新与安装](docs/release-0.3.8-rc.11.md) · [独立专项测评](docs/verification-0.3.8-rc.11/independent-evaluation.md) · [分发包](https://git.17usoft.com/matrix-expert/product/raw/v0.3.8-rc.11/downloads/fusion-product-agent-v0.3.8-rc.11.zip)
 
 # v0.3.8-rc.10 · 本地流程修复与 GitLab 资源优化合并
 
@@ -24,7 +42,7 @@
 
 程序检查与既有行为测评分开记录：rc.9 的全新 Figma 首稿尚未覆盖；本次合并不将它记作通过。
 
-[rc.10 合并说明与验证](docs/verification-0.3.8-rc.10/README.md) · [下载候选包](downloads/fusion-product-agent-v0.3.8-rc.10.zip)
+[rc.10 合并说明与验证](docs/verification-0.3.8-rc.10/README.md) · [下载候选包](https://git.17usoft.com/matrix-expert/product/raw/6c7f5f2/downloads/fusion-product-agent-v0.3.8-rc.10.zip)
 
 # v0.3.8-rc.6 · 设计资源由 GitLab 按需读取
 
@@ -148,7 +166,7 @@ codex plugin add fusion-product-agent@fusion-product-agent
 
 ## 更新与使用条件
 
-当前公司仓库发布版本为 **v0.3.8-rc.12**。本版修复产品事实保留及共用文案的历史断言条件，保留既有设计与工具流程。更新范围、安装包及验证边界见[本版发布说明](docs/release-0.3.8-rc.12.md)。
+当前公司仓库发布版本为 **v0.3.8-rc.16**。本版新增 48 项能力速查卡、退役历史 overlay 重放链、压缩 Figma 入口与 6 份设计大文档，并加固叠加表达与展开读回规则（G1 独立盲评全 `MET PASS`）。更新范围、安装包及验证边界见[本版发布说明](docs/release-0.3.8-rc.16.md)。
 
 市场来源已是本仓库时，执行：
 

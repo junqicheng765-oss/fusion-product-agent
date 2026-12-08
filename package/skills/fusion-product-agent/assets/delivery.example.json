@@ -2,10 +2,12 @@
   "schema_version": 1,
   "note": "Illustrative schema only. Replace with actual project references; rule versions may differ from artifact versions.",
   "rules": [
-    {"id": "R-01", "version": "1", "status": "confirmed", "source": "产品正文.md", "decision_evidence": "决定记录.md"}
+    {"id": "R-01", "version": "1", "status": "confirmed", "source": "详细PRD.md", "decision_evidence": "决定记录.md"}
   ],
   "artifacts": [
-    {"id": "PRD", "required": true, "status": "done", "path": "产品正文.md", "covers": {"R-01": "1"}},
-    {"id": "DEMO", "required": true, "status": "done", "path": "demo/index.html", "covers": {"R-01": "1"}}
+    {"id": "PROPOSAL", "kind": "proposal", "required": true, "status": "done", "confirmed": true, "path": "产品方案.md", "covers": {"R-01": "1"}},
+    {"id": "COPY", "kind": "copy_baseline", "required": true, "status": "done", "require_all_used": true, "path": "界面文案基线.md", "covers": {"R-01": "1"}},
+    {"id": "PRD", "kind": "prd", "required": true, "status": "done", "proposal_confirmed": true, "proposal_decision_evidence": "决定记录.md", "path": "详细PRD.md", "covers": {"R-01": "1"}},
+    {"id": "DEMO", "kind": "demo", "required": true, "status": "done", "path": "demo/index.html", "covers": {"R-01": "1"}}
   ]
 }
